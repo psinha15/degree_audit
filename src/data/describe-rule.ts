@@ -34,7 +34,11 @@ export function describeMatcher(m: Matcher): string {
 const amount = (n: number | undefined, unit: string) => (n === undefined ? [] : [`${n} ${unit}${n === 1 ? "" : unit.endsWith("s") ? "es" : "s"}`]);
 
 export function describeRule(r: Requirement, p: Program, labelOf: (id: string) => string): string {
-  const over = (ids: string[]) => ids.includes("*") ? "all classes that earned credit" : list(ids.map((i) => `"${labelOf(i)}"`), "and");
+  // Top-level requirements that use classes, leaving out ones that only add up others.
+  const usesClasses = (x: Requirement): boolean => x.type === "courses" || ((x.type === "all" || x.type === "choose") && x.children.some(usesClasses));
+  const classRules = p.requirements.filter(usesClasses).map((x) => x.id);
+  const over = (ids: string[]) => ids.includes("*") ? "all classes that earned credit" :
+    ids.length > 4 && classRules.every((id) => ids.includes(id)) ? `the whole ${p.kind}` : list(ids.map((i) => `"${labelOf(i)}"`), "and");
   const waived = r.waivedFor ? " Waived for transfer students." : "";
   const text = ((): string => {
     switch (r.type) {
