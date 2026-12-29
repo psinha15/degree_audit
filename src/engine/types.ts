@@ -16,6 +16,8 @@ export type Course = {
   prereq?: Prereq;
   /** Undefined means the catalog doesn't say. */
   offered?: Season[];
+  /** May be taken again for new credit, e.g. special topics. */
+  repeatable?: boolean;
   creditLimits?: { with: string[]; maxHours: number }[];
 };
 export type Catalog = {

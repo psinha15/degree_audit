@@ -1,12 +1,12 @@
-// Not built yet: the tests in tests/ come first. Each function fails loudly
-// so that nothing can mistake "not built" for a real answer.
-import type { Audit, AuditInput, Catalog, ClassRow, PlanLimits, PlanProblem, Student } from "./types.ts";
+export { audit } from "./audit.ts";
+
+// The rest isn't built yet: their tests came first. Each fails loudly so nothing can mistake "not built" for a real answer.
+import type { Catalog, ClassRow, PlanLimits, PlanProblem, Student } from "./types.ts";
 
 const notBuilt = (name: string): never => {
   throw new Error(`${name} is not built yet`);
 };
 
-export const audit = async (_: AuditInput): Promise<Audit> => notBuilt("audit");
 export const checkPlan = (_: { student: Student; catalog: Catalog; limits: PlanLimits }): PlanProblem[] => notBuilt("checkPlan");
 /** Places `needed` courses into terms. Returns planned rows. */
 export const makePlan = async (_: {
