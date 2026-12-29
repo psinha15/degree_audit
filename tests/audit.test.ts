@@ -201,3 +201,12 @@ test("College Core: transfer students skip the first-year courses but need all 1
   const firstYear = results(await run(student([...seven, took("CORE 1010", { hours: 4 }), took("CORE 1020", { hours: 4 })]), [collegeCore], c), "as-college-core");
   expect(firstYear.tags!.status).toBe("completed");
 });
+
+test("College Core: transfer credit for ENGL 1100 meets the writing requirement, unless earned after admission", async () => {
+  const status = async (credit: "transfer" | "transferAfterAdmission") => {
+    const row = took("FAKE 101", { credit, equivalent: "ENGL 1100", grade: undefined });
+    return results(await run(student([row]), [collegeCore], catalog([course("ENGL 1100")])), "as-college-core").writing!.status;
+  };
+  expect(await status("transfer")).toBe("completed");
+  expect(await status("transferAfterAdmission")).toBe("notMet");
+});

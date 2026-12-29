@@ -17,10 +17,10 @@
       "id": "writing", "label": "Writing requirement", "type": "choose", "count": 1,
       "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "Competence is demonstrated by completion of ENGL 1100 or any of the following test-based or transfer-credit satisfiers:" },
       "children": [
-        { "id": "writing-course", "label": "ENGL 1100", "type": "courses", "minCourses": 1, "from": { "codes": ["ENGL 1100"] },
+        { "id": "writing-course", "label": "ENGL 1100", "type": "courses", "minCourses": 1, "from": { "codes": ["ENGL 1100"], "notCredit": ["transferAfterAdmission"] },
           "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "Competence is demonstrated by completion of ENGL 1100" } },
         { "id": "writing-transfer", "label": "Transfer credit for a listed English course", "type": "courses", "minCourses": 1,
-          "from": { "codes": ["ENGL 1210W", "ENGL 1220W", "ENGL 1230W", "ENGL 1250W", "ENGL 1260W", "ENGL 1270W", "ENGL 1300W"], "onlyCredit": ["transfer", "transferAfterAdmission"] },
+          "from": { "codes": ["ENGL 1210W", "ENGL 1220W", "ENGL 1230W", "ENGL 1250W", "ENGL 1260W", "ENGL 1270W", "ENGL 1300W"], "onlyCredit": ["transfer"] },
           "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "Transfer credit for English 1210W, 1220W, 1230W, 1250W, 1260W, 1270W, or 1300W." } },
         { "id": "writing-sat", "label": "SAT Reading and Writing, 660 or higher", "type": "testScore", "test": "SAT Reading and Writing", "minScore": 660,
           "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "SAT: Score of at least 660 on the Evidence-Based Reading and Writing section." } },
@@ -64,8 +64,7 @@
   ],
   "reviewerNotes": [
     "Capacity, Inquiry Lab and World Language leave out AP and IB credit, and transfer credit earned after admission. That comes from the 'College of Arts and Science' paragraphs in advanced-credit.txt, which aren't highlighted.",
-    "The checklist is from 2025. Confirm it still applies to students entering in Fall 2026.",
-    "The checklist says ENGL 1100, if required, must be completed at Vanderbilt. The catalog accepts transfer credit for it. This draft follows the catalog.",
+    "The writing requirement accepts transfer credit, but not credit earned after admission. The catalog says such credit can 'in no case' satisfy CORE requirements, and this draft assumes that includes writing.",
     "The SAT option for tests before March 2016 is left out, because no student under these rules should have one.",
     "Exploratory Core is read as any CORE course numbered 2200-2699. All 40 in the course list have 'Exploratory Core' in the title."
   ]

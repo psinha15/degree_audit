@@ -9,3 +9,9 @@ A: No.
 Q: Do transfer students, who skip the first-year courses, still need all 16 tags?
 A: Yes.
 Also: The end of the course description in the catalog lists the core capacities a class checks.
+
+## 2026-12-29, College Core (second set)
+Q: Does the 2025 Core checklist still apply to students who entered in Fall 2026?
+A: Yes.
+Q: If a student needs ENGL 1100, can transfer credit count for it?
+A: Yes.
