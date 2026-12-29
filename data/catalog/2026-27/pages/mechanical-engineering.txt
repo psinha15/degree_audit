@@ -1,0 +1,309 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0509
+# Mechanical Engineering
+Degree Programs
+Undergraduate Honors Program
+Facilities
+Curriculum Requirements
+Specimen Curriculum for Mechanical Engineering
+CHAIR Haoxiang Luo
+ASSOCIATE CHAIR Eric J. Barth
+DIRECTOR OF UNDERGRADUATE STUDIES Kenneth D. Frampton
+DIRECTOR OF GRADUATE STUDIES Jason G. Valentine
+DIRECTOR OF GRADUATE RECRUITING Leon M. Bellan
+PROFESSORS EMERITI Thomas A. Cruse, Donald L. Kinser, Carol A. Rubin, Taylor G. Wang
+PROFESSORS Douglas E. Adams, Eric J. Barth, Yuri Bazilevs, Joshua D. Caldwell, Michael Goldfarb, S. Duke Herrell, Matthew Johnson-Roberson, Deyu Li, Haoxiang Luo, Sankaran Mahadevan, Fabian Maldonado, Keith L. Obstein, Caglar Oskay, Robert W. Pitz, Nilanjan Sarkar, Nabil Simaan, Alvin M. Strauss, Jason G. Valentine, Robert J. Webster III
+PROFESSORS OF THE PRACTICE Amrutur V. Anilkumar, Kenneth D. Frampton, Thomas J. Withrow
+ADJOINT PROFESSORS Daryush Aidun
+ASSOCIATE PROFESSORS Leon M. Bellan, Rohan Chitale, Ravindra Duddu, Jeremi London, Justus C. Ndukaife, Greg Walker, Karl E. Zelik
+RESEARCH ASSOCIATE PROFESSORS Kevin Galloway
+ASSISTANT PROFESSORS Thomas Beckers, Xiaogung Dong, Yayun Du, Pranav Karve, Forrest Laine, Ahmad Peyvan, Jie Ying Wu, Yan Zeng
+RESEARCH ASSISTANT PROFESSOR Sheela Stern
+ASSISTANT PROFESSORS OF THE PRACTICE Garrison Johnston, Jason Mitchell, Ranjana Sahai
+ADJOINT ASSISTANT PROFESSORS Thomas Folland
+COURSES OFFERED: ME
+The vitality of our nation depends upon innovation in the design of new machines, devices to satisfy society’s needs, engines to produce power efficiently, equipment to condition the environment of our buildings, and the systems to use and control these engineered products. Mechanical engineers are involved in solving problems by originating design concepts, developing products and processes of manufacture, and designing hardware and the systems needed to satisfy society’s demands. Mechanical engineers work in virtually all industries.
+The study of mechanical engineering requires a basic understanding of mathematics, chemistry, physics, and the engineering sciences. Mechanical engineering education emphasizes solid mechanics; dynamics of machines; aerodynamics; propulsion devices; material behavior; power producing and environmental conditioning processes; control of dynamics of machines; energy conversion; and the synthesis, development, evaluation, and optimization of designs of devices and systems.
+Degree Programs. The Department of Mechanical Engineering offers the B.E., M.Eng., M.S., and Ph.D. in mechanical engineering.
+The curriculum in mechanical engineering leading to a bachelor of engineering provides a broad-based engineering education with opportunities for the student to elect courses in areas of study related to any industry and, with careful planning of the elective courses, to achieve some specialization. The mechanical engineering program prepares an individual to become a practicing engineer who can participate fully in the engineering activities of design, building, operation, production, maintenance, safety, marketing, sales, research, and administration.
+Undergraduate Honors Program. See the Special Programs chapter for general requirements of the professional Honors Program in mechanical engineering. Honors candidates choose their technical elective courses with the advice and consent of an honors adviser. Each candidate is expected to take 3 hours of ME 3860 in a single semester and at least 6 hours of graduate courses numbered 5000 or higher, including one course numbered 8000 or higher. A formal written honors thesis on the candidate’s research must be approved by the honors adviser and the department chair. Honors candidates shall meet all Engineering School requirements in the nontechnical areas. The diploma designation is Honors in Mechanical Engineering.
+Facilities. Undergraduate instructional laboratories are equipped for studies in heat and power, refrigeration and air-conditioning, fluid flow, heat transfer, design, controls, robotics, instrumentation, and biomechanics. Specialized facilities for robotic surgery, rehabilitation robotics, energy storage, medical microfluidics, thermal transport, combustion characterization, and photonics are used for both faculty-led research and instruction. The department also maintains various maker spaces including machine shops and design studios for fabrication of experimental equipment and for instruction.
+Curriculum Requirements
+The B.E. in mechanical engineering requires a minimum of 126 hours, distributed as follows:
+Mathematics (17 hours). Required courses: MATH 1300, 1301, 2300, 2420. Required elective: MATH courses numbered 2410 and above, except MATH 3000.
+Basic Science (16 hours). Required courses: CHEM 1601, 1601L; MSE 1500, 1500L (or CHEM 1602, 1602L); PHYS 1601, 1601L, 1602, 1602L.
+Engineering Science (25 hours). Required courses: ES 1401, 1402, 1403; CE 2200, 2205; CS 1100 or 1101 or 1103 or 1105 or DS 1100; ECE 2112; ME 2190, 2220, 3224; MSE 2205.
+Liberal Arts Core (18 hours). To be selected to fulfill the Liberal Arts Core requirements listed in the Degree Programs in Engineering.
+Open electives (6 hours).
+ME core (26 hours). ME 2160, 2171, 3202, 3204, 3234, 3248, 4213, 4950, 4951, and 4959
+Technical electives (9 hours). To be selected from the following approved courses. Courses selected from the College of Arts and Science must be designated a Mathematics and Natural Sciences (MNS) course in the AXLE curriculum.
+Courses in BME, CHBE, CE, CS, DF, DS, ECE, ENGM, ENVE, ES, MSE, ME, NANO, and SC except BME 1016, CS 1000, 1151; DS 1000, 3850, 3851, 3891; ENGM 2440, 3350, 4800; ES 1151, 2700, 2900, 3884; and any course numbered 2860
+Mathematics courses numbered 2420 or higher except MATH 3000
+Chemistry courses numbered 2000 or higher
+Physics courses numbered 2000 or higher
+Astronomy courses
+Biological Science courses
+Earth and Environmental Science courses
+Neuroscience courses
+ At least 3 hours of technical electives must be numbered 2000 or above.
+Professional (ME) depth (a minimum of 9 hours). Each student must choose at least 9 hours of ME elective courses. No more than 6 hours of 3850 and 3860 combined can be credited toward ME depth electives.
+No one-credit-hour ME course except 3841 can be used as a mechanical engineering elective. A maximum of three one-credit-hour ME courses may be used as technical electives. Additional ME one-credit-hour courses can be open electives. At least one “W”-designated course (3 hours) in the English language must be included on a graded basis.
+Undergraduates in mechanical engineering may apply the pass/fail option only to non-departmental courses taken as open electives, technical electives, or part of the liberal arts core, subject to the school requirements for pass/fail.
+Note: Certain mathematics and physics courses cannot be credited to a School of Engineering degree. Please see the Degree Programs in Engineering/Mathematics and Physics section of the catalog for more information.
+Specimen Curriculum for Mechanical Engineering
+ | 
+ | 
+Semester hours
+ | 
+SOPHOMORE YEAR
+ | 
+ | 
+FALL
+ | 
+SPRING
+ | 
+ME 2160
+ | 
+Introduction to Mechanical Engineering Design
+ | 
+3
+ | 
+–
+ | 
+MATH 2300
+ | 
+Multivariable Calculus
+ | 
+3
+ | 
+–
+ | 
+MATH 2420
+ | 
+Methods of Ordinary Differential Equations
+ | 
+–
+ | 
+3
+ | 
+PHYS 1602, 1602L
+ | 
+General Physics II and Laboratory
+ | 
+4
+ | 
+–
+ | 
+CE 2200
+ | 
+Statics
+ | 
+3
+ | 
+–
+ | 
+ME 2171
+ | 
+Instrumentation Laboratory
+ | 
+–
+ | 
+2
+ | 
+ME 2190
+ | 
+Dynamics
+ | 
+–
+ | 
+3
+ | 
+ME 2220
+ | 
+Thermodynamics
+ | 
+–
+ | 
+3
+ | 
+ECE 2112
+ | 
+Circuits I
+ | 
+–
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+ | 
+ | 
+16
+ | 
+17
+ | 
+ | 
+JUNIOR YEAR
+ | 
+ | 
+FALL
+ | 
+SPRING
+ | 
+ME 3202
+ | 
+Machine Analysis and Design
+ | 
+3
+ | 
+–
+ | 
+ME 3204
+ | 
+Mechatronics
+ | 
+–
+ | 
+3
+ | 
+ME 3224
+ | 
+Fluid Mechanics
+ | 
+3
+ | 
+–
+ | 
+ME 3234
+ | 
+System Dynamics
+ | 
+4
+ | 
+–
+ | 
+ME 3248
+ | 
+Heat Transfer
+ | 
+–
+ | 
+3
+ | 
+CE 2205
+ | 
+Mechanics of Materials
+ | 
+3
+ | 
+–
+ | 
+MSE 2205
+ | 
+Strength and Structure of Engineering Materials
+Mechanical Engineering Elective
+ | 
+1
+–
+ | 
+–
+3
+ | 
+ | 
+Open Elective
+Liberal Arts Core
+ | 
+–
+3
+ | 
+3
+–
+ | 
+ | 
+Mathematics Elective
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+17
+ | 
+15
+ | 
+SENIOR YEAR
+ | 
+ | 
+ | 
+ | 
+ME 4213
+ | 
+Energetics Laboratory
+ | 
+2
+ | 
+–
+ | 
+ME 4950
+ | 
+Design Synthesis
+ | 
+2
+ | 
+–
+ | 
+ME 4951
+ | 
+Engineering Design Projects
+ | 
+–
+ | 
+3
+ | 
+ME 4959
+ | 
+Senior Engineering Design Seminar
+ | 
+1
+ | 
+–
+ | 
+ | 
+Mechanical Engineering Elective
+ | 
+3
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+ | 
+Technical Elective
+ | 
+6
+ | 
+3
+ | 
+ | 
+Open Elective
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+17
+ | 
+15
+ | 

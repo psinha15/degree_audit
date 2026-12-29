@@ -1,0 +1,333 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0501
+# Civil Engineering
+B.E./M.Eng. Five Year Program
+Construction Management Five Year Program
+Undergraduate Honors Program
+Facilities
+Curriculum Requirements
+Specimen Curriculum for Civil Engineering
+Pre-Architecture Advising
+CHAIR Caglar Oskay
+ASSOCIATE CHAIR Hiba Baroud
+DIRECTOR OF GRADUATE STUDIES Ravindra Duddu
+DIRECTOR OF GRADUATE RECRUITING Hiba Baroud 
+DIRECTOR OF UNDERGRADUATE STUDIES Lori A. Troxel
+PROFESSORS EMERITI Prodyot K. Basu, Peter G. Hoadley, George M. Hornberger, Richard E. Speece, Robert E. Stammer, Jr., Edward L. Thackston
+PROFESSORS Mark D. Abkowitz, Douglas E. Adams, John Ayers, Jonathan Gilligan, David S. Kosson, Eugene J. LeBoeuf, Shihong Lin, Sankaran Mahadevan, Hussam Mahmoud, Caglar Oskay, Florence Sanchez, Jonathan Sprinkle, Matthew Weinger, Daniel B. Work
+PROFESSORS OF THE PRACTICE Curtis D. Byers, Sanjiv Gokhale, Steven L. Krahn, Lori A. Troxel
+RESEARCH PROFESSORS Kevin G. Brown, Andrew G. Garrabrants, Craig E. Philip
+ADJUNCT ASSISTANT PROFESSOR Richard Stringer-Hye
+ASSOCIATE PROFESSORS Hiba Baroud, Alan R. Bowers, Ravindra Duddu, Ahmad Taha
+ASSISTANT PROFESSOR Pranav Karve
+ASSISTANT PROFESSOR OF THE PRACTICE Ghina Absi
+RESEARCH ASSISTANT PROFESSORS Ishita Dash, Leah Dundon, Chen Gruber
+ADJUNCT PROFESSORS Budhu Bhaduri, Gregory L. Cashion, Allen G. Croff, James P. Dobbins, Andrea George, Boualem Hadjerioua, Ofra Klein-BenDavid, Vic L. McConnell, Janette Meyers, L. Hampton Turner IV, Hans A. Van der Sloot
+ADJUNCT INSTRUCTORS Scott Alpert, PJ Ashford, Will Barbour, Brad Freeze, David Livingston, Keith Loiseau, Minh Nghiem, Scott Potter, Heather Smith, Bryan Tharpe, Hannah Walter, Adrian Ward
+LECTURER Phillip Collins
+COURSES OFFERED: CE
+Vanderbilt's Department of Civil and Environmental Engineering offers a broad-based education in civil and environmental engineering fundamentals, coupled with development of leadership, management, and communications skills to establish a foundation for lifelong learning and flexible career development. This goal requires going beyond technical competence in a balanced education to develop future leaders in the fields of consulting, industry, business, law, government, and research.
+B.E. in civil engineering. Civil engineers must be able to face complex problems of modern society involving the development of physical facilities that serve the public while protecting the environment and preserving social values. Challenges facing civil and environmental engineers concern housing, urban transportation, pollution control, water resources development, industrial development, maintaining and advancing our nation’s aging infrastructure, and exploring space. Addressing these challenges with today’s limited resources requires innovative and original ideas from highly-skilled engineers.
+Undergraduates majoring in civil engineering receive a strong background in mathematics, science, engineering science, and engineering design. The program also includes courses in economics, humanities, social sciences, resources management, and public policy. Students participate in design teams and laboratory studies as well as classroom activities. Use of various computer-based methods is integral to problem solving and design.
+Vanderbilt’s B.E. in civil engineering prepares students for entry-level positions in many specialty areas of civil engineering, as well as many other types of careers, such as business, construction, and law. Today, however, and even more so in the future, professional practice at a high level will require an advanced degree. We recommend that students seriously consider pursuing the M.S. or M. Eng. soon after obtaining the B.E.
+B.E./M.Eng. Five Year Program. Students seeking advanced study in civil and environmental engineering may be interested in the combined B.E./M.Eng., enabling students to complete the B.E. in civil engineering and M.Eng. in civil engineering or environmental engineering in five years.
+Construction Management Five Year Program. Students seeking advanced study in construction management may be interested in the combined B.E./M.Eng., enabling students to complete the B.E. in civil engineering and M.Eng. in civil engineering (construction management emphasis) in five years.
+Undergraduate Honors Program. Recognized with the diploma designation Honors in Civil Engineering, exceptional students may be invited in their junior year to participate in the civil engineering Honors Program or students may petition to enter. Minimum GPA of 3.500 is required. Designed as a unique individualized educational experience, participants work closely with departmental faculty members to tailor a selection of courses that actively immerse them in a selected field of study. Experiences include enrollment in a 3 semester hour independent study course and participation in a summer research internship. Honors Program participants are especially well-prepared to enter graduate study, and they may count the independent study course towards their civil engineering technical electives.
+Facilities. The civil engineering laboratory provides for static and dynamic testing of materials and structural components and assemblies. Testing facilities include capabilities of testing composites, metals, and concrete under static loads, fatigue, base acceleration (to simulate seismic events) and intermediate to high speed impacts (to simulate responses to blast events). Full soils testing facilities are available. Hydraulics facilities include several model flow systems to illustrate principles of fluid mechanics and hydrology. The transportation laboratory is computer-based, with emphasis on transportation systems and design, intelligent transportation systems, and geographic information systems. The environmental laboratories are fully supplied with modern instrumentation for chemical, physical, biological, and radiological analysis of soils, sediments, water, wastewater, air, and solid waste. They include equipment for the study of biological waste treatment, physical-chemical waste treatment, containment mass transfer, and state-of-the-art instrumentation. All are available for student use in courses, demonstrations, and research.
+Curriculum Requirements
+The B.E. in civil engineering requires a minimum of 125 hours, distributed as follows:
+Mathematics (14 hours). Required courses: MATH 1300, 1301, 2300, 2420.
+Basic science (16 hours). Required courses: CHEM 1601, 1601L; PHYS 1601, 1601L, 1602, 1602L; MSE 1500, 1500L.
+Computing (3 hours). Required course: CS 1100 or 1101 or 1103.
+Engineering Fundamentals (26 hours). Required courses: ES 1401, 1402, 1403; CE 2101, 2200, 2205, 2989, 3700, 3700L; ENGM 2160; ME 2190; MSE 2205.
+Liberal Arts Core (18 hours). To be selected to fulfill the Liberal Arts Core requirements listed in the Degree Programs in Engineering.
+Open electives (6 hours).
+Technical electives (3 hours). To be selected from: (a) courses in BME, CHBE, CE, ENVE, ECE, ME, MSE (except any course numbered 2860); (b) MSE (except MSE 3860, 3889, 3890) (c) ENGM 3000, 3010, 3200, 3650; (d) CHEM 1602 and above; (e) PHYS courses above 2000 (astronomy not accepted); (f) MATH 2410 or 2600, and courses 2811 and above (except 3000); (g) all CS courses 2000 and above (except 2860 4959); and (h) DS 3100, 3262. Students with an interest in Structural Engineering are encouraged to take MATH 2410 or 2600 as their technical elective.
+Civil Engineering Core (27 hours). Required courses: CE 2120, 3100W, 3200, 3205, 3300, 3501, 3705, 4950, 4951, 4959 and CE 4400 or ENGM 3700.
+Civil Engineering Program Electives (6 hours). To be selected from: CE 3250, 4150, 4250; ENVE 3600, 4610, 4615, 4625, 4800.
+Civil Engineering Design Electives (6 hours). To be selected from: CE 4150, 4200, 4205, 4210, 4240, 4250, 4425, 4430, 4500, 4510; ENVE 4305, 4610, 4625, 4710.
+Students may use CE program electives, CE design electives, technical electives, and open electives to gain additional depth and expertise. Students with interests in structural engineering are recommended to take electives such as CE 3250, 4200, 4210, 4211, 4250, 4300, ENVE 4305, and ME 4259, 4275. Students interested in environmental and infrastructure sustainability engineering are recommended to take electives such as CE 3600, 4100, 4150, 4240, 4300, ENVE 4305, 4600, 4605, 4610, 4615, 4620, 4700, 4705, 4707, 4710, 4715, 4716, and 4720. Specific courses selections should be discussed with their academic adviser. Students desiring advanced topic coverage should also consider 5000- level courses, with approval of their adviser.
+Undergraduates in civil engineering may apply the pass/fail option only to courses taken as liberal arts core or open electives, subject to the school requirements for pass/fail.
+Note: Certain mathematics and physics courses cannot be credited to a School of Engineering degree. Please see the Degree Programs in Engineering/Mathematics and Physics section of the catalog for more information.
+Specimen Curriculum for Civil Engineering
+ | 
+ | 
+Semester hours
+ | 
+SOPHOMORE YEAR
+ | 
+ | 
+FALL
+ | 
+SPRING
+ | 
+MATH 2300
+ | 
+Multivariable Calculus
+ | 
+3
+ | 
+–
+ | 
+PHYS 1602, 1602L
+ | 
+General Physics II and Laboratory
+ | 
+4
+ | 
+–
+ | 
+CE 2101
+ | 
+Civil and Environmental Engineering Information Systems
+ | 
+3
+ | 
+–
+ | 
+CE 2120
+ | 
+Sustainable Design in Civil Engineering
+ | 
+3
+ | 
+–
+ | 
+CE 2200
+ | 
+Statics
+ | 
+3
+ | 
+–
+ | 
+MATH 2420
+ | 
+Methods of Ordinary Differential Equations
+ | 
+–
+ | 
+3
+ | 
+CE 2205
+ | 
+Mechanics of Materials
+ | 
+–
+ | 
+3
+ | 
+CE 3501
+ | 
+Transportation Systems Engineering
+ | 
+–
+ | 
+3
+ | 
+ME 2190
+ | 
+Dynamics
+ | 
+–
+ | 
+3
+ | 
+CE 2989
+ | 
+Numerical Methods in Civil and Environmental Engineering
+ | 
+–
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+16
+ | 
+18
+ | 
+ | 
+ | 
+ | 
+ | 
+JUNIOR YEAR
+ | 
+ | 
+ | 
+ | 
+CE 3200
+ | 
+Structural Analysis
+ | 
+3
+ | 
+–
+ | 
+CE 3700, 3700L
+ | 
+Fluid Mechanics and Laboratory
+ | 
+4
+ | 
+–
+ | 
+MSE 2205
+ | 
+Strength and Structure of Engineering Materials
+ | 
+1
+ | 
+–
+ | 
+ | 
+CE Program Elective
+ | 
+3
+ | 
+–
+ | 
+ | 
+Elective*
+ | 
+3
+ | 
+–
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+CE 3100W
+ | 
+Civil and Environmental Engineering Laboratory
+ | 
+–
+ | 
+2
+ | 
+CE 3205
+ | 
+Structural Design
+ | 
+–
+ | 
+3
+ | 
+CE 3300
+ | 
+Risk, Reliability, and Resilience Engineering
+ | 
+–
+ | 
+3
+ | 
+CE 3705
+ | 
+Water Resources Engineering
+ | 
+–
+ | 
+3
+ | 
+ENGM 2160
+ | 
+Engineering Economy
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+17
+ | 
+17
+ | 
+ | 
+ | 
+ | 
+ | 
+SENIOR YEAR
+ | 
+ | 
+ | 
+ | 
+CE 4400
+ | 
+Construction Project Management
+ | 
+3
+ | 
+–
+ | 
+CE 4950
+ | 
+Civil Engineering Design I
+ | 
+1
+ | 
+–
+ | 
+CE 4959
+ | 
+Senior Engineering Design Seminar
+ | 
+1
+ | 
+–
+ | 
+ | 
+CE Design Elective
+ | 
+3
+ | 
+3
+ | 
+ | 
+Elective*
+ | 
+3
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+CE 4951
+ | 
+Civil Engineering Design II
+ | 
+–
+ | 
+2
+ | 
+ | 
+Open Elective
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+14
+ | 
+14
+ | 
+*To be selected toward satisfying the following degree requirements: 6 hours of Program Electives, 3 hours of Technical Electives, and 6 hours of Open Electives.
+Pre-Architecture Advising
+Civil engineering students interested in pursuing architecture at the graduate level should include courses that emphasize a broad sense of art and architectural history, including courses in studio art. Before applying to graduate programs, students will need to develop a portfolio of creative work that generally includes drawing, prints, sculpture, photographs, and creative writing. Further information is available at: as.vanderbilt.edu/paa/.

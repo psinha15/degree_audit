@@ -1,0 +1,29 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec068a
+# Quantum Information Science and Engineering
+DIRECTORS Kalman Varga and Daniel Fleetwood
+Affiliated Faculty
+PROFESSORS Daniel M. Fleetwood (Electrical and Computer Engineering), Richard F. Haglund, Jr. (Physics), Timothy P. Hanusa (Chemistry), Sokrates T. Pantelides (Physics), Kalman Varga (Physics), Sharon M. Weiss (Electrical and Computer Engineering), Shane Hutson (Physics), Dietmar Bisch (Mathematics), Xenofon Koutsoukos (Computer Science), Michael Stone (Chemistry), Philippe M. Fauchet (Electrical and Computer Engineering), Deyu Li (Mechanical Engineering)
+ASSOCIATE PROFESSORS Alfredo Gurolla (Physics) Jason G. Valentine (Mechanical Engineering), Joshua Caldwell (Mechanical Engineering)
+ASSISTANT PROFESSORS Raghav Kunnawalkam Elayavalli (Physics), Lauran Buchanan
+(Chemistry), Justus C. Ndukaife (Electrical and Computer Engineering), Piran Kidambi (Chemical and Biomolecular Engineering), David Hyde (Computer Science)
+Faculty in the School of Engineering and the College of Arts and Science offer an interdisciplinary minor in Quantum Information Science and Engineering. The minor is administered by the College of Arts and Science.
+Quantum technology is an emerging field that has the potential to revolutionize many areas of science and technology, from computing to sensing to communication. Quantum mechanics has played an important role in many areas of engineering for decades now, fueling an increasing number of fundamental breakthroughs, as available devices become smaller and individual particles can be precisely controlled in the lab. Newly observed phenomena are often best explained using quantum theory, facilitating new technologies, computational platforms and applications. A broad view of the diverse aspects of the field is provided: quantum physics, communication, quantum computation, simulation of physical systems, physics of qubit platforms, hardware technologies.
+This interdisciplinary program will give undergraduates from chemistry, computer science, electrical engineering, mathematics, materials science and physics an introduction to the core concepts underlying quantum computing, communication and sensing. Students will gain experience with quantum hardware and theory that prepares them for careers in the rapidly evolving quantum engineering industries.
+Quantum Information Science and Engineering Minor
+The minor in quantum information science and engineering requires a total of 15 credit hours, distributed as follows:
+QISE core (three courses / 9 credit hours to be selected from the following four options):
+CS 3891, when the topic is Quantum computing,
+ECE 4335 Fundamentals of Quantum Engineering
+PHYS 2255 Modern Physics and the Quantum World OR PHYS 3651 Quantum Mechanics I
+PHYS 2300 Quantum Computation
+Elective courses (6 credit hours) selected from the following:
+CHEM 3300 Physical Chemistry: Quantum Mechanics, Spectroscopy, and Kinetics
+CS 3250 Algorithms
+ECE 4283 Principles and Models of Semiconductor Devices
+ECE 4288 Optoelectronics
+Math 3320 Error-correcting codes and Cryptography
+PHYS 2210 Modern Optics
+PHYS 3640 Physics of Condensed Matter
+PHYS 3652 Quantum Mechanics 2
+With director’s permission, and under the policies governing undergraduate registration in graduate courses, CHEM 5320 Quantum Chemistry may serve as an elective.
+Courses taken to satisfy relevant degree requirements for majors in the College of Arts and Science and the School of Engineering may also be counted toward fulfilling the minor.

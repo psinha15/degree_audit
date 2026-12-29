@@ -1,0 +1,201 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec04f1
+# Degree Programs in Engineering
+Degree Programs in Engineering
+Undergraduate Degrees
+Declaration of Major
+The First Year
+Mathematics and Physics
+Liberal Arts Core
+Immersion
+Open Electives
+Cross-Listed Courses
+Officer Education
+Master of Engineering
+Digital Learning Programs
+Bachelor of engineering degree programs are offered in the areas of biomedical, chemical, civil, electrical and computer, environmental, and mechanical engineering. Many of these programs allow considerable flexibility—but students are required to include in their courses of study those bodies of knowledge fundamental to that discipline.
+Bachelor of science degree programs are offered in computer science (administered by the College of Connected Computing) and engineering science. The latter interdisciplinary engineering discipline allows strong concentration in other areas of engineering or outside of the School of Engineering. 
+The school offers the master of engineering (M.Eng.), with emphasis on engineering design and practice, in most areas of study. The Graduate School, through departments of the School of Engineering, offers the research-oriented Ph.D. and M.S. degrees in eight major fields. Degree programs offered by the School of Engineering are shown below.
+Degree Programs in Engineering
+ | 
+B.E.
+ | 
+B.S.
+ | 
+M.Eng.
+ | 
+M.S.
+ | 
+Ph.D.
+ | 
+Biomedical Engineering
+ | 
+•
+ | 
+ | 
+•
+ | 
+•
+ | 
+•
+ | 
+Chemical Engineering
+ | 
+•
+ | 
+ | 
+•
+ | 
+•
+ | 
+•
+ | 
+Civil Engineering
+ | 
+•
+ | 
+ | 
+•
+ | 
+•
+ | 
+•
+ | 
+Computer Science*
+ | 
+ | 
+•
+ | 
+ | 
+•
+ | 
+•
+ | 
+Cyber-Physical Systems
+ | 
+ | 
+ | 
+•
+ | 
+ | 
+ | 
+Electrical and Computer Engineering
+ | 
+•
+ | 
+ | 
+ | 
+•
+ | 
+•
+ | 
+Engineering in Surgery and Intervention
+ | 
+ | 
+ | 
+•
+ | 
+ | 
+ | 
+Engineering Management
+ | 
+ | 
+ | 
+•
+ | 
+ | 
+ | 
+Engineering Science
+ | 
+ | 
+•
+ | 
+ | 
+ | 
+ | 
+Environmental Engineering
+ | 
+•
+ | 
+ | 
+•
+ | 
+•
+ | 
+•
+ | 
+Interdisciplinary Materials Science
+ | 
+ | 
+ | 
+ | 
+•
+ | 
+•
+ | 
+Mechanical Engineering
+ | 
+•
+ | 
+ | 
+•
+ | 
+•
+ | 
+•
+ | 
+Risk, Reliability, and Resilience Engineering
+ | 
+ | 
+ | 
+•
+ | 
+ | 
+ | 
+*Students in the Class of 2030 and earlier pursuing the Bachelor of Science in Computer Science will be students in the School of Engineering. Students admitted as first-time in college first-year students in Fall 2027 pursuing a major in computer science will be students in the College of Connected Computing. In all years, faculty of the Department of Computer Science oversee the B.S. in Computer Science degree program.
+Undergraduate Degrees
+Declaration of Major
+Engineering students declare a major as part of the application process prior to admission. In their first year, engineering students are expected to take coursework appropriate to the major they declared. Students wishing to change into a different major within the School of Engineering may do so after March 1st in their first year. Students wishing to change, add, or drop a major use the online process provided by the Office of the University Registrar. The same process is used for minors and a similar process for focus areas.
+The First Year
+Most courses normally scheduled for the first year are common to both the B.E. and B.S. degree programs. While the curriculum for the first year is generally the same for all students, there are important variations. For example, some major programs require a full year of introductory chemistry; others do not. Students should become familiar with requirements of those programs in which they have an interest and confer with their adviser at the time of enrollment and throughout the first year to plan a program of study that will keep options open as long as possible.
+Specimen curricula for the engineering programs are given in the Courses of Study section. Requirements for the B.E. and B.S. degrees for the various programs vary in the minimum amount of hours and in specific course requirements in the basic sciences and in mathematics.
+Included in the first year for all majors is the course Engineering Science 1401–1403 Introduction to Engineering, which introduces the student to design tools used in all areas of engineering.
+Mathematics and Physics
+Entering engineering students are directed to the appropriate level mathematics course. Students having one full year or more of high school credit in analytic geometry and calculus may qualify for advanced placement in a regular sequence by scoring well on the Advanced Placement Examination.
+Students with high mathematical ability and achievement as demonstrated by testing credit or credit by examination through the Department of Mathematics may begin in the next mathematics course for which they qualify (e.g., MATH 1301 or 2300). For more information, see the testing credit information under Advanced Credit in the Admissions section of this catalog and course descriptions under Mathematics in the Arts and Science section of this catalog. For majors requiring Math 2420 (Methods of Ordinary Differential Equations), students may select Math 2400 (Differential Equations with Linear Algebra) or Math 2610 (Ordinary Differential Equations) as a substitute.
+First-year students with a test score of 5 on the Calculus-BC Advanced Placement examination and who wish to pursue the honors track of a second major in mathematics may take MATH 2500-2501, which will cover the material from MATH 2300 and 2600 but in a deeper and integrated fashion. Note that while linear algebra is required for some VUSE majors, no VUSE major specifically requires MATH 2600. Students considering this option must discuss this with the Director of Undergraduate Studies in Mathematics and the School of Engineering Office of Academic Services.
+Students with inadequate backgrounds in mathematics may be required to take Math 1005 (Pre-calculus Mathematics) or Math 1050 (Algebra Workshop). Taking either of these courses, if required, constitutes an additional requirement for graduation; otherwise, these courses cannot be credited toward a degree in the School of Engineering.
+Mathematics courses at the level of Calculus I or higher can be credited toward School of Engineering degrees. Courses below this standard, including College Algebra, Geometry, Survey of Calculus (Math 1100), and Probability and Statistical Inference (Math 1011) will not be credited toward the degree. This policy does not exclude advanced courses such as Abstract Algebra, Linear Algebra, or Transformation Geometry from counting toward the degree.
+Students with greater interest in physics may enroll in Phys 1911, 1912, 1912L, and 2255L (Principles of Physics I and II and labs) as substitutes for Phys 1601, 1602, 1601L, and 1602L (General Physics I and II and labs), respectively. Students should consult with their Academic Adviser before taking this more advanced Physics sequence.
+Pre-calculus courses Phys 1010, 1010L, 1020, 1020L, 2051, 2052, 2053, and 2054 cannot be credited toward a degree in the School of Engineering.
+Liberal Arts Core
+In order to provide the elements of a general education considered necessary for responsible practice as an educated engineer, the School of Engineering requires each student to complete a comprehensive math and science foundation as set by the requirements of their specific major and at least 18 hours in the Liberal Arts Core comprising:
+At least 3 hours selected from courses classified in the AXLE Curriculum Course Distribution as Humanities and Creative Arts (HCA) or classified as Liberal Education - Humanities and Fine Arts (LE-HFA), with the exception of CMST 1500, 2100, 2110, and 2120, and
+At least 3 hours selected from courses classified in the AXLE Curriculum Course Distribution as Social and Behavioral Sciences (SBS) or classified as Liberal Education - Social and Behavioral Sciences (LE-SBS).
+The remaining hours are to be selected from:
+Courses classified in the AXLE Curriculum Course Distribution as Humanities and Creative Arts (HCA), International Cultures (INT), History and Culture of the United States (US), Social and Behavioral Sciences (SBS), and Perspectives (P)
+CS 1151, ENGM 2440, and ES 1151
+ARA, CHEB, CHIN, FREN, GER, GRK, HEBR, HNUR, ITA, JAPN, KICH, KOR, LAT, RUSS, SNSK, and SPAN courses numbered 1101; CHIN and JAPN courses numbered 1011 and 1012; and ENGL and SPAN courses numbered 1100
+AP Credit for AADS 2000 (earned from the AP African American Studies exam).
+Peabody College courses in Psychology (PSY-PC) numbered 1205, 1207, 1250, 2200, 2250, 2300, 2400, 2500, 2550, 2600, and 3150, and in Human and Organizational Development (HOD) numbered 1250, 1300, 2100, 2260, 2400, 2500, 2700, and HODC 3232
+All MUSO, COMP, MREP, MUTH, and performance courses in the Blair School of Music, except MUSO 1001
+MS 1510, NS 1690
+Completing the above requirements along with the necessary math and science foundation ensures that each School of Engineering student completes a coherent body of 47 or more credit hours of general education courses that incorporate a breadth of knowledge.
+Immersion
+Immersion Vanderbilt (vanderbilt.edu/immersion) allows students to pursue a multi-year path to be curious, to develop their passions and to learn by experience. To fulfill the university requirement of Immersion Vanderbilt, a student must participate in immersive experiences and then complete a culminating project that is based on one specific immersive experience as described in the Special Programs for Undergraduates section near the start of this catalog.
+The experiential learning may focus on one or more areas of student interest. Most engineering students will take advantage of a four-year engineering design experience to satisfy the requirements of Immersion Vanderbilt. Each engineering major offers such a multi-year experience within its curriculum. Students whose plans include professional development may also pursue industrial internships. A research path can engage the student in discovery through research in engineering or other fields. While most engineering students will select an immersion experience associated with their major, students can pursue an Immersion plan outside their home program. For example, students interested in creative expression might develop a performance piece, exhibit, or artistic work, while those interested in international study may explore firsthand the culture, language, and history of other countries. Students interested in such immersion plans should consult the Immersion Vanderbilt team.
+The Immersion Vanderbilt process includes immersive experiences and a culminating project. Senior design projects in the School of Engineering satisfy the final project requirement for Immersion Vanderbilt, with students presenting the results of their design project at the school's Design Day or Computer Science Immersion Showcase. For students completing other immersion projects, Immersion Vanderbilt coordinates other events open to the entire campus where students display their projects. Upon completion of the project, Immersion Vanderbilt conveys that the requirements have been met by showing completion of the Immersion Vanderbilt graduation requirement on the student's degree audit.
+Open Electives
+Courses taken beyond specified courses and restricted (such as program, technical, and liberal arts) electives for the major may be taken as open electives.
+Cross-Listed Courses
+Cross-listed courses within the School of Engineering and the College of Connected Computing are considered equivalent for purposes of meeting degree and minor requirements.
+Undergraduate courses for which the main subject code, course number, and title differ only by the NYC subject code suffix are considered equivalent for purposes of meeting degree requirements.
+Officer Education
+Course offerings in military science and naval science are described in the section on Special Programs for Undergraduates near the beginning of the catalog. All officer education courses designated as eligible for credit may be taken as open electives. In addition, some officer education courses in history and political science may be taken as part of the Liberal Arts Core while some officer education courses in engineering science may be taken as technical electives. AFROTC students may count 6 hours of the military courses as open electives.
+Master of Engineering
+The master of engineering (M.Eng.) is an advanced professional degree awarded by the School of Engineering and is designed for engineering professionals seeking to pursue advanced study while continuing in practice. It is also well suited for students entering directly from undergraduate programs who are interested in applied professional training. The program emphasizes engineering practice and professional development rather than research or academic teaching. The M.Eng. degree is offered in biomedical engineering, chemical engineering, civil engineering, cyber-physical systems, engineering in surgery and intervention, engineering management, environmental engineering, mechanical engineering, and risk, reliability, and resilience engineering.
+Students must complete 30 credit hours of approved coursework. A maximum of 6 credit hours of graduate-level coursework may be transferred from another institution, and all degree requirements must be completed within seven years. In addition, students must submit a substantial written design report based on a project approved by the student’s project adviser.
+Regular admission to the Master of Engineering program normally requires completion of an approved undergraduate degree in engineering or a related scientific discipline, a minimum B average in undergraduate coursework relevant to the student’s career goals, and favorable recommendations that demonstrate professional promise and preparedness for graduate study. Relevant professional work experience prior to application may also be considered. For information about admission requirements, application procedures, and deadlines for the Master of Engineering programs, please visit https://engineering.vanderbilt.edu/academics/master-of-engineering-degree.
+Current undergraduate students in the School of Engineering may be eligible to earn the Master of Engineering degree through the Integrated Bachelor and Master of Engineering program described in the next section of this catalog.
+International students who did not graduate from an institution in a country where English is an official language must demonstrate English proficiency by earning a minimum score of 89 on the TOEFL or 7 on the IELTS.
+Digital Learning Programs
+The School of Engineering offers two online degree programs: a Master of Engineering (M.Eng.) in Engineering Management and a Master of Science (M.S.) in Electrical and Computer Engineering. Courses in these digital learning programs are available only to students enrolled in the online degree programs. For information about admission requirements, application procedures, and application deadlines for the School of Engineering digital learning programs, please visit the website engineeringonline.vanderbilt.edu.

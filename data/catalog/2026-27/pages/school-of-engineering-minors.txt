@@ -1,0 +1,408 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec067e
+# School of Engineering Minors
+Digital Fabrication
+Electrical and Computer Engineering
+Energy and Environmental Systems
+Engineering Management
+Environmental Engineering
+Innovation and Design Strategy
+Materials Science and Engineering
+Nanoscience and Nanotechnology
+Nuclear Energy Systems
+Quantum Information Science and Engineering
+A minor consists of a minimum of 15 credit hours within a recognized area of knowledge. A minor offers students more than a casual introduction to an area, but less than a major. A minor is not a degree requirement, but students may elect to complete one or more. Courses may not be taken on a Pass/Fail basis. A minor for which all designated courses are completed with a grade point average of at least 2.000 will be entered on the transcript at the time of graduation.
+When a minor is offered in a discipline that offers a major, only those courses that count toward the major may be counted toward the minor. Students should refer to the appropriate sections of this catalog for specific requirements. Minors are offered in digital fabrication, electrical and computer engineering, energy and environmental systems, engineering management, environmental engi­neering, innovation and design strategy, materials science and engineering, nanoscience and nanotechnology, nuclear energy systems, quantum information science and engineering, and most disciplines in the College of Arts and Science, Blair School of Music, College of Connected Computing, and Peabody College.
+Students declare their intention to pursue a minor by completing the online Major/Minor Declaration/Change workflow process found here: https://registrar.vanderbilt.edu/registration/forms.php. Departments and programs assign advisers to students who declare minors in their areas. Students are responsible for knowing and satisfying all requirements for the minors they intend to complete.
+Digital Fabrication Minor
+DIRECTOR David A. Florian
+Affiliated Faculty
+PROFESSORS Scott A. Guelcher (Chemical and Biomolecular Engineering), Florence Sanchez (Civil Engineering)
+PROFESSOR OF THE PRACTICE Thomas J. Withrow (Mechanical Engineering)
+ASSOCIATE PROFESSOR Taylor Johnson (Computer Science)
+RESEARCH ASSOCIATE PROFESSORS Kevin C. Galloway (Mechanical Engineering), W. Timothy Holman (Electrical and Computer Engineering)
+ASSISTANT PROFESSORS OF THE PRACTICE Romina Del Bosque (Biomedical Engineering), David C. Florian (Chemical and Biomolecular Engineering)
+COURSES OFFERED: DF
+Industry 4.0, or the fourth industrial revolution, is rapidly changing how companies manage their supply chains and manufacture their products. New digital and physical technologies, including advanced materials, additive manufacturing, and software packages that employ machine learning to optimize both the geometry and function of parts and processes, have reached a level performance that enables their widespread integration throughout manufacturing operations. Digital fabrication is the process of converting ideas to physical products through computer-driven design and manufacturing. Every aspect of the design process can be simulated, from materials selection to the toolpaths used to manipulate those materials. Consequently, digital fabrication technologies more efficient manufacturing of prototypes and commercial parts. This minor is intended for students who are interested in 3D printing, computer aided design (CAD), and product development.
+The minor in Digital Fabrication prepares students for this area by providing both classroom and hands-on instruction in advanced technologies used to prototype physical devices through computer-controlled design and manufacturing. Students will learn how to scale-up production of their prototypes through both traditional and additive-based manufacturing techniques. Students will gain experience through foundational courses for the minor and expand their application through electives often related to their major. The Vanderbilt makerspace ecosystem provides students in the minor with hands-on experiences that allow them to design, construct, and iterate prototype devices using in-house state-of-the-art equipment. This laboratory component enhances the competitiveness of students to both employers and graduate schools.
+The minor in digital fabrication requires 15 credit hours, distributed as follows:
+1. Programming: One of CS 1100, DS 1100, CS 1103, CS 1105, or CS 2201 | 
+3 hours | 
+2. Prototyping Core: DF 2100, CHBE 4200 | 
+6 hours | 
+3. Elective courses: To be selected from the following list of approved subjects, which may include no more than one (3 hour) ENGM course | 
+6 hours | 
+Total: | 
+15 hours | 
+School of Engineering:
+BME 2210 Biomaterial Manipulation
+BME 3500 Biomedical Materials: Structure-Property Relationships and Applications
+BME 3750 Low Resource Bioengineering
+BME 3800 3D Computer Drafting in Design
+BME 4100 Lasers in Surgery and Medicine
+BME 4250 Mobile Application Design for Healthcare
+BME 4530 Synthetic Biology and Cell Design
+CE 4211 Mechanics of Composite Materials
+CE 4425 Building Information Modeling
+CHBE 4840 Synthesis and Applications of 2D Nanomaterials
+CHBE 4850 Semiconductor Materials Processing
+CHBE 4870 Polymer Science and Engineering
+CS 3258 or ECE 3258 Introduction to Computer Graphics
+CS 3259 Computer Animation Design and Technology
+CS 3270 Programming Languages
+CS 3274 or ECE 3274 Modeling and Simulation
+CS 4249 Projects in Virtual Reality Design
+DF 3860 Undergraduate Research in Digital Fabrication
+ECE 2123/2123L Digital Systems
+ECE 2218/2218L Microcontrollers
+ECE 4275 Microelectronic Systems
+ECE 4354 Computer Vision
+ECE 4375 Embedded Systems
+ECE 4377 FPGA Design
+ECE 4385 VLSI Design
+ENGM 3300 Technology Assessment and Forecasting
+ENGM 3600 Technology-Based Entrepreneurship
+ME 1151 Laboratory in Machining
+ME 2160 Introduction to Mechanical Engineering Design
+ME 3202 Machine Analysis and Design
+ME 3273 How to Make (Almost) Anything and Make it Matter
+ME 4251 Modern Manufacturing Processes
+College of Arts and Science:
+ANTH 3867 Digital Archaeology
+ARTS 1400 Ceramics
+ARTS 2400 Ceramics II
+CHEM 3630 Macromolecular Chemistry: Polymers, Dendrimers, and Surface Modifications
+CSET 3257 Virtual Reality Design
+MHS 2240 Bionic Bodies, Disability Cultures
+PHYS 2660 Experimental Nanoscale Fabrication and Characterization
+Electrical and Computer Engineering Minor
+DIRECTOR W. Timothy Holman
+The electrical and computer engineering minor requires a minimum of 15 hours of courses, including the completion of all laboratory corequisites for courses selected for the minor, distributed as follows:
+1. Programming: CS 1100, 1101, 1103 or 1105 | 
+3 hours | 
+2. Fundamentals of ECE: ECE 2101 | 
+1 hour | 
+3. Digital Systems: (ECE 2123, 2123L or CS 2123, 2123L) or Computer Architecture: (ECE 2281, 2281L or CS 2281, 2281L) | 
+4 hours | 
+4. Circuits: ECE 2112, 2112L | 
+4 hours | 
+5. At least 3 additional hours of ECE courses numbered above 2000 (excluding ECE 3860, 3861) | 
+3 hours | 
+Total: | 
+15 hours | 
+COURSES OFFERED: ECE
+Energy and Environmental Systems Minor
+DIRECTOR Lori Troxel
+The minor in energy and environmental systems is designed to provide students with a working knowledge of the fundamentals of energy systems and their impact on the environment. The future health and well-being of humanity hinge in large part on smart production and use of energy, water, and related resources, as these are central determinants of climate change, habitable space, and human and ecological health. This program examines the relationships among individual, institutional, and societal choices for energy production and use, and the impacts and benefits of these choices on the environment and health through climate, water quality, and natural resources. It requires a total of 15 semester hours of course work, some of which may be taken as electives associated with the student’s major program. Five courses are required: two core courses and three elective courses taken from at least 2 areas: Area I: Energy Systems, Area II: Environmental Engineering, and Area III: Environmental Survey.
+1. ENVE 4615 Environmental Assessments | 
+3 hours | 
+2. CE 4150 Energy Systems Engineering | 
+3 hours | 
+3. Three elective courses taken from at least 2 areas below | 
+9 hours | 
+Total: | 
+15 hours | 
+Area I: Energy Systems
+ECE 4267 Power System Analysis
+ME 3890 Special Topics: Nuclear Power
+ME 4260 Energy Conversion I
+ME 4264 Internal Combustion Engines
+ME 4265 Direct Energy Conversion
+Area II: Environmental Engineering
+CE 3705 Water Resources Engineering
+ENVE 3600 Fundamentals in Environmental Engineering
+ENVE 4305 Enterprise Risk Management
+ENVE 4605 Environmental Thermodynamics, Kinetics, and Mass Transfer
+ENVE 4620 Environmental Characterization and Analysis
+ENVE 4710 Hydrology
+ENVE 4800 Nuclear Environmental Engineering
+ME 4262 Environmental Control
+Area III: Environmental Survey
+ANTH 4154 Energy, Environment, and Culture
+CE 4100 Geographic Information Systems
+CE 4430 High Performance and Green Buildings
+EES 1080 Earth and the Atmosphere
+EES 2110 Introduction to Climate Change
+PHIL 3611 Environmental Philosophy
+SOC 3315 Human Ecology and Society
+Engineering Management Minor
+DIRECTOR Yiorgos Kostoulas
+Affiliated Faculty
+PROFESSORS Phillipe M. Fauchet, Paul M. Nakasone
+PROFESSORS OF THE PRACTICE David A. Berezov, Lori Ferranti, Yiorgos Kostoulas, David A. Owens, Christopher J. Rowe
+ASSOCIATE PROFESSORS OF THE PRACTICE Lynne Cooper, Courtney L. Johnson, Grayson McClain, Joanne Wang
+ASSISTANT PROFESSOR OF THE PRACTICE Lina Deng
+ADJUNCT INSTRUCTORS Mandy Lalrindki, Alexandra A. Sargent-Capps, Catherine Weisbrodt
+ADJOINT PROFESSORS OF THE PRACTICE: John A. Bers, Kenneth R. Pence
+Engineering management is an interdisciplinary program of study designed to expose engineering students to the concepts and theories of the management of the engineering function, the critical elements of technology development and innovation, and the implementation of such ideas in manufacturing, engineering, and technology environments. Approximately two-thirds of all engineers spend a substantial portion of their professional careers as managers. In the complex, competitive world of technology-driven industry, skilled engineers who understand the essential principles of management and business have a competitive advantage.
+The program in engineering management prepares students to work effectively in developing, implementing, and modifying technologies and systems. The ability to manage and administer large technical engineering and research projects and budgets will continue to challenge engineering management skills.
+The engineering management minor is designed to provide a working knowledge of the fundamentals of management and innovation.
+The minor program consists of 15 hours of course work, some of which may be taken as electives associated with the student’s major program. Five courses are required: four core courses and the remaining course chosen from a list of electives.
+1. ENGM 2210 Technology Strategy | 
+3 hours | 
+2. ENGM 2440 Applied Behavioral Science | 
+3 hours | 
+3. ENGM 3010 Systems Engineering or ENGM 3000 Enterprise System Design | 
+3 hours | 
+4. ENGM 3700* Program and Project Management | 
+3 hours | 
+5. One course from the list below | 
+3 hours | 
+Total: | 
+15 hours | 
+The student must select one of the following courses:
+ENGM 2160 Engineering Economy
+ENGM 3100 Accounting and Finance for Engineers
+ENGM 3200 Technology Marketing
+ENGM 3300 Technology Assessment and Forecasting
+ENGM 3350 Organizational Behavior
+ENGM 3600 Technology-Based Entrepreneurship
+ENGM 3650 Operations and Supply Chain Management
+ENGM 4500** New Product Design and Development
+CE 4300 Reliability and Risk Case Studies
+ENVE 4305 Enterprise Risk Management
+ES 1151 Engineering Ethics
+ES 2900 Engineering and Public Policy
+ES 3885 Structure Internship (3 hours only)
+*Students majoring in civil engineering may substitute CE 4400 for ENGM 3700.
+**Students may substitute IDS 4500 for ENGM 4500.
+Environmental Engineering Minor
+DIRECTOR Eugene J. LeBoeuf
+A minor in environmental engineering is available to all non-civil and non-environmental engineering students. It requires a total of 15 hours of environmental engineering courses, comprising 6 hours of required courses and 9 hours of electives, chosen from the following list:
+1. ENVE 3600 Environmental Engineering | 
+3 hours | 
+2. ENVE 4600 Environmental Chemistry | 
+3 hours | 
+3. Three elective courses from the list below | 
+9 hours | 
+Total: | 
+15 hours | 
+Elective Courses (9 hours)
+CE 3705 Water Resources Engineering
+CE 4100 Geographic Information Systems
+ENVE 4305 Enterprise Risk Management
+ENVE 4605 Environmental Thermodynamics, Kinetics, and Mass Transfer
+ENVE 4610 Biological Processes in Environmental Systems
+ENVE 4615 Environmental Assessments
+ENVE 4620 Environmental Characterization and Analysis
+ENVE 4625 Environmental Separations Processes
+ENVE 4700 Energy and Water Resources
+ENVE 4705 Physical Hydrology
+ENVE 4710 Hydrology
+ENVE 4715 Groundwater Hydrology
+ENVE 4720 Surface Water Quality Modeling
+ENVE 4800 Nuclear Environmental Engineering
+Innovation and Design Strategy Minor
+DIRECTOR Kevin C. Galloway
+Affiliated Faculty
+RESEARCH ASSOCIATE PROFESSOR Kevin C. Galloway (Mechanical Engineering)
+PROFESSORS OF THE PRACTICE Yiorgos Koustoulas (Engineering Science and Management), David A. Owens (Engineering Science and Management), Thomas J. Withrow (Mechanical Engineering)
+Courses offered: IDS
+Design Thinking is an essential approach to innovation and problem-solving that places human needs at the center of the creative process. It emphasizes understanding users, redefining problems, and iteratively developing solutions to complex challenges. Organizations across academia, government, and industry have embraced design thinking to foster innovation and improve user experiences.
+The interdisciplinary Innovation and Design Strategy (IDS) minor introduces students to the mindsets, methods, and practices of human-centered design. Through hands-on, project-based coursework, students learn to empathize with users, generate and prototype ideas, and communicate solutions effectively. Students develop skills in visual communication, collaborative teamwork, and critical analysis that can be applied to challenges in technology, business, public policy, and more.
+The minor in IDS prepares students to become adaptable, creative problem solvers in any career path, equipping them with a design thinking mindset and toolkit that gives them a competitive edge. As a result, graduates will be ready for roles in fields such as product design, user experience (UX), research and development, social innovation, consulting, or entrepreneurship.
+The IDS minor requires fifteen (15) credit hours, distributed as follows:
+Innovation Foundation
+ | 
+IDS 2300 Design Discovery
+ | 
+3 hours
+ | 
+Design Realization (select at least 1)
+ | 
+IDS 2273/ME 2273 How to Make (Almost) Anything
+DF 2100 Rapid Prototyping
+ | 
+3 hours
+ | 
+Experiential (select at least 1)
+ | 
+IDS 2373/ME 2373 Make It Real and Make It Matter
+IDS 3300 Enterprise Design Thinking
+IDS 4500/ENGM 4500 New Product Design and Development
+HODC 3262 Social Entrepreneurship: Principles and Application
+HODC 3352 Philanthropy and Social Problem Solving
+NANO 2500 Nanoscale Innovation and Making
+ | 
+3 hours
+ | 
+Elective Courses
+ | 
+Two (2) to be selected from the following list of approved courses
+ | 
+3 hours
+ | 
+ | 
+Total:
+ | 
+15 hours
+ | 
+Note: If more than one course from the Design Realization and/or the Experiential offerings is completed, then the additional course(s) will count towards the elective requirement.
+Elective Courses (6 credit hours)
+School of Engineering
+BME 3800 3D Computer Drafting in Design
+BME 3302 Instrumentation II
+BME 3890 Special Topics - Mobile Health: Hardware and Firmware
+CE 2120 Sustainable Design in Civil and Environmental Engineering
+CHBE 4200 Additive and Polymer-based Manufacturing
+DF 2100 Rapid Prototyping
+DF 3890 Special Topics - Subtractive Manufacturing
+ENGM 2210 Technology Strategy
+ENGM 3000 Enterprise Systems Design
+ENGM 3010 Systems Engineering
+ENGM 3600 Technology-Based Entrepreneurship
+ENGM 4500 New Product Design and Development
+ENGM 3300 Technology Assessment and Forecasting
+ENGM 3350 Organizational Behavior
+ENGM 3650 Operations and Supply Chain Management
+ENGM 3700 Program and Project Management
+ENVE 3610 Sustainable Development
+ES 3890 Special Topics - Prototyping Hardware Technologies
+ES 3890 Special Topics - Wearable Product Design
+ME 2160 Introduction to Mechanical Engineering Design
+ME 3204 Mechatronics
+NANO 2500 Nanoscale Innovation and Making
+College of Connected Computing
+CS 4376 Foundations of Human-Computer Interaction
+CS 4247 Data Visualization
+CS 4249 Projects in Virtual Reality Design
+College of Arts and Science
+ARTS 1505 Graphic Design: Form
+ARTS 1515 Graphic Design: Typography
+ARTS 2505 Graphic Design: Systems and Structures
+ARTS 2515 Graphic Design: Practicum
+CMST 3800 Art, Media, and Advocacy
+CSET 3257 Virtual Reality Design
+Peabody College
+HOD 2500 Systematic Inquiry
+HODC 3202 Community Development Theory
+HODC 3262 Social Entrepreneurship: Principles and Action
+HODC 3352 Philanthropy and Social Problem Solving
+HODC 3650 Community Leadership and Development Seminar - Building a Design Culture
+HODH 3221 Health Service Delivery to Diverse Populations
+Owen Graduate School of Management
+BUS 2320 Innovation Strategy
+Materials Science and Engineering Minor
+DIRECTOR OF UNDERGRADUATE STUDIES Bridget R. Rogers
+DIRECTOR OF GRADUATE STUDIES Joshua D. Caldwell
+Affiliated Faculty
+PROFESSORS Joshua D. Caldwell (Mechanical Engineering) David E. Cliffel (Chemistry), Craig L. Duvall (Biomedical Engineering), Philippe M. Fauchet (Electrical and Computer Engineering), Daniel M. Fleetwood (Electrical and Computer Engineering), Scott A. Guelcher (Chemical and Biomolecular Engineering), Richard F. Haglund, Jr. (Physics), G. Kane Jennings (Chemical and Biomolecular Engineering), Weng P. Kang (Electrical and Computer Engineering), Paul E. Laibinis (Chemical and Biomolecular Engineering), Deyu Li (Mechanical Engineering), Sandra J. Rosenthal (Chemistry), Florence Sanchez (Civil Engineering), Jason D. Valentine (Mechanical Engineering), Sharon M. Weiss (Electrical and Computer Engineering)
+ASSOCIATE PROFESSORS Leon Bellan (Mechanical Engineering), Janet E. MacDonald (Chemistry), Bridget R. Rogers (Chemical and Biomolecular Engineering), Greg Walker (Mechanical Engineering)
+RESEARCH ASSOCIATE PROFESSORS Carlos Silvera Batista (Chemical and Biomolecular Engineering), Enxia Zhang (Electrical and Computer Engineering)
+ASSISTANT PROFESSOR Mona Ebrish (Electrical and Computer Engineering)
+COURSES OFFERED: MSE
+Materials have been key to the solutions to many societal problems. Many of the barriers to widespread incorporation of alternate and renewable energy, from higher-capacity, more robust, less expensive batteries for energy storage, to high efficiency/low cost solar devices, involve the need for new materials. Materials will play an ever-increasing role in health care. New medical devices, drug delivery systems, and synthetic biological tissue are just a few of the health-related applications in need of new materials for their success. In addition, materials challenges are front and center in the ever-evolving areas of electronic devices. Engineers and scientists with knowledge of materials science and engineering concepts are needed to address these and many more materials challenges.
+Materials science and engineering is an interdisciplinary program with affiliated faculty from all engineering disciplines, as well as faculty from chemistry, and physics. Two undergraduate options involving materials science and engineering are available. Students pursuing a B.S. in engineering science may choose a program concentration in materials science and engineering. This option requires the student to take MSE 1500, 1500L, and 2500, and other materials science and engineering elective courses to complete their 24 hours of engineering program electives. Students pursuing a B.E. in an engineering discipline can earn a minor in materials science and engineering.
+The minor in materials science and engineering provides the student with an understanding of engineering materials. It complements and adds to the student’s major in one of the engineering disciplines, exposing the student to an interdisciplinary approach to problem solving. The minor program in materials science and engineering requires 16 hours of program courses, of which 7 hours are devoted to MSE 1500, 1500L and MSE 2500. No more than 10 hours below the 2500 level may be applied to the minor.
+1. MSE 1500, 1500L Materials Science I and Laboratory | 
+4 hours | 
+2. MSE 2500 Materials Science II | 
+3 hours | 
+3. Three elective courses from the list below* | 
+9 hours | 
+Total: | 
+16 hours | 
+Electives
+MSE 3860 Undergraduate Research
+MSE 3889-3890 Special Topics
+BME 2100 Biomechanics
+BME 3500 Biomedical Materials: Structure, Property, and Applications
+BME 4200 Principles and Applications BioMicroElectro Mechanical Systems (BioMEMS)
+BME 4500 Nanobiotechnology
+CHBE 4200 Additive and Polymer-based Manufacturing
+CHBE 4825 Biomaterials for Drug Delivery
+CHBE 4840 Synthesis and Applications of 2D Nanomaterials
+CHBE 4850 Semiconductor Materials Processing
+CHBE 4860 Molecular Aspects of Chemical Engineering
+CHBE 4870 Polymer Science and Engineering
+CHBE 4880 Corrosion Science and Engineering
+CE 2205 Mechanics of Materials
+CE 3205 Structural Design
+CE 4200 Advanced Structural Steel Design
+CE 4210 Advanced Reinforced Concrete Design
+CE 4211 Mechanics of Composite Materials
+ECE 4283 Principles and Models of Semiconductor Devices 
+ECE 4284 Integrated Circuit Technology and Fabrication
+ME 3202 Machine Analysis and Design
+ME 4251 Modern Manufacturing Processes
+ME 4275 Finite Element Analysis
+CHEM 3010 Inorganic Chemistry
+CHEM 3300 Physical Chemistry: Quantum Mechanics, Spectroscopy, and Kinetics
+CHEM 3630 Macromolecular Chemistry: Polymers, Dendrimers, and Surface Modification
+PHYS 2250W Introduction to Quantum Physics and Applications I
+PHYS 2290 Electricity, Magnetism, and Electrodynamics
+PHYS 3640 Physics of Condensed Matter
+*Please contact the MSE Director of Undergraduate Studies with requests to accept courses not on this list for elective credit.
+Nanoscience and Nanotechnology Minor
+DIRECTORS Paul E. Laibinis, Sandra J. Rosenthal
+Affiliated Faculty
+PROFESSORS Joshua D. Caldwell (Mechanical Engineering), David E. Cliffel (Chemistry), Craig L. Duvall (Biomedical Engineering), Philippe M. Fauchet (Electrical and Computer Engineering), Daniel M. Fleetwood (Electrical Engineering), Scott A. Guelcher (Chemical and Biomolecular Engineering), Richard F. Haglund, Jr. (Physics), Timothy P. Hanusa (Chemistry), Frederick R. Haselton (Biomedical Engineering), De-en Jiang (Chemical and Biomolecular Engineering), G. Kane Jennings (Chemical and Biomolecular Engineering), Paul E. Laibinis (Chemical and Biomolecular Engineering), Deyu Li (Mechanical Engineering), Ethan S. Lippmann (Chemical and Biomolecular Engineering), Sokrates T. Pantelides (Physics), Sandra J. Rosenthal (Chemistry), Florence Sanchez (Civil and Environmental Engineering), Ronald D. Schrimpf (Electrical Engineering), Jason G. Valentine (Mechanical Engineering), Kalman Varga (Physics), Sharon M. Weiss (Electrical and Computer Engineering), John P. Wikswo, Jr. (Physics), John T. Wilson (Chemical and Biomolecular Engineering), David W. Wright (Chemistry)
+ASSOCIATE PROFESSORS Leon Bellan (Mechanical Engineering), Janet E. MacDonald (Chemistry), Justus C. Ndukaife (Electrical and Computer Engineering), Bridget R. Rogers (Chemical and Biomolecular Engineering), D. Greg Walker (Mechanical Engineering)
+ASSISTANT PROFESSORS Asheley P. Chapman (Chemical and Biomolecular Engineering), Lauren Buchanan (Chemistry), Xiaoguang Dong (Mechanical Engineering), Mona Ebrish (Electrical and Computer Engineering), Yang Han (Chemical and Biomolecular Engineering), Bin Ouyang (Chemical and Biomolecular Engineering), Marjan Rafat (Chemical and Biomolecular Engineering), Mengshan Ye (Chemistry)
+RESEARCH PROFESSOR James R. McBride (Chemistry)
+RESEARCH ASSOCIATE PROFESSOR Carlos A. Silvera Batista (Chemical and Biomolecular Engineering)
+RESEARCH ASSISTANT PROFESSOR Dmitry Koktysh (Chemistry)
+COURSES OFFERED: NANO
+Faculty in the School of Engineering and the College of Arts and Science offer an interdisciplinary minor in nanoscience and nanotechnology. The minor is administered by the School of Engineering.
+Nanoscience and nanotechnology are based on the ability to synthesize, organize, characterize, and manipulate matter systematically at dimensions of ~1 to 100 nm, creating uniquely functional materials that differ in properties from those prepared by traditional approaches. At these length scales, materials can take on new properties that can be exploited in a wide range of applications such as for solar energy conversion, ultra-sensitive sensing, and new types of vaccines. These activities require the integration of expertise from various areas of science and engineering, often relying on methods of synthesis, fabrication, and characterization that are beyond those encountered in an individual course of study.
+Students who minor in nanoscience and nanotechnology learn the principles and methods used in this rapidly growing field. Its core originates in the physical sciences by providing key approaches for describing the behavior of matter on the nanoscale. Synthetic approaches are used to manipulate matter systematically, for creating uniquely functional nanomaterials that can be inorganic, organic, biological, or a hybrid of these. With a third component of characterization, a process for designing systems to have particular properties as a result of their composition and nanoscale arrangement emerges. Students are introduced to these areas through foundational and elective courses for the minor that are specified below, the latter of which can be selected to fulfill the degree requirements for their major.
+The minor in nanoscience and nanotechnology is supported by the Vanderbilt Institute of Nanoscale Science and Engineering (VINSE) that brings together faculty from the College of Arts and Science, the School of Engineering, and the Medical Center. A specialized laboratory facility maintained by VINSE provides students in the minor with capstone experiences that allow them to prepare and characterize a variety of nanostructured systems using in-house state-of-the-art instrumentation. This hands-on laboratory component enhances the attractiveness of students to both employers and graduate schools.
+The minor in nanoscience and nanotechnology requires a total of 15 credit hours, distributed as follows:
+1. NANO 3000 | 
+3 hours | 
+2. One of: CHEM 3610 or CHBE 4840 or NANO 2500 | 
+3 hours | 
+3. Three elective courses from the list below* | 
+9 hours | 
+Total: | 
+15 hours | 
+Elective Courses (9 hours)
+BME 4200 Principles and Applications of BioMicro ElectroMechanical Systems (BioMEMS)
+BME 4500 Nanobiotechnology
+CHBE 4830 Molecular Simulation
+CHBE 4840 Synthesis and Applications of 2D Nanomaterials
+CHBE 4850 Semiconductor Materials Processing
+CHBE 4860 Molecular Aspects of Chemical Engineering
+CHBE 4870 Polymer Science and Engineering
+CHBE 4880 Corrosion Science and Engineering
+CHEM 3610 Introduction to Nanochemistry
+CHEM 3300 Physical Chemistry: Quantum Mechanics, Spectroscopy, and Kinetics
+CHEM 3630 Macromolecular Chemistry: Polymers, Dendrimers, and Surface Modification
+CHEM 5610 Chemistry of Inorganic Materials
+ECE 4283 Principles and Models of Semiconductor Devices
+ECE 4284 Integrated Circuit Technology and Fabrication
+ECE 4288 Optoelectronics
+ECE 4385 VLSI Design
+ECE 6306 Solid-State Effects and Devices I
+IMS 5320 Nanoscale Science and Engineering
+IMS 6310 Atomic Arrangements in Solids
+ME 8320 Statistical Thermodynamics
+ME 8323 Micro/Nanoelectromechanical Systems
+ME 8365 Micro/Nanoscale Energy Transport
+PHYS 2255 Modern Physics and the Quantum World
+PHYS 2660 Experimental Nanoscale Fabrication and Characterization
+PHYS 3640 Physics of Condensed Matter
+Courses taken to satisfy relevant degree requirements for majors in the College of Arts and Science and the School of Engineering may also be counted toward fulfilling the minor.
+Nuclear Energy Systems Minor
+DIRECTOR Alan R. Bowers
+The minor in Nuclear Energy Systems is designed to provide students with a working knowledge of the fundamentals of nuclear energy and its impact on the environment. It requires 15 semester hours of coursework, some of which may be taken as electives associated with the student's major program. Five courses are required: three core courses (9 hours) and two elective courses (6 hours) taken from a list provided.
+1. CE 4150 Energy Systems Engineering | 
+3 hours | 
+2. ENVE 4850 Nuclear Energy Generation | 
+3 hours | 
+3. ENVE 4800 Nuclear Fuel Cycles | 
+3 hours | 
+3. Two elective courses from the list below | 
+6 hours | 
+Total: | 
+15 hours | 
+Elective Courses (6 hours)
+ENVE 4533 Nuclear Safety Analysis
+ENVE 4534 Nuclear Environment Law, Regulation and Practice
+ENVE 4615 Environmental Assessments
+ENVE 4805 Storage, Treatment and Disposal of Radioactive Waste
+ENVE 4860 Nuclear Construction and Project Management
+ENVE, CE, or ME 3860 Undergraduate Research (3 hours maximum) Topic must be approved by program director
+ME 3248 Heat Transfer
+ME 4260 Energy Conversion
+Quantum Information Science and Engineering Minor
+Faculty in the School of Engineering and the College of Arts and Science offer an interdisciplinary minor in Quantum Information Science and Engineering (QISE). The minor is administered by the College of Arts and Science. See the A&S section of the catalog for details.

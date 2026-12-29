@@ -1,0 +1,51 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04fb
+# The First Year
+The first-year curriculum for all engineering disciplines is:
+Specimen Curriculum
+FALL SEMESTER | 
+ | 
+Semester hours | 
+CHEM 1601, 1601L | 
+General Chemistry and Laboratory | 
+4 | 
+MATH 1300 | 
+Accelerated Single-Variable Calculus I | 
+4 | 
+ES 1401-1403 | 
+Introduction to Engineering | 
+3 | 
+ | 
+Elective (Liberal Arts Core Elective preferred) | 
+3 | 
+ES 1115 | 
+First-year Engineering Seminar (optional) | 
+1 | 
+VV 0700 | 
+Vanderbilt Visions | 
+0 | 
+ | 
+Total | 
+14-15 | 
+SPRING SEMESTER | 
+ | 
+Semester hours | 
+Basic Science‡ | 
+Basic Science Course with Laboratory (requirements depend upon major) | 
+4 | 
+MATH 1301 | 
+Accelerated Single-Variable Calculus II | 
+4 | 
+PHYS 1601, 1601L | 
+General Physics I and Laboratory | 
+4 | 
+CS 1100, 1101, 1103, or 1105* | 
+Computer Science Course | 
+3 | 
+ES 1001 | 
+Engineering iCommons Seminar (optional) | 
+1 | 
+ | 
+Total | 
+15-16 | 
+‡ Biomedical engineering, chemical engineering, and environmental engineering majors must take CHEM 1602 and 1602L; electrical and computer engineering, and mechanical engineering majors must take MSE 1500 and 1500L or CHEM 1602 and 1602L; civil engineering majors must take MSE 1500 and 1500L; and engineering science majors should consult their program’s basic science and technical elective requirements for approved courses.
+* Computer science and electrical and computer engineering majors must take CS 1101 or 1105. Chemical engineering, civil engineering, and environmental engineering majors must take CS 1100 or 1101 or 1103.

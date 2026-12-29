@@ -1,0 +1,35 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0507
+# Engineering Science and Management
+Engineering Science Major (Bachelor of Science)
+Engineering Management
+Communication of Science and Technology
+Curriculum Requirements
+DIRECTOR Yiorgos Kostoulas
+PROFESSORS Phillipe M. Fauchet, Paul M. Nakasone
+PROFESSORS OF THE PRACTICE David A. Berezov, Lori Ferranti, Yiorgos Kostoulas, David A. Owens, Christopher J. Rowe
+ASSOCIATE PROFESSORS OF THE PRACTICE Lynne Cooper, Courtney L. Johnson, Grayson McClain, Joanne Wang
+ASSISTANT PROFESSOR OF THE PRACTICE Lina Deng
+ADJUNCT INSTRUCTORS Heather Brennan, Andreas Garstenauer, Mandy Lalrindiki, Alexandra A. Sargent-Capps, Catherine Weisbrodt
+ADJOINT PROFESSORS OF THE PRACTICE John A. Bers, Kenneth R. Pence
+The Division of Engineering Science and Management administers the engineering science major, the engineering management minor, and the first-year introduction to engineering course. The division oversees non-traditional engineering study and advises students on course selection to meet specific career goals that traditional engineering majors may not provide.
+COURSES OFFERED: ENGM, ES
+Engineering Science Major (Bachelor of Science)
+The engineering science major is flexible and interdisciplinary—offering students the opportunity to select a program of study to meet special interests or objectives. Many students choose a program of study in engineering management, communication of science and technology, various engineering concentrations, environmental science or materials science; however, students may develop unique plans of study to specialize in areas for which facilities and faculty competence exist but which are not covered within a single existing degree program at Vanderbilt. Engineering science graduates may establish careers in engineering or science, interface with engineers (e.g., in marketing and sales), or use their analytical and problem-solving skills to build future professional careers. Defined areas of concentration exist in engineering management, communication of science and technology, secondary education, and materials science and engineering. Individual programs have been developed for students interested in careers in engineering mathematics, environmental engineering, transportation engineering, teaching, technical communications, and other areas requiring nontraditional combinations of engineering courses. Because of the flexible nature of the engineering science programs of study, accreditation has not been sought for these programs of study, and engineering science majors will not qualify for engineering licensure in most states.
+Engineering Management. Engineering management is an interdisciplinary program of study designed to give students the tools to manage technology development and innovation, to enhance manufacturing quality and productivity in a competitive international environment, and to implement these objectives successfully in an organization. Engineering management links engineering, science, and the management disciplines. In addition to the core science and math courses required of all engineering students, topics of study include entrepreneurship, human resources management, finance in technology-based organizations, technology strategy, communications, and operations.
+Communication of Science and Technology. Many careers that are attractive to graduates of the engineering science program require the communication of engineering and science to people who are not technically trained. The Communication of Science and Technology interdisciplinary program prepares engineering students for careers in areas such as technical consulting, high-technology marketing and sales, environmental law, and journalism. The program combines traditional engineering and science courses with communications and humanities courses in a flexible curriculum. Engineering science majors may select from a set of program electives identified by the faculty committee of the School of Engineering and the College of Arts and Science that supervises the program.
+Curriculum Requirements
+The B.S. in engineering science requires a minimum of 122 hours, distributed as follows:
+Basic Science (16 hours). CHEM 1601, 1601L plus 12 hours from BSCI 1510, 1510L, 1511, 1511L; CHEM 1602, 1602L; PHYS 1601, 1601L, 1602, 1602L; or MSE 1500, 1500L with two courses in a single discipline.
+Mathematics (14 hours). MATH 1300, 1301, 2300 and 3 hours from MATH courses numbered 2400 and above.
+Engineering (44 hours).
+Engineering Fundamentals (12 hours): CS 1100 or 1101 or 1103 or 1104 or DS 1100; ES 1401, 1402, 1403, 2100W; ENGM 3700.
+Engineering Core (12 hours): To be selected from courses in any of the following disciplines: BME, CHBE, CE, CS, DF, DS, ECE, ENVE, IDS, MSE, ME, NANO, and SC (except BME 1015, 1016; CS 1000, 1151; DS 1000, 2100; IDS 2300, 3300, 4500; and any course numbered 2860).
+Engineering Electives (15 hours): To be selected from courses in any of the following disciplines: BME, CHBE, CE, CS, DF, DS, ECE, ENGM, ENVE, ES, IDS, MSE, ME, NANO, and SC, except BME 1015, 1016; CS 1000, 1151; DS 1000, 2100; ES 1115, 1151, 2700, 3884, 3885; ENGM 2440, 4800; IDS 2300; and any courses numbered 2860.
+Senior Capstone (5 hours): ES 4950, 4951, 4959.
+Liberal Arts Core (18 hours). To be selected to fulfill the Liberal Arts Core requirements listed in the Degree Programs in Engineering.
+Open Electives (6 hours).
+Program Concentration (24 hours). In consultation with the academic adviser, each student must identify a meaningful sequence of courses, not counting certain introductory-level courses, that directly contributes to meeting stated career goals. Program concentrations are approved by the academic adviser and the program director in advance and become part of the student’s degree audit.
+The preparation provided by the program concentration, together with a solid foundation in basic engineering courses, provides the engineering science student a strong and useful career base.
+No more than 24 credit hours of business-related course work (BUS, BUSA, ENGM, FNEC, MGRL, IDS 4500) may be applied to the ES degree program. Only one business-related minor (BUS, ENGM, FNEC, MGRL, HOD) may count to a student’s academic program. No more than 6 credit hours of courses numbered 3840 to 3879 in any program may be applied to the ES degree program.
+Undergraduates in engineering science may apply the pass/ fail option only to courses taken as liberal arts core or open electives, subject to the school requirements for pass/fail. UNIV courses are eligible for open elective credit only. Credit for the senior capstone sequence (5 hours) satisfies the Immersion Vanderbilt requirement.
+Note: Certain mathematics and physics courses cannot be credited to a School of Engineering degree. Please see the Degree Programs in Engineering/Mathematics and Physics section of the catalog for more information.

@@ -1,0 +1,188 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec06a7
+# College of Connected Computing Minors
+Computer Science
+Data Science
+Generative Artificial Intelligence
+Scientific Computing
+The College offers several distinct minors in computational fields—Computer Science, Data Science, Generative AI, and Scientific Computing—each designed to serve different academic and professional goals. The minor in Computer Science is intended for students seeking a strong foundation in programming and computational thinking, supported by discrete mathematical reasoning and an introduction to core concepts that underlie modern computing systems. The Data Science minor is designed for students who wish to analyze and interpret data, emphasizing statistical reasoning, modeling, and data-driven decision making across disciplines. The Generative AI minor is intended for students interested in the design, evaluation, and responsible application of AI systems that generate content, models, and decisions within disciplinary and societal contexts. In contrast, the minor in Scientific Computing is designed for students in science, engineering, and related fields who use computation as a tool to solve scientific and engineering problems in research and application, with a stronger emphasis on simulation, numerical techniques, high-performance computing, and higher-level computational methods than is typical of the Computer Science minor.
+Computer Science Minor
+Director Aniruddha Gokhale
+The program in computer science blends scientific and engineering principles, theoretical reasoning, and hands-on computing experience to provide undergraduate students with a solid foundation in the discipline. Emphasis is placed on programming, computational thinking, and discrete mathematical foundations, along with the study of core concepts that support the design and use of computing systems. Students engage in computing activities of both practical and intellectual interest through class assignments, team projects, and individual study, supported by access to modern computing facilities.
+The minor in computer science requires 15–16 hours of computer science courses as follows:
+1. Programming fundamentals: CS 1101, 1104 or 1105 | 
+3 hours | 
+2. Intermediate programming: CS 2201 or 2205 | 
+3 hours | 
+3. CS 2212 Discrete Structures | 
+3 hours | 
+4. Selected elective: one of CS 2281/L, CS 3250 or CS 3251 | 
+3-4 hours | 
+5. Depth elective: one course numbered CS 3000 or higher (excluding CS 3262) | 
+3 hours | 
+Total: | 
+15-16 hours | 
+Data Science Minor
+DIRECTOR Sarah Burriss
+Courses Offered: DS
+The minor in Data Science introduces students to the principles and practices of extracting insight from complex data through an interdisciplinary combination of computation, statistics, and data-driven modeling. Offered as a trans-institutional program with courses drawn from all five undergraduate colleges, the minor emphasizes data collection, analysis, visualization, and interpretation, supported by foundational coursework in programming and statistical reasoning. Students learn to apply data science methods across a range of domains while engaging with ethical considerations surrounding the responsible use of data. The minor prepares students to use data effectively in academic research, professional contexts, and further study in fields where data analysis and evidence-based decision making are central.
+The minor in data science requires 18 hours of courses as follows:
+1. DS 1000 Introduction to Data Science | 
+3 hours | 
+2. Computer Programming: One of CS/DS 1100, CS 2201, CS 2204, or CS 2205 | 
+3 hours | 
+3. Introduction to Statistics: One of DS 2100, BME 2400, BSCI 3270, CE 3300, ECON 1500 or 1510, MATH 2810 or 2821, PSY 2100, PSY-PC 2110 or 2120, or SOC 2100 | 
+3 hours | 
+4. DS 3100 Data Science Fundamentals | 
+3 hours | 
+5. Machine Learning: One of CS/DS 3262, CS 4262, ECON 3750, or MATH 3670 | 
+3 hours | 
+6. Elective: One course from the list of electives below or DS 3850 | 
+3 hours | 
+Total: | 
+18 hours | 
+Intermediate / Advanced Programming, Modeling, Simulation
+ASTR 3800 Structure Formation in the Universe
+BME 4310 Modeling Living Systems for Therapeutic Bioengineering
+CHEM 5410 Molecular Modeling Methods
+CHEM 5420 Computational Structural Biochemistry
+EES 4760 Agent and Individual Based Computational Modeling
+ME 4271 Fundamentals of Robotic Manipulators
+ME 4284 Modeling and Simulation of Dynamic Systems
+ME 4263 Computational Fluid Dynamics and Multiphysics Modeling
+ME 4275 Finite Element Analysis
+PHYS 3790 Computational Physics
+PSY 4218 Computational Modeling
+PSY 4219 Scientific Computing for Psychological and Brain Sciences
+PSY 4775 Models of Memory
+SC 3250 Scientific Computing Toolbox
+SC 3260 High Performance Computing
+Intermediate / Advanced Probability, Statistics, and Data Analysis
+ASTR 8070 Astro statistics
+BIOS 6311 Principles of Modern Biostatistics
+BIOS 6312 Modern Regression Analysis
+BIOS 6341 Fundamentals of Probability
+BIOS 6342 Contemporary Statistical Inference
+BIOS 7362 Advanced Statistical Inference and Statistical Learning
+BIOS 8366 Advanced Statistical Computing
+BME 4420 Quantitative and Functional Imaging
+CE 4320 Data Analytics for Engineers
+ECON 3035 Econometric Methods
+ECON 3330 Economics of Risk
+ECON 4050 Topics in Econometrics
+EES 3310 Global Climate Change
+MATH 3640 Probability
+MATH 3641 Mathematical Statistics
+MATH 4650 Financial Stochastic Processes
+PSY 3891 Bayesian Cognitive Modeling
+PSY-PC 2120 Statistical Analysis
+PSY-PC 3722 Psychometric Methods
+PSY-PC 3724 Psychometrics
+PSY-PC 3738 Introduction to Item Response Theory
+PSY-PC 3743 Factor Analysis
+PSY-PC 3749 Applied Nonparametric Statistics
+PSY-PC 3746 Multivariate Statistics
+PSY-PC 3737 Structural Equation Modeling
+PSY-PC 3732 Latent Growth Curve Modeling
+PSY-PC 3727 Modern Robust Statistical Methods
+PSY-PC 7878 Statistical Consulting
+Machine Learning, Visualization, Data Science
+ANTH 3261 Introduction to Geographic Information Systems and Remote Sensing
+ANTH 3867 Digital Archaeology
+ASTR 8080 Data Mining in Large Astronomical Surveys
+BME 4420 Quantitative and Functional Imaging
+BMIF 6310 Foundations of Bioinformatics
+BMIF 6315 Methodological Foundations of Biomedical Informatics
+BMIF 7380 Data Privacy in Biomedicine
+CS 3265 or ECE 3265 Database Management Systems
+CS 4260 Artificial Intelligence
+CS 4266 Topics in Big Data
+CS 6362 Advanced Machine Learning
+ECE 4354 Computer Vision
+ECON 3750 Econometrics for Big Data
+MATH 3130 Fourier Analysis
+MATH 3670 Mathematical Data Science
+MATH 4620 Linear Optimization
+MATH 4630 Nonlinear Optimization
+NSC 3270 Computational Neuroscience
+PSY-PC 3751 Exploratory and Graphical Data Analysis
+Generative Artificial Intelligence Minor
+Director Julie Johnson
+The minor in Generative AI introduces students to the principles, tools, and implications of artificial intelligence systems that generate text, images, code, and other forms of content. Emphasis is placed on understanding how generative AI systems are designed, evaluated, and applied, as well as on their ethical, social, and disciplinary implications. Students gain hands-on experience using and critically assessing generative AI technologies in context, developing the ability to select appropriate tools, interpret outputs, and engage responsibly with AI systems in academic and professional settings.
+The minor in generative AI requires 12 hours of courses as follows:
+1. AI 1010 Survey of Generative AI Tools | 
+3 hours | 
+2. AI 1020 Foundations of Generative AI | 
+3 hours | 
+3. Ethics and responsible use of AI: one of AI 2200, HIST 1590, PHIL 1009, PHIL 2620 | 
+3 hours | 
+4. One course from AI Applications and Evaluation | 
+3 hours | 
+Total: | 
+12 hours | 
+AI Applications and Evaluation
+AI 3200 Research methods with Generative AI
+ANTH 3050 Artificial Intelligence and Material Culture
+ARTS 1810 Creative Coding for Visual Arts
+CS 4260 Artificial Intelligence
+HIST 1354 Digital Methods for History Research
+MHS 2280 AI and Environment
+MHS 2970 Politics of AI and Healthcare
+PSY 3270 Computational Neuroscience
+SOC 3242 Artificial intelligence in Social Systems
+Scientific Computing Minor
+DIRECTORS Robert E. Bodenheimer and Kalman Varga
+COURSES OFFERED: SC
+The minor in Scientific Computing is an interdisciplinary program offered by the College of Connected Computing and the College of Arts and Science for students in science, engineering, and related fields who use computation as a tool for research and application. The minor emphasizes computational methods for modeling, simulation, and analysis of complex physical, biological, and social systems, including numerical techniques, scientific visualization, data analysis, and high-performance computing. Students develop programming skills in the context of applying computational approaches to domain-specific problems and learn to leverage modern computing resources to investigate systems that are difficult or impossible to study through experimental means alone.
+The minor in scientific computing requires 15 credit hours, distributed as follows:
+1. Programming fundamentals: CS 1101, 1103 or 1105 | 
+3 hours | 
+2. Intermediate programming: CS 2204 or 2205 (CS 2201 may be substituted with approval of a program director) | 
+3 hours | 
+3. Mathematical, Quantitative, and Data Science Methods | 
+3 hours | 
+4. Computational, Simulation, and Modeling Methods | 
+3 hours | 
+5. Scientific Computing elective: Independent Study (SC 3850/3851) with a faculty member affiliated with the SC minor or an additional course from either 3. or 4. above. | 
+9 hours | 
+Total: | 
+15 hours | 
+A. Computational, Simulation, and Modeling Methods
+SC 3250 Scientific Computing Toolbox
+ANTH 3261 Introduction to Geographic Information Systems and Remote Sensing
+BMIF 6310 Foundations of Bioinformatics
+BMIF 7380 Data Privacy in Biomedicine
+BSCI 3272 Genome Science
+BME 2400 Quantitative Methods I: Statistical Analysis
+CE 4320 Data Analytics for Engineers
+ECON 3032 Applied Econometrics
+ECON 3035 Econometric Methods
+ECON 3750 Econometrics for Big Data
+ECE 6358 Quantitative Medical Image Analysis
+HOD 3200 Introduction to Data Science
+MATH 3620 Introduction to Numerical Mathematics
+MATH 3670 Mathematical Data Science
+MATH 4600 Numerical Analysis
+MATH 4620 Linear Optimization
+MATH 4630 Nonlinear Optimization
+B. Computational, Simulation, and Modeling Methods
+SC 3260 High Performance Computing
+ASTR 3600 Stellar Astrophysics
+ASTR 3700 Galactic Astrophysics
+ASTR 3800 Structure Formation in the Universe
+BME 7310 Advanced Computational Modeling and Analysis in Biomedical Engineering
+BME 7410 Quantitative Methods in Biomedical Engineering
+CHBE 4830 Molecular Simulation
+CHEM 5410 Molecular Modeling Methods
+CHEM 5420 Computational Structural Biochemistry
+CS 3274 or ECE 3274 Modeling and Simulation
+EES 4760 Agent and Individual Based Computational Modeling
+MATH 3630 Mathematical Modeling in Biology
+MATH 3660 Mathematical Modeling in Economics
+ME 4263 Computational Fluid Dynamics and Multiphysics Modeling
+ME 4275 Finite Element Analysis
+NSC 3270 Computational Neuroscience
+PHYS 3200 Statistical Physics
+PHYS 3790 Computational Physics
+PSY 4218 Computational Cognitive Modeling
+PSY 4219 Scientific Computing for Psychological and Brain Sciences
+PSY 4775 Models of Human Memory

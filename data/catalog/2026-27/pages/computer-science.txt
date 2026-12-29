@@ -1,0 +1,395 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69c2fce0669fce6b26bed783
+# Computer Science
+The Bachelor of Science in Computer Science
+The Bachelor of Arts in Computer Science
+General Education Requirements
+Second Major in Computer Science for students outside CCC and VUSE
+Special Programs in the College of Connected Computing
+CHAIR Jonathan Sprinkle
+ASSOCIATE CHAIRS Graham Hemingway, Akos Ledeczi
+DIRECTOR OF UNDERGRADUATE STUDIES Graham Hemingway
+DIRECTOR OF GRADUATE STUDIES Taylor T. Johnson (PhD), Ipek Oguz (MS)
+DIRECTOR OF DISTANCE LEARNING GRADUATE STUDIES Dana Zhang
+DIRECTOR OF GRADUATE RECRUITING Kevin Leach
+PROFESSORS EMERITI J. Michael Fitzpatrick, Stephen R. Schach
+PROFESSORS Gautam Biswas, Robert E. Bodenheimer, Jr., Audrey Bowen, Scott Crossley, Benoit M. Dawant, Aniruddha S. Gokhale, Gábor Karsai, Xenofon D. Koutsoukos, Bennett Landman, Akos Ledeczi, Bradley A. Malin, Michael Miga, Sandeep Neema, Tom Palmeri, Padma Raghavan, Nilanjan Sarkar, Nabil Simaan, Jonathan Sprinkle, Keivan Stassun, Janos Sztipanovits, Jules White, Alyssa Wise, Daniel Work
+RESEARCH PROFESSOR Hao Li
+PROFESSORS OF THE PRACTICE Graham S. Hemingway, Julie L. Johnson, Gerald H. Roth, Jesse Spencer-Smith
+ADJUNCT PROFESSORS Tim Darrah, Art Sedighi, Jason Slagle
+ASSOCIATE PROFESSORS Hiba Baroud, Catie Chang, You Chen, Abhishek Dubey, Dario Englot, Ivelin S. Georgiev, Taylor T. Johnson, Thomas Lasko, Ipek Oguz, Thilo Womesdorf, Zhijun Yin
+ASSOCIATE PROFESSOR EMERITUS Jeremy P. Spinrad
+ASSOCIATE PROFESSORS OF THE PRACTICE Daniel Arena, Vikash Singh, Robert Tairas, Dana Zhang
+ADJUNCT ASSOCIATE PROFESSOR Daniel Balasubramanian
+ASSISTANT PROFESSORS Golnaz Arastoopour-Irgens, Thomas Beckers, Matthew Berger, Tyler Derr, Yayun Du, Daniel Fabbri, Yu Huang, Yuankai Huo, David Hyde, Soheil Kolouri, Vishesh Kumar, Forrest Laine, Kevin Leach, Siru Liu, Meivi Ma, Daniel Moyer, Jack H. Noble, Carlos Oliver, Mika Rubinov, Bryan Ward, Stephanie Wankowicz, Wei-Qi Wei, James Weimer, Jie Ying Wu, Maizie Zhou
+RESEARCH ASSISTANT PROFESSOR Hao Li
+ASSISTANT PROFESSORS OF THE PRACTICE Gina Bai, Charreau Bell, Josh Bond, Shervin Hajiamini, Md. Kamrul Hasan, Mohammad Kavousi, Yingxiao (Helen) Kong
+ADJUNCT ASSISTANT PROFESSORS Csaba Biegl, Ronald Hedgecock, Ayan Mukhopadhyay, Darren Pulsipher, Marcus Quinones-Grueiro, Jose Talusan, Hamilton Turner
+LECTURERS Sweta Mahaju, Gayathri Narasimham, Peter Volgeysi
+COURSES OFFERED: CS
+The faculty of the Department of Computer Science offers two degree options: a Bachelor of Arts (BA) and a Bachelor of Science (BS). Both degrees include the same core Computer Science courses, ensuring that all students receive a strong technical foundation. The primary difference between the two lies in the surrounding coursework, particularly the general education requirements. The BA allows for more flexibility in exploring a broader range of subjects in the humanities and social sciences, while the BS places greater emphasis on mathematics and science courses. This allows students to choose the path that best aligns with their interests and academic goals.
+Students pursuing the Bachelor of Arts reside in the College of Connected Computing; students pursuing the Bachelor of Science reside in the School of Engineering. Students must abide by the policies of the college or school in which they reside. In addition to at least 120 semester hours of creditable college work and
+The second major in Computer Science is available to students outside of the CCC. Students must check with their home college or school regarding any potential restrictions related to second majors. Second major requirements can be found at the end of this section.
+The Bachelor of Science in Computer Science
+For the BS in computer science, students complete the computer science requirements and the Liberal Arts Core, as outlined in the Degree Programs in Engineering in the School of Engineering section of the catalog. This curriculum blends scientific and engineering principles, theoretical analysis, and computing experience to provide undergraduate students with a solid foundation in the discipline. Emphasis is on computing activities of both practical and intellectual interest, and on theoretical studies of efficient algorithms and the limits of computation. Computing resources are available for class assignments, team projects, and individual studies.
+Students are challenged to seek original insights throughout their study. Working in teams, participating in summer internships, supporting student professional organizations, and developing interdisciplinary projects are strongly encouraged.
+Curriculum Requirements
+The B.S. in computer science requires a minimum of 120 hours, distributed as follows:
+Mathematics (17-19 hours). Required components: 
+Calculus/Linear algebra (14-16 hours). A sequence selected from the following: 
+MATH 1300, 1301, 2300, and one of 2410 or 2600, or
+MATH 1300, 1301, 2500, 2501
+Statistics/Probability (3 hours): MATH 2810, 2820, or 3640. 
+Science (12 hours). To be selected from the following list and include at least one laboratory course: BSCI 1100, 1100L, 1510, 1510L, 1511, 1511L, 2218, 2219; CHEM 1601, 1601L, 1602, 1602L; EES 1510, 1510L; MSE 1500, 1500L; PHYS 1601, 1601L, 1602, 1602L. 
+Introduction to Engineering (3 hours): ES 1401, 1402, 1403
+Liberal Arts Core (18 hours). To be selected to fulfill the Liberal Arts Core requirements listed in the Degree Programs in Engineering.
+Computer Science Core (25 hours). 
+Software/Problem Solving: CS 1101 or 1105, and CS 2201 or ECE 2201, CS 3251 or ECE 3251, and CS 3270. 
+Hardware/Systems: CS or ECE 2281, CS or ECE 2281L, CS 3281.
+Foundations: CS 2212, 3250. 
+Computer Science Depth (15 hours). To be selected from computer science courses numbered 3000 or higher (except CS 3262);ECE 3258, 3265, 3274, 3452, 4260, 4262, 4277, 4278, 4285, 4353, 4354, 4375, 4467, 4475, 4484 and no more than two from MATH 3320, 3620, 4600, 4620. A maximum of 6 hours may come from CS 3860, 3861. 
+Computer Science Project (3 hours). To be selected from CS 3862, 3892, 4219, 4239, 4249, 4269, 4279, 4289, 4359.
+Computer Science Seminar (1 hour). CS 4959
+Technical Electives (6 hours). To be selected from courses numbered 2000 or higher in BME, CHBE, CE, CS, DF, DS, ECE, ENGM, ENVE, ES, ME, MSE, NANO, and SC (except 2860 in any program, ENGM 2440, ENGM 4800, ES 2700, ES 3884, and CS courses numbered below 3000); or courses numbered 2000 or higher in the College of Arts and Science listed in the mathematics and natural science (MNS) AXLE distribution requirements.
+Open Electives (18-20 hours).
+Computers and Ethics (3 hours) CS 1151. May be used to satisfy three hours from the Liberal Arts Core (#4) or Open Electives (#10). May not be taken on a pass/fail grading basis by CS majors or minors.
+Writing Component (3 hours). At least one "W"-designated course or 1111 course in the English Language must be included from the Liberal Arts Core (#4), Technical Electives (#9), or Open Electives (#10).
+Undergraduates pursuing the BS in Computer Science may apply the pass/fail option only to courses taken as open electives, technical electives, or part of the liberal arts core, subject to the school requirements for pass/fail.
+Note: Certain mathematics and physics courses cannot be credited to the BS in Computer Science. Please see the Degree Programs in Engineering/Mathematics and Physics section of the catalog for more information.
+Specimen Curriculum for Computer Science
+ | 
+ | 
+Semester hours
+ | 
+FIRST YEAR
+ | 
+ | 
+FALL
+ | 
+SPRING
+ | 
+CHEM 1601, 1601L
+ | 
+General Chemistry and Laboratory
+ | 
+4
+ | 
+–
+ | 
+PHYS 1601, 1601L
+ | 
+General Physics I and Laboratory
+ | 
+–
+ | 
+4
+ | 
+MATH 1300
+ | 
+Accelerated Single-Variable Calculus I
+ | 
+4
+ | 
+–
+ | 
+MATH 1301
+ | 
+Accelerated Single-Variable Calculus II
+ | 
+–
+ | 
+4
+ | 
+ES 1401-1403
+ | 
+Introduction to Engineering
+ | 
+3
+ | 
+–
+ | 
+CS 1101
+ | 
+Programming and Problem Solving
+ | 
+–
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+–
+ | 
+ | 
+Open Electives
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+14
+ | 
+14
+ | 
+ | 
+ | 
+ | 
+ | 
+SOPHOMORE YEAR
+ | 
+ | 
+ | 
+ | 
+PHYS 1602, 1602L
+ | 
+General Physics II and Laboratory
+ | 
+4
+ | 
+–
+ | 
+MATH 2300
+ | 
+Multivariable Calculus
+ | 
+–
+ | 
+3
+ | 
+CS or ECE 2201
+ | 
+Program Design and Data Structures
+ | 
+3
+ | 
+–
+ | 
+CS 2212
+ | 
+Discrete Structures
+ | 
+3
+ | 
+–
+ | 
+CS or ECE 2281, 2281L
+ | 
+Computer Architecture
+ | 
+–
+ | 
+4
+ | 
+CS or ECE 3251
+ | 
+Intermediate Software Design 
+ | 
+–
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+–
+ | 
+3
+ | 
+ | 
+Open Elective
+ | 
+6
+ | 
+–
+ | 
+ | 
+ | 
+16
+ | 
+16
+ | 
+ | 
+ | 
+ | 
+ | 
+JUNIOR YEAR
+ | 
+ | 
+ | 
+ | 
+MATH 2410
+ | 
+Methods of Linear Algebra
+ | 
+–
+ | 
+3
+ | 
+MATH 2820
+ | 
+Introduction to Probability and Mathematical Statistics
+ | 
+3
+ | 
+–
+ | 
+CS 3250
+ | 
+Algorithms
+ | 
+–
+ | 
+3
+ | 
+CS 3270
+ | 
+Programming Languages
+ | 
+3
+ | 
+–
+ | 
+CS 3281
+ | 
+Principles of Operating Systems I
+ | 
+3
+ | 
+–
+ | 
+ | 
+Computer Science Depth
+ | 
+–
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+ | 
+Open Electives (ES 2100W recommended)
+ | 
+2
+ | 
+3
+ | 
+ | 
+ | 
+14
+ | 
+15
+ | 
+ | 
+ | 
+ | 
+ | 
+SENIOR YEAR
+ | 
+ | 
+ | 
+ | 
+CS 4959
+ | 
+Computer Science Seminar
+ | 
+1
+ | 
+–
+ | 
+ | 
+Computer Science Project
+ | 
+–
+ | 
+3
+ | 
+ | 
+Computer Science Depth
+ | 
+9
+ | 
+3
+ | 
+ | 
+Technical Electives
+ | 
+3
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+ | 
+Open Electives
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+16
+ | 
+15
+ | 
+The Bachelor of Arts in Computer Science
+Students must complete at least 120 semester hours of creditable college work and obtain a final grade point average of at least overall 2.000 and 2.000 in all computer science courses.
+Curriculum Requirements
+The B.A. in computer science requires a minimum of 64 hours as specified below, completion of the General Education Requirement, and additional hours to reach the 120 credit hour minimum.
+Mathematics (11 hours). Required components: 
+Calculus (8 hours): MATH 1300, 1301 
+Statistics/Probability (3 hours): MATH 2810, 2820, 3640 
+Science (4 hours). One lecture and corresponding lab to be selected from the following list and include at least one laboratory course: BSCI 1100, 1100L, 1510, 1510L, 1511, 1511L, 2218, 2219; CHEM 1601, 1601L, 1602, 1602L; EES 1510, 1510L; MSE 1500, 1500L; PHYS 1601, 1601L, 1602, 1602L. 
+Computer Science Core (25 hours). 
+Software/Problem Solving: CS 1101/1105, CS 2201/2205, 3251, 3270. 
+Hardware/Systems: CS 2281, CS 2281L. 
+Foundations: CS 2212, 3250. 
+Machine Learning: One of {CS 3262, CS 4260, CS 4262}. 
+Computer Science Depth (12 hours). To be selected from computer science courses numbered 3000 or higher (except CS 3262); and no more than two from MATH 3320, 3620, 3859, 4600, 4620. A maximum of 6 hours may come from CS 3860, 3861. 
+Computer Science Project (3 hours). To be selected from CS 3862, 3892, 4219, 4239, 4249, 4269, 4279, 4289, 4359.
+Computational Electives (6 hours). To be selected from the courses labeled Quantitative Reasoning (with the YES attribute of CCC-CEL) 
+Computers and Ethics (3 hours) CS 1151. May count towards 3 hours of the Technical Perspectives requirement in General Education. 
+General Education Requirements
+In addition to required courses for the B.A., all students in the College of Connected Computing must fulfill the following 31 hours of General Education requirements. For students earning the BA in Computer Science, up to 13 hours may be counted toward both the General Education requirements and requirements for the major. See double counting rules below:
+Humanities and Fine Arts (3 hours), LE-HFA: Computational work increasingly requires creative problem-solving, cross-disciplinary communication, and cultural sensitivity. Whether designing algorithms for digital humanities research, creating visualizations for scientific data, or developing computational models of human behavior, students need the critical thinking and creative skills that humanities and fine arts provide. These courses develop the analytical and aesthetic sensibilities essential for meaningful computational work across diverse fields. Courses satisfying this requirement have the LE: HFA attribute in YES.
+Mathematics and Natural Sciences (7 hours) LE-MNS: Mathematics provides the universal language of computation, while natural sciences reinforce empirical methodology and systematic investigation. These foundational skills are essential whether students are modeling biological systems, analyzing social networks, or developing machine learning applications. This requirement ensures students can engage confidently with quantitative methods and scientific reasoning across disciplines. Students must include one course/lab combination in this requirement not to include MATH 2820L. Courses satisfying this requirement have the LE: MNS attribute in YES.
+Social and Behavioral Sciences (3 hours) LE-SBS: Computational methods are increasingly applied to understand and influence human behavior and social systems. Students working at the intersection of computation and other fields must understand how people and societies function to create meaningful, ethical applications. These courses are crucial for computational social scientists, human-computer interaction researchers, and anyone developing technology that impacts human communities. Courses satisfying this requirement have the LE: SBA attribute in YES.
+Computing Foundations (3 hours): This foundational requirement ensures all students possess core computational thinking skills and programming competency, regardless of their specific interdisciplinary focus. It provides the technical foundation necessary for applying computational methods in biology, psychology, business, or any emerging field within the college.
+Perspectives on Technology (6 hours): These courses examine the social, ethical, and political dimensions of technological innovation. Students explore how technologies influence - and are influenced by - human values, institutions, and cultures. They encourage critical reflection on the consequences of design and deployment, including issues of equity, governance, and environmental impact. Drawing from disciplines such as sociology, philosophy, policy, and the arts, they help students connect the technical with humans, preparing them to build and use technology responsibly. This requirement prepares graduates to be responsible practitioners across all computational disciplines. Students must include one 3-credit ethics course (from a list) in this requirement.
+Business and Entrepreneurship (3 hours): Computational innovations, whether in research or industry, increasingly require understanding of organizational dynamics, resource management, and value creation. This knowledge is essential for computational biologists seeking research funding, data scientists working in industry, or any graduate hoping to translate computational insights into real-world impact.
+Communications (6 hours): Effective communication across multiple modalities is perhaps the most critical skill for computational practitioners working at disciplinary intersections. Students must master not only traditional academic writing but also visual communication, oral presentation, and digital collaboration methods. The 6-credit requirement allows students to develop competency across varied communication modes while potentially specializing in areas most relevant to their interdisciplinary focus. Students must include at least one 3-credit W course in this requirement.
+Courses that satisfy these requirements can be found here.
+General Education double counting rules for CS BA
+Up to 3 hours of CS requirement (1) Mathematics may also be counted towards the General Education MNS requirement
+Up to 4 hours of CS requirement (2) Science may also be counted towards the General Education MNS requirement 
+Up to 3 hours of CS requirement (4a) Software/Problem solving may also be counted towards the General Education Computing Foundations requirement 
+CS 1151 may be counted for both the CS requirement (8) and the General Education Perspectives on Technology requirement 
+CS 3262 may not be counted for both the CS requirement (4d) and the General Education Perspectives on Technology requirement 
+No course can count for both a CS major requirement (1-9) and as a General Education Quantitative Reasoning and Analysis course 
+Computational Electives - CS Major Requirement 
+Computational Elective courses develop students' ability to model, analyze, and interpret complex systems using mathematical, computational, and data-driven approaches. These courses emphasize the application of quantitative methods - such as statistical analysis, algorithmic reasoning, simulation, and computational modeling - to real-world problems in scientific, technical, and creative domains. For computer science majors, requiring two such courses (out of forty total courses) ensure sustained engagement with quantitative problem-solving beyond introductory coursework, reinforcing core skills in abstraction, data analysis, and evaluation that are essential to the design and assessment of computational systems. Exposure to quantitative challenges in varied disciplinary contexts prepares students to apply computing techniques responsibly and effectively in advanced study, interdisciplinary research, and professional practice, while maintaining appropriate breadth within the overall curriculum.
+The following courses satisfy the Computational Elective requirement: ANTH 3261, ART 1705, ART 2800, ASTR 3600, ASTR 3700, ASTR 3800, BME 3200, BME 4310, BSCI 3272, BUS 2630, BUS 2730, BUSA 3605, BUSA 3700, BUSA 3710, CE 4320, CHBE 4830, ECON 3032, ECON 3035, ECON 3750, EECE 6358, EES 4760, HOD 3200, MATH 3620, MATH 3630, MATH 3660, MATH 3670, MATH 4600, MATH 4620, MATH 4630, ME 4263, ME 4275, MTEC 1340, PHYS 3200, PHYS 3790, PPS 3250, PPS 3200, PSY 4218, PSY 4219, PSY 4775, SC 3250, SC 3260, SOC 2103
+Second major in Computer Science for Students Outside of VUSE and the CCC
+The second major in computer science for students enrolled outside the CCC and the School of Engineering requires 40 hours comprising items 5 and 7 of the curriculum requirements listed in the BS in Computer Science section as well as 12 hours of course work as described in item 6. The program name on the transcript is "Computer Science (Secondary Major)".
+Courses taken toward the second major may not be taken pass/fail.
+Special Programs in the College of Connected Computing
+Undergraduate Honors
+Undergraduate Honors. Honors in Computer Science provides recognition for select undergraduates who have experienced advanced study in computer science. Students who have an overall GPA of 3.500 or better, a GPA of 3.500 or better in computer science classes, and six hours of any combination of undergraduate research (CS 3860, 3861, and 3862) and courses at or above the 6000-level will be granted honors in the computer science program. The diploma designation is Honors in Computer Science. This applies to both the BA and the BS in Computer Science.
+Accelerated Graduate Program in Computer Science
+Students who enter Vanderbilt with a significant number of credits, earned either through Advanced Placement or International Baccalaureate tests or in college courses taken during high school, may be eligible for the Accelerated Graduate Program in Computer Science. Through this program, a student is able to earn a bachelors degree and a master of science in the same time required for the bachelors degree or slightly longer. To be eligible for the program, a student must complete 86 hours (senior standing) by the end of the sophomore year with at least a 3.500 grade point average. With the approval of the student's adviser, the director of graduate studies in the student's major department, and the senior associate dean for undergraduate education, students apply through the senior associate dean for graduate education for admission to this accelerated dual degree program. Upon admission to this program, a second "career" will be set up for the student which will allow the student to start taking graduate courses (course numbers >5000) during the junior and senior years. These courses will be credited toward the master of science.
+Note that no double counting of courses is allowed (i.e., the student must meet the degree requirements for each degree independent of the other degree). No more than 18 total credit hours between the two careers can be taken in a single semester. The student receives the bachelor's degree at the end of the fourth year and typically spends the summer finishing a master's thesis to complete the master of science. Further information can be obtained from the director of graduate studies of the student's major department.
+Once undergraduate requirements are complete, students in the Accelerated Graduate Program in Computer Science may complete the remaining requirements for the master's program either in-person or online through the Distance Learning Program, pending student eligibility.

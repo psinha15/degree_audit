@@ -1,0 +1,26 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0503
+# Computer Science (Engineering)
+CHAIR Jonathan Sprinkle
+ASSOCIATE CHAIRS Graham Hemingway, Akos Ledeczi
+DIRECTOR OF UNDERGRADUATE STUDIES Graham Hemingway
+DIRECTOR OF GRADUATE STUDIES Taylor T. Johnson (PhD), Ipek Oguz (MS)
+DIRECTOR OF DISTANCE LEARNING GRADUATE STUDIES Dana Zhang
+DIRECTOR OF GRADUATE RECRUITING Kevin Leach
+PROFESSORS EMERITI J. Michael Fitzpatrick, Stephen R. Schach
+PROFESSORS Gautam Biswas, Robert E. Bodenheimer, Jr., Audrey Bowen, Scott Crossley, Benoit M. Dawant, Aniruddha S. Gokhale, Gábor Karsai, Xenofon D. Koutsoukos, Bennett Landman, Akos Ledeczi, Bradley A. Malin, Michael Miga, Sandeep Neema, Tom Palmeri, Padma Raghavan, Nilanjan Sarkar, Nabil Simaan, Jonathan Sprinkle, Keivan Stassun, Janos Sztipanovits, Jules White, Alyssa Wise, Daniel Work
+PROFESSORS OF THE PRACTICE Graham S. Hemingway, Julie L. Johnson, Gerald H. Roth, Jesse Spencer-Smith
+ADJUNCT PROFESSORS Tim Darrah, Art Sedighi, Jason Slagle
+ASSOCIATE PROFESSORS Hiba Baroud, Catie Chang, You Chen, Abhishek Dubey, Dario Englot, Ivelin S. Georgiev, Taylor T. Johnson, Thomas Lasko, Ipek Oguz, Thilo Womelsdorf, Zhijun Yin
+ASSOCIATE PROFESSOR EMERITUS Jeremy P. Spinrad
+ASSOCIATE PROFESSORS OF THE PRACTICE Daniel Arena, Vikash Singh, Robert Tairas, Dana Zhang
+ADJUNCT ASSOCIATE PROFESSOR Daniel Balasubramanian
+ASSISTANT PROFESSORS Golnaz Arastoopour-Irgens, Thomas Beckers, Matthew Berger, Tyler Derr, Yayun Du, Daniel Fabbri, Yu Huang, Yuankai Huo, David Hyde, Soheil Kolouri, Vishesh Kumar, Forrest Laine, Kevin Leach, Siru Liu, Meivi Ma, Daniel Moyer, Jack H. Noble, Carlos Oliver, Mika Rubinov, Bryan Ward, Stephanie Wankowicz, Wei-Qi Wei, James Weimer, Jie Ying Wu, Maizie Zhou
+RESEARCH ASSISTANT PROFESSOR Hao Li
+ASSISTANT PROFESSORS OF THE PRACTICE Gina Bai, Charreau Bell, Josh Bond, Skyler Grendel, Shervin Hajiamini, Md. Kamrul Hasan, Mohammad Kavousi, Yingxiao (Helen) Kong
+ADJUNCT ASSISTANT PROFESSORS Ronald Hedgecock, Darren Pulsipher, Marcus Quinones-Grueiro, Jose Talusan, Hamilton Turner
+LECTURERS Gayathri Narasimham, Peter Volgeysi
+COURSES OFFERED: CS
+The curriculum in computer science blends scientific and engineering principles, theoretical analysis, and computing experience to provide undergraduate students with a solid foundation in the discipline. Emphasis is on computing activities of both practical and intellectual interest, and on theoretical studies of efficient algorithms and the limits of computation. Computing resources are available for class assignments, team projects, and individual studies.
+Students are challenged to seek original insights throughout their study. Working in teams, participating in summer internships, supporting student professional organizations, and developing interdisciplinary projects are strongly encouraged.
+Students pursuing the Bachelor of Science in Computer Science reside in the School of Engineering. Students must abide by the policies of the college or school in which they reside. Please see degree requirements for the Bachelor of Science in Computer Science in Computer Science in the College of Connected Computing (CCC) section of the catalog.
+The second major in Computer Science is available to students outside of the CCC. Students must check with their home college or school regarding any potential restrictions related to second majors. Second major requirements are found in the College of Connected Computing section of this catalog.

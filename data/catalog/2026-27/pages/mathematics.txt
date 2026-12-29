@@ -1,0 +1,89 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec05a3
+# Mathematics
+Program of Concentration
+Honors Program
+Minor in Mathematics
+Calculus
+CHAIR Dan Margalit
+DIRECTOR OF UNDERGRADUATE STUDIES Taylor Rhoads
+DIRECTOR OF GRADUATE STUDIES Anna Marie Bohmann
+Professors, Emeriti: John Ahner, Philip Crooke, Paul Edelman, Richard Goldberg, Matthew Gould, Robert Hemminger, C. Hughes, Ettore Infante, Gennadi Kasparov, Richard Larsen, Ralph McKenzie, Michael Mihalik, Alexander Olshanskiy, Michael Plummer, John Ratcliffe, Edward Saff, Eric Schechter, Constantine Tsinakis, Daoxing Xia
+Professors: Akram Aldroubi, Dietmar Bisch, Mark Ellingham, Douglas Hardin, Dan Margalit, Marian Neamtu, Denis Osin, Larry Schumaker, Gieri Simonett, Jared Speck, Glenn Webb, Dechao Zheng
+Associate Professor, Emeriti: Steven Tschantz
+Associate Professors: Anna Marie Bohmann, Marcelo Disconzi, Spencer Dowdall, Ioana Suvaina
+Assistant Professors: Madeline Brandt, Thomas Brazelton, Karen Butt, Sayan Das, Wanlin Li, Jean-Francois Paquet, Gregory Patchell, Larry Rolen
+Research Associate Professor: Rares Rasdesconu
+Research Assistant Professors: Nicholas Wawrykow, Jay Yang
+Assistant Professor of Practice: Alice Mark
+Principal Senior Lecturer, Retired: Pamela Pigg, John Rafter, Lori Rafter
+Senior Lecturer, Emerita: Jo Ann Staples
+Senior Lecturers: John Rafter, Lori Rafter
+Senior Lecturer, Emerita: Jo Ann Staples
+Senior Lecturers: Henry Yi-Wei Chan, Darren Creutz, Jacob Haley, Bailey Heath, Blane Hollingsworth, Shitu Fawaz Jimoh, Amadeus Martin, Sean McAfee, Jila Niknejad, Taylor Rhoads, Sam Sehayek, Li Ying, Yuegiao Zhang
+COURSES OFFERED: MATH
+The Department of Mathematics offers an undergraduate major with a high degree of flexibility. A solid background in mathematics provides an excellent foundation for any quantitative discipline as well as many professions—many students go on to professional studies in law, medicine, or business.
+Program of Concentration
+Four tracks are available.
+Program I (Standard Track) is intended for most mathematics majors in the College of Arts and Science, Blair School of Music, and Peabody College.
+Program II (Applied Track) is intended for students in the School of Engineering and the College of Connected Computing who elect a second major in mathematics but is also available for other students.
+Program III (Bachelor of Science Track) is intended for students who would like to specialize in a specific field of mathematics (pure mathematics, applied mathematics, and statistics)
+Program IV (Honors Track) is intended for students who either are preparing for graduate studies in mathematics or plan to graduate with departmental honors. Students who complete both this program with a math GPA of at least 3.6 and complete a senior thesis will graduate with departmental honors.
+Requirements for the four tracks are summarized below.
+Program I (Standard Track)
+At least 32 credit hours in mathematics including at least 15 credit hours taken at Vanderbilt, as follows.
+A calculus sequence: 1300–1301–2300 or 1300–1301–2500–2501.
+Linear algebra: Math 2500–2501, Math 2600 or both Math 2410 and 2100.
+Differential Equations: Math 2610, or both Math 2420 and 2100.
+At least 15 additional credit hours from 2800 or above.
+The remainder of the credit hours must be chosen from 2800 or above.
+Program II (Applied Track)
+The Applied Track requires at least 29 hours in mathematics including at least 15 credit hours taken at Vanderbilt. Additionally, 6 credit hours in advanced, mathematically-based science or engineering courses outside of the department are required, as follows.
+A calculus sequence as in Program I.
+Linear algebra and differential equations—one of the following:
+one of 2410, 2600, or 2500–2501, and one of 2420 or 2610; or
+2400 and either 2600 or 2500–2501.
+At least 12 additional credit hours from 2800 or above, excluding 3000.
+The remainder of the credit hours in mathematics must be chosen from 2800 or above.
+At least 6 credit hours of advanced, mathematically based science or engineering courses approved by the director of undergraduate studies. This requirement is automatically fulfilled by students who complete a physics major or a major in the School of Engineering.
+Program III (Bachelor of Science Track)
+At least 35 credit hours in mathematics including at least 15 credit hours taken at Vanderbilt, as follows.
+A calculus sequence as in Program I.
+Linear algebra and differential equations as in Program I.
+At least 18 additional credit hours from 2800 or above, including three courses taken from one of the following lists: 
+Option 1 (Pure Mathematics): 3100, 3110, 3200, 3230, 3300, 3310, 3700, 3800
+Option 2 (Applied Mathematics): 3100, 3120, 3130, 3320, 3620, 3630, 3650, 3651, 4620, 4630
+Option 3 (Statistics): 2810, 2820, 2821, 3640, 3641, 3670, 4650
+The remainder of the credit hours in mathematics must be chosen from 2800 or above.
+Program IV (Honors Track)
+At least 38 credit hours in mathematics including at least 15 credit hours taken at Vanderbilt, as follows.
+A calculus sequence as in Program I.
+Linear algebra and differential equations as in Program I.
+At least 21 additional credit hours of advanced course work,
+including four courses taken from the following three categories, at least one from each category:
+Algebra: 3300, 4300, 4301.
+Analysis: 3100, 3110, 4100, 4101.
+Topology and Geometry: 3200, 3230, 4200, 4201, 4210.
+The remainder of the 21 credit hours must be chosen from 2800 or above, excluding 4999
+The remainder of the credit hours must be chosen from 2800 or above.
+Students who complete both Program IV with a math GPA of at least 3.6 and fulfill the Honors requirements listed below will graduate with departmental honors.
+Honors Program
+The Honors Program in Mathematics is designed to afford students with a high level of preparation and motivation the opportunity to pursue more intensive work within their major field. The program requires:
+Completion of all the requirements of Program IV (Honors Track).
+Graduate with a minimum grade point average of 3.6 in courses that count toward the mathematics major.
+Completion of a senior thesis, typically in the second semester of the senior year. With approval of the director of undergraduate studies, the thesis may be based on research initiated or completed at another academic institution, such as during a summer REU
+Oral examination on the senior thesis. A committee of at least three faculty members—at least two from the Department of Mathematics, one being the thesis adviser—shall evaluate the thesis and the oral examination. Exceptional achievement on the thesis will earn highest honor.
+Interested students may apply to the director of undergraduate studies for admission to the Honors Program in their junior year or the first semester of their senior year. Applicants must meet college requirements for entry to the Honors Program and must maintain a minimum grade point average of 3.6 in courses that count toward the mathematics major.
+The application includes a one page proposal of the planned thesis and the signature of the faculty member who will be the thesis adviser.
+The thesis must be submitted no later than two weeks before the end of classes in the semester of graduation. The oral examination will take place by the last day of classes in the semester of graduation. Highest honors will be awarded for a thesis that contains original high-quality research results in combination with an oral defense at the highest quality level.
+Students may sign up for Math 4999 during one semester of their senior year. Math 4999 will not count toward the 21 credit hours requirement in Program III.
+Please consult the director of undergraduate studies for details.
+Minor in Mathematics
+The minor in mathematics requires at least 15 credit hours in mathematics, including:
+Completion of a calculus sequence: 2300, or 2500–2501.
+Linear algebra and differential equations: as in the Program II major.
+At least 6 credit hours not used to satisfy item 2 from 2800 or above.
+Completion of a single-variable calculus sequence (1300–1301) is a prerequisite for the minor, but does not count toward the credit hours of the minor.
+Calculus
+Several calculus sequences are available: 1100; 1200–1201; 1300–1301–2300.
+The courses in these sequences cover similar material, but at different rates, and therefore overlap in content and credit. Students should not switch from one to another without approval of the department. Such switching may result in loss of credit. Students intending to take mathematics classes beyond one year of calculus are advised to enroll in the 1300–1301–2300 sequence.
+First-year students with test scores of 5 on the Calculus BC advanced placement examination, thereby earning AP credit for 1300–1301, may choose to enroll in the 2500–2501 sequence. The combination of 2500–2501 is a blend of multivariable calculus and linear algebra, with an emphasis on rigorous proofs.
