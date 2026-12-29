@@ -28,6 +28,9 @@ test("reads Core tags in each style the catalog uses", () => {
   expect(tags("Offered on a graded basis only. [4] (HCA) (CORE A, C, E)")).toEqual(["AXLE HCA", "CORE A", "CORE C", "CORE E"]);
   expect(tags("What it can accomplish. [3] (CORE C,E) (LE: HFA)  ")).toEqual(["CORE C", "CORE E", "LE HFA"]);
   expect(tags("Prerequisite: 1101. [3] (INT) (CORE LA)")).toEqual(["AXLE INT", "CORE LA"]);
+  expect(tags("Soils. [1] (CORE:LB)")).toEqual(["CORE LB"]);
+  expect(tags("Poetry. [3] (AXLE: HCA) (LE:HFA)")).toEqual(["AXLE HCA", "LE HFA"]);
+  expect(tags("Language. [5] (INT (CORE LA)")).toEqual(["AXLE INT", "CORE LA"]);
   expect(tags("Topics vary. [3] (No AXLE credit)")).toEqual([]);
 });
 

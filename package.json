@@ -8,7 +8,8 @@
     "import-courses": "node scripts/import-courses.mjs",
     "check-data": "tsx scripts/check-data.ts",
     "review": "tsx scripts/build-review.ts",
-    "approve": "tsx scripts/approve.ts"
+    "approve": "tsx scripts/approve.ts",
+    "missing-courses": "tsx scripts/missing-courses.ts"
   },
   "dependencies": {
     "highs": "^1.16.1",

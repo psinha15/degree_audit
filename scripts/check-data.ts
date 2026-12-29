@@ -36,7 +36,7 @@ for (const year of readdirSync(join(root, "rules"))) {
       if (r.type === "condition" || r.type === "tagTotals") {
         for (const o of r.over) if (o !== "*" && !ids.has(o)) errors.push(`${file} ${r.id}: no requirement "${o}"`);
       }
-      const m = r.type === "courses" ? r.from : r.type === "condition" ? r.matching : undefined;
+      const m = r.type === "courses" ? r.from : r.type === "condition" || r.type === "gpa" ? r.matching : undefined;
       for (const c of m ? codesIn(m) : []) if (!known.has(c)) warnings.push(`${file} ${r.id}: ${c} is not in the course list`);
     }
     console.log(`${p.name} (${p.catalogYear}): ${isChecked(p, texts, approved) ? "checked" : "not checked yet"}, ${all.length} requirements`);

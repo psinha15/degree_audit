@@ -42,10 +42,10 @@ export function parseDescription(code: string, description: string): ParsedDescr
   const tags: string[] = [];
   const unknownTags: string[] = [];
   const tail = hoursMatch ? text.slice(hoursMatch.index + hoursMatch[0].length) : "";
-  for (const [, inner = ""] of tail.matchAll(/\(([^)]*)\)/g)) {
-    const group = inner.trim();
-    const core = group.match(/^CORE:?\s+([A-Z, ]+)$/i);
-    const le = group.match(/^LE:?\s+([A-Z, ]+)$/i);
+  for (const [, inner = ""] of tail.matchAll(/\(([^()]*)(?=[()])/g)) {
+    const group = inner.trim().replace(/^AXLE:\s*/i, "");
+    const core = group.match(/^CORE(?::\s*|\s+)([A-Z, ]+)$/i);
+    const le = group.match(/^LE(?::\s*|\s+)([A-Z, ]+)$/i);
     const parts = (s: string) => s.toUpperCase().split(/[,\s]+/).filter(Boolean);
     if (core && parts(core[1]!).every((t) => /^([A-E]|LA|LB)$/.test(t))) {
       tags.push(...parts(core[1]!).map((t) => `CORE ${t}`));

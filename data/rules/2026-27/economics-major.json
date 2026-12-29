@@ -1,0 +1,370 @@
+{
+  "id": "as-economics-major",
+  "name": "Economics (Major)",
+  "kind": "major",
+  "school": "College of Arts and Science",
+  "catalogYear": "2026-27",
+  "sourceUrl": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161fadcd935bcbec0573",
+  "sourceDocs": [
+    "catalog/2026-27/pages/economics.txt",
+    "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+    "catalog/2026-27/pages/course-enrollment-and-management.txt"
+  ],
+  "minHoursOnlyHere": {
+    "hours": 24,
+    "source": {
+      "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+      "quote": "Each A&S major must include at least 24 credit hours that are being counted solely toward the major."
+    }
+  },
+  "requirements": [
+    {
+      "id": "macro-principles",
+      "label": "ECON 1010 Principles of Macroeconomics",
+      "type": "courses",
+      "minCourses": 1,
+      "from": {
+        "codes": [
+          "ECON 1010"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+      }
+    },
+    {
+      "id": "micro-principles",
+      "label": "ECON 1020 Principles of Microeconomics",
+      "type": "courses",
+      "minCourses": 1,
+      "from": {
+        "codes": [
+          "ECON 1020"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+      }
+    },
+    {
+      "id": "statistics",
+      "label": "Statistics",
+      "type": "choose",
+      "count": 1,
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+      },
+      "children": [
+        {
+          "id": "stats-econ",
+          "label": "ECON 1500 or 1510",
+          "type": "courses",
+          "minCourses": 1,
+          "from": {
+            "codes": [
+              "ECON 1500",
+              "ECON 1510"
+            ],
+            "noPassFail": true
+          },
+          "source": {
+            "doc": "catalog/2026-27/pages/economics.txt",
+            "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+          }
+        },
+        {
+          "id": "stats-math",
+          "label": "The Math route",
+          "type": "all",
+          "source": {
+            "doc": "catalog/2026-27/pages/economics.txt",
+            "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+          },
+          "children": [
+            {
+              "id": "stats-lab",
+              "label": "MATH 2820L",
+              "type": "courses",
+              "minCourses": 1,
+              "from": {
+                "codes": [
+                  "MATH 2820L"
+                ],
+                "noPassFail": true
+              },
+              "source": {
+                "doc": "catalog/2026-27/pages/economics.txt",
+                "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+              }
+            },
+            {
+              "id": "stats-math-course",
+              "label": "MATH 2810 or 2820",
+              "type": "courses",
+              "minCourses": 1,
+              "from": {
+                "codes": [
+                  "MATH 2810",
+                  "MATH 2820"
+                ],
+                "noPassFail": true
+              },
+              "source": {
+                "doc": "catalog/2026-27/pages/economics.txt",
+                "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "micro",
+      "label": "ECON 3012 Microeconomics",
+      "type": "courses",
+      "minCourses": 1,
+      "from": {
+        "codes": [
+          "ECON 3012"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+      }
+    },
+    {
+      "id": "macro",
+      "label": "ECON 3022 Macroeconomics",
+      "type": "courses",
+      "minCourses": 1,
+      "from": {
+        "codes": [
+          "ECON 3022"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+      }
+    },
+    {
+      "id": "econometrics",
+      "label": "ECON 3032 or 3035",
+      "type": "courses",
+      "minCourses": 1,
+      "from": {
+        "codes": [
+          "ECON 3032",
+          "ECON 3035"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+      }
+    },
+    {
+      "id": "electives",
+      "label": "Economics electives",
+      "type": "courses",
+      "minHours": 15,
+      "from": {
+        "subject": "ECON",
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "Economics 1111 may be counted as an elective."
+      }
+    },
+    {
+      "id": "total",
+      "label": "33 hours in total",
+      "type": "choose",
+      "count": 1,
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+      },
+      "children": [
+        {
+          "id": "total-econ",
+          "label": "33 hours of ECON classes",
+          "type": "condition",
+          "over": [
+            "macro-principles",
+            "micro-principles",
+            "statistics",
+            "micro",
+            "macro",
+            "econometrics",
+            "electives"
+          ],
+          "matching": {
+            "subject": "ECON"
+          },
+          "minHours": 33,
+          "source": {
+            "doc": "catalog/2026-27/pages/economics.txt",
+            "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+          }
+        },
+        {
+          "id": "total-math",
+          "label": "33 hours, counting the Math statistics classes",
+          "type": "all",
+          "source": {
+            "doc": "catalog/2026-27/pages/economics.txt",
+            "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+          },
+          "children": [
+            {
+              "id": "total-with-math",
+              "label": "Hours including Math",
+              "type": "condition",
+              "over": [
+                "macro-principles",
+                "micro-principles",
+                "statistics",
+                "micro",
+                "macro",
+                "econometrics",
+                "electives"
+              ],
+              "minHours": 33,
+              "source": {
+                "doc": "catalog/2026-27/pages/economics.txt",
+                "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+              }
+            },
+            {
+              "id": "total-math-unclear",
+              "label": "Do the Math hours count?",
+              "type": "unclear",
+              "question": "The catalog doesn't say whether MATH statistics hours count toward the 33. Ask the Economics department.",
+              "source": {
+                "doc": "catalog/2026-27/pages/economics.txt",
+                "quote": "The requirements for the major include completion of at least 33 credit hours in economics courses, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, 3022, and 3032 or 3035."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced",
+      "label": "9 hours above ECON 3035",
+      "type": "condition",
+      "over": [
+        "macro-principles",
+        "micro-principles",
+        "statistics",
+        "micro",
+        "macro",
+        "econometrics",
+        "electives"
+      ],
+      "matching": {
+        "subject": "ECON",
+        "numberFrom": 3036
+      },
+      "minHours": 9,
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "At least 9 credit hours must be in courses numbered above 3035."
+      }
+    },
+    {
+      "id": "at-vanderbilt",
+      "label": "15 hours taken at Vanderbilt",
+      "type": "condition",
+      "over": [
+        "macro-principles",
+        "micro-principles",
+        "statistics",
+        "micro",
+        "macro",
+        "econometrics",
+        "electives"
+      ],
+      "matching": {
+        "subject": "ECON",
+        "onlyCredit": [
+          "vanderbilt"
+        ]
+      },
+      "minHours": 15,
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "At least 15 credit hours that count toward the economics major must be taken at Vanderbilt."
+      }
+    },
+    {
+      "id": "independent-study",
+      "label": "At most 3 hours of independent study",
+      "type": "condition",
+      "over": [
+        "macro-principles",
+        "micro-principles",
+        "statistics",
+        "micro",
+        "macro",
+        "econometrics",
+        "electives"
+      ],
+      "matching": {
+        "codes": [
+          "ECON 3851",
+          "ECON 3852"
+        ]
+      },
+      "maxHours": 3,
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "No more than 3 credit hours of independent study may be included in the minimum 33 credit hours required for the major."
+      }
+    },
+    {
+      "id": "gpa",
+      "label": "2.000 GPA in the major",
+      "type": "gpa",
+      "minGpa": 2.0,
+      "matching": {
+        "anyOf": [
+          {
+            "subject": "ECON"
+          },
+          {
+            "codes": [
+              "MATH 2810",
+              "MATH 2820",
+              "MATH 2820L"
+            ]
+          }
+        ]
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+        "quote": "For graduation, a student must have achieved a grade point average of at least 2.000 in all classes taken in the major."
+      }
+    }
+  ],
+  "reviewerNotes": [
+    "The 15 elective hours aren't stated in the catalog. They are what's left of 33 after the six required classes (18 hours). A student on the Math route needs more electives to reach 33 hours of ECON.",
+    "Unclear in the catalog: do MATH statistics hours count toward the 33? If a student needs those hours to reach 33, the audit says 'needs confirmation'.",
+    "Independent study is read as ECON 3851 and 3852 only. Honors research (3698, 4998, 4999) isn't limited.",
+    "The honors program isn't included.",
+    "Pass/Fail classes don't count. That comes from the A&S paragraph in course-enrollment-and-management.txt, which isn't highlighted.",
+    "ECON 1510 is named in the catalog but isn't in the 2026-27 course list. It's kept for students who already took it.",
+    "Older ECON 3010 and 3020 are not treated as 3012 and 3022, because the catalog doesn't say they are the same."
+  ]
+}

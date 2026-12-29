@@ -31,6 +31,8 @@ export type Matcher = {
   notCredit?: CreditKind[];
   /** Only these kinds of credit count here. */
   onlyCredit?: CreditKind[];
+  /** Leaves out classes graded Pass, where the rules require a letter grade. */
+  noPassFail?: true;
   anyOf?: Matcher[];
   except?: Matcher;
 };
@@ -46,9 +48,10 @@ export const Matcher: z.ZodType<Matcher> = z.lazy(() =>
     takenFrom: Term.optional(),
     notCredit: z.array(CreditKind).optional(),
     onlyCredit: z.array(CreditKind).optional(),
+    noPassFail: z.literal(true).optional(),
     anyOf: z.array(Matcher).min(1).optional(),
     except: Matcher.optional(),
-  }).refine((m) => Object.keys(m).some((k) => !["except", "notCredit", "onlyCredit"].includes(k)), {
+  }).refine((m) => Object.keys(m).some((k) => !["except", "notCredit", "onlyCredit", "noPassFail"].includes(k)), {
     message: "a matcher must say which courses it accepts",
   }),
 );
@@ -70,6 +73,8 @@ export type Requirement = Base & (
   | { type: "tagTotals"; over: string[]; totals: Record<string, number> }
   /** Met by a test score, e.g. SAT Reading and Writing of 660. */
   | { type: "testScore"; test: string; minScore: number; takenFrom?: string; takenBefore?: string }
+  /** GPA over every graded class that fits, failed ones included, used or not. */
+  | { type: "gpa"; minGpa: number; matching: Matcher }
   | { type: "all"; children: Requirement[] }
   | { type: "choose"; count: number; children: Requirement[] }
   /** The student picks one option, which brings its own requirements. */
@@ -90,6 +95,7 @@ export const Requirement: z.ZodType<Requirement> = z.lazy(() =>
       totals: z.record(z.string(), z.number().int().positive()) }),
     z.strictObject({ ...base, waivedFor, type: z.literal("testScore"), test: z.string(), minScore: z.number(),
       takenFrom: z.string().optional(), takenBefore: z.string().optional() }),
+    z.strictObject({ ...base, waivedFor, type: z.literal("gpa"), minGpa: z.number().positive(), matching: Matcher }),
     z.strictObject({ ...base, waivedFor, type: z.literal("all"), children: z.array(Requirement).min(1) }),
     z.strictObject({ ...base, waivedFor, type: z.literal("choose"), count: z.number().int().positive(), children: z.array(Requirement).min(1) }),
     z.strictObject({ ...base, waivedFor, type: z.literal("track"),

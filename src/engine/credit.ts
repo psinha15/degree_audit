@@ -16,8 +16,10 @@ export type Usable = {
   hours: number;
   level: 0 | 1 | 2; // completed, in progress, planned
 };
+/** Every class that may be used, plus every Vanderbilt grade that counts in a GPA. */
+export type Classes = Usable[] & { graded: Usable[] };
 export type CreditResult = {
-  usable: Usable[];
+  usable: Classes;
   /** Classes whose Vanderbilt equivalent or grade isn't known. */
   unknown: ClassRow[];
   credit: Record<string, { hours: number; reason: string }>;
@@ -25,6 +27,11 @@ export type CreditResult = {
   earnedHours: number;
   gpa: number | null;
 };
+
+export function gpaOf(classes: Usable[]): number | null {
+  const hours = classes.reduce((t, u) => t + u.hours, 0);
+  return hours ? classes.reduce((t, u) => t + gradePoints(u.row.grade)! * u.hours, 0) / hours : null;
+}
 
 export function codesFor(code: string, catalog: Catalog): Set<string> {
   const codes = new Set([code]);
@@ -83,16 +90,17 @@ export function countCredit(student: Student, catalog: Catalog): CreditResult {
     groups.set(key, [...(groups.get(key) ?? []), a]);
   }
 
-  let points = 0;
-  let gpaHours = 0;
+  const graded: Usable[] = [];
+  const known = (codes: Set<string>) => [...codes].map((c) => catalog.courses[c]).filter((c): c is Course => !!c);
+  const tagsOf = (codes: Set<string>) => new Set(known(codes).flatMap((c) => c.tags));
   const active: Attempt[] = [];
   for (const group of groups.values()) {
     group.sort((a, b) => a.row.term.localeCompare(b.row.term) || a.order - b.order);
     const latest = group.filter((a) => a.row.status === "completed").at(-1);
     const latestPoints = gradePoints(latest?.row.grade);
     if (latest && latest.row.credit === "vanderbilt" && latestPoints !== undefined) {
-      points += latestPoints * latest.row.hours;
-      gpaHours += latest.row.hours;
+      const codes = codesFor(latest.code!, catalog);
+      graded.push({ row: latest.row, codes, tags: tagsOf(codes), hours: latest.row.hours, level: 0 });
     }
     const failed = latestPoints === 0;
     const pending = group.filter((a) => a.row.status !== "completed")
@@ -114,11 +122,10 @@ export function countCredit(student: Student, catalog: Catalog): CreditResult {
   const inGroup = (u: Usable, codes: string[]) => codes.some((c) => u.codes.has(c));
   for (const { row, code } of active) {
     const codes = code ? codesFor(code, catalog) : new Set<string>();
-    const known = [...codes].map((c) => catalog.courses[c]).filter((c): c is Course => !!c);
     let hours = row.hours;
     let reason = row.status === "completed" ? "Counts in full." : "Will count in full if passed.";
     const limits = [
-      ...known.flatMap((c) => (c.creditLimits ?? []).map((l) => ({ others: usable.filter((u) => inGroup(u, l.with)), max: l.maxHours }))),
+      ...known(codes).flatMap((c) => (c.creditLimits ?? []).map((l) => ({ others: usable.filter((u) => inGroup(u, l.with)), max: l.maxHours }))),
       ...usable.flatMap((u) => [...u.codes].flatMap((c) => catalog.courses[c]?.creditLimits ?? [])
         .filter((l) => l.with.some((w) => codes.has(w))).map((l) => ({ others: [u], max: l.maxHours }))),
     ];
@@ -130,12 +137,12 @@ export function countCredit(student: Student, catalog: Catalog): CreditResult {
       }
     }
     credit[row.id] = { hours, reason };
-    usable.push({ row, codes, tags: new Set(known.flatMap((c) => c.tags)), hours, level: LEVEL[row.status as "planned"] });
+    usable.push({ row, codes, tags: tagsOf(codes), hours, level: LEVEL[row.status as "planned"] });
   }
 
   return {
-    usable, unknown, credit, questions,
+    usable: Object.assign(usable, { graded }), unknown, credit, questions,
     earnedHours: usable.filter((u) => u.level === 0).reduce((s, u) => s + u.hours, 0),
-    gpa: gpaHours ? points / gpaHours : null,
+    gpa: gpaOf(graded),
   };
 }

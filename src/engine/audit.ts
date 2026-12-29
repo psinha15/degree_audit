@@ -1,7 +1,7 @@
 // Assigns classes to requirements across all programs at once, using integer
 // programming, then re-checks the answer with separate code (evaluate).
 import { walk, type Matcher, type Program, type Requirement } from "../data/rules-schema.ts";
-import { countCredit, gradePoints, type Usable } from "./credit.ts";
+import { countCredit, gpaOf, gradePoints, type Classes, type Usable } from "./credit.ts";
 import { canFill, matches } from "./match.ts";
 import { LinearModel, type Expr } from "./solver.ts";
 import type { Audit, AuditInput, RequirementResult, Status, Student } from "./types.ts";
@@ -97,6 +97,8 @@ export async function audit({ student, programs, catalog }: AuditInput): Promise
         // Caps limit what may be counted, so extra classes are simply left out.
         if (r.type === "condition" && r.maxCourses !== undefined) model.add(count(rows), "<=", r.maxCourses);
         if (r.type === "condition" && r.maxHours !== undefined) model.add(hours(rows), "<=", r.maxHours);
+      } else if (r.type === "gpa") {
+        model.add([[1, y]], "=", evaluate(p, r, new Map(), usable, student, 0) ? 1 : 0);
       } else if (r.type === "tagTotals") {
         for (const [tag, total] of Object.entries(r.totals)) {
           atLeast(count(filled(p, r.over).filter(([u]) => u.tags.has(tag))), total, y);
@@ -207,9 +209,10 @@ export async function audit({ student, programs, catalog }: AuditInput): Promise
 
 // ---- The separate check. It reads only the assignment, never the solver's answer. ----
 
-function rowsFor(p: Program, r: { id: string } & Partial<Requirement>, a: Assignment, usable: Usable[], s: Student): Usable[] {
+function rowsFor(p: Program, r: { id: string } & Partial<Requirement>, a: Assignment, usable: Classes, s: Student): Usable[] {
   const inside = (reqs: Requirement[]) => [...new Set(active(reqs, s).flatMap((c) => a.get(key(p, c.id)) ?? []))];
   if (r.id === ONLY_HERE) return inside(p.requirements);
+  if (r.type === "gpa") return usable.graded.filter((u) => matches(u, r.matching!));
   if (r.type === "condition" || r.type === "tagTotals") {
     const rows = r.over!.includes("*") ? usable : inside(active(p.requirements, s).filter((c) => r.over!.includes(c.id)));
     if (r.type === "tagTotals") return rows.filter((u) => Object.keys(r.totals!).some((t) => u.tags.has(t)));
@@ -220,7 +223,7 @@ function rowsFor(p: Program, r: { id: string } & Partial<Requirement>, a: Assign
 }
 
 /** Is this requirement met, counting only classes up to `level`? */
-function evaluate(p: Program, r: { id: string } & Partial<Requirement>, a: Assignment, usable: Usable[], s: Student,
+function evaluate(p: Program, r: { id: string } & Partial<Requirement>, a: Assignment, usable: Classes, s: Student,
   level: 0 | 1 | 2, audited: Program[] = []): boolean {
   if (metWithoutClasses(p, r, s)) return true;
   const rows = rowsFor(p, r, a, usable, s).filter((u) => u.level <= level);
@@ -236,6 +239,8 @@ function evaluate(p: Program, r: { id: string } & Partial<Requirement>, a: Assig
     case "condition":
       return rows.length >= (r.minCourses ?? 0) && hours >= (r.minHours ?? 0) &&
         rows.length <= (r.maxCourses ?? Infinity) && hours <= (r.maxHours ?? Infinity);
+    case "gpa":
+      return (gpaOf(rows) ?? -1) + 1e-9 >= r.minGpa!;
     case "tagTotals":
       return Object.entries(r.totals!).every(([t, n]) => rows.filter((u) => u.tags.has(t)).length >= n);
     case "all": case "choose": case "track": {
@@ -249,7 +254,7 @@ function evaluate(p: Program, r: { id: string } & Partial<Requirement>, a: Assig
 }
 
 /** Could classes with unknown facts close this gap? */
-function mightBeMet(p: Program, r: { id: string } & Partial<Requirement>, a: Assignment, usable: Usable[],
+function mightBeMet(p: Program, r: { id: string } & Partial<Requirement>, a: Assignment, usable: Classes,
   unknown: Student["classes"], s: Student): boolean {
   if (!unknown.length) return false;
   const reqs = active(p.requirements, s);
@@ -272,7 +277,7 @@ function mightBeMet(p: Program, r: { id: string } & Partial<Requirement>, a: Ass
   return rows.length + extra.length >= minCourses && hours + extraHours >= minHours;
 }
 
-function describe(p: Program, r: { id: string } & Partial<Requirement>, status: Status, a: Assignment, usable: Usable[], s: Student): string {
+function describe(p: Program, r: { id: string } & Partial<Requirement>, status: Status, a: Assignment, usable: Classes, s: Student): string {
   const rows = rowsFor(p, r, a, usable, s);
   const names = rows.map((u) => u.row.code).join(", ");
   const hours = rows.reduce((t, u) => t + u.hours, 0);
@@ -280,6 +285,10 @@ function describe(p: Program, r: { id: string } & Partial<Requirement>, status: 
   if (r.type === "tagTotals") {
     const left = Object.entries(r.totals!).map(([t, n]) => [t, n - rows.filter((u) => u.tags.has(t)).length] as const).filter(([, n]) => n > 0);
     return left.length ? `Tags still needed: ${left.map(([t, n]) => `${t} ×${n}`).join(", ")}.` : `All tags covered by ${names}.`;
+  }
+  if (r.type === "gpa") {
+    const gpa = gpaOf(rows);
+    return gpa === null ? "No letter grades yet." : `GPA of ${gpa.toFixed(3)} across ${names}. The minimum is ${r.minGpa!.toFixed(3)}.`;
   }
   if (r.type === "testScore") return "No qualifying score entered.";
   if (r.type === "courses" || r.type === "condition") {

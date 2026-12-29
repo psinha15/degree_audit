@@ -1,0 +1,276 @@
+{
+  "id": "as-economics-minor",
+  "name": "Economics (Minor)",
+  "kind": "minor",
+  "school": "College of Arts and Science",
+  "catalogYear": "2026-27",
+  "sourceUrl": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161fadcd935bcbec0573",
+  "sourceDocs": [
+    "catalog/2026-27/pages/economics.txt",
+    "catalog/2026-27/pages/additional-programs-in-the-college-of-arts-and-science.txt",
+    "catalog/2026-27/pages/course-enrollment-and-management.txt"
+  ],
+  "minHoursOnlyHere": {
+    "hours": 15,
+    "source": {
+      "doc": "catalog/2026-27/pages/additional-programs-in-the-college-of-arts-and-science.txt",
+      "quote": "each minor must include at least 15 credit hours that are being counted solely toward the minor."
+    }
+  },
+  "requirements": [
+    {
+      "id": "macro-principles",
+      "label": "ECON 1010 Principles of Macroeconomics",
+      "type": "courses",
+      "minCourses": 1,
+      "from": {
+        "codes": [
+          "ECON 1010"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+      }
+    },
+    {
+      "id": "micro-principles",
+      "label": "ECON 1020 Principles of Microeconomics",
+      "type": "courses",
+      "minCourses": 1,
+      "from": {
+        "codes": [
+          "ECON 1020"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+      }
+    },
+    {
+      "id": "statistics",
+      "label": "Statistics",
+      "type": "choose",
+      "count": 1,
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+      },
+      "children": [
+        {
+          "id": "stats-econ",
+          "label": "ECON 1500 or 1510",
+          "type": "courses",
+          "minCourses": 1,
+          "from": {
+            "codes": [
+              "ECON 1500",
+              "ECON 1510"
+            ],
+            "noPassFail": true
+          },
+          "source": {
+            "doc": "catalog/2026-27/pages/economics.txt",
+            "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+          }
+        },
+        {
+          "id": "stats-math",
+          "label": "The Math route",
+          "type": "all",
+          "source": {
+            "doc": "catalog/2026-27/pages/economics.txt",
+            "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+          },
+          "children": [
+            {
+              "id": "stats-lab",
+              "label": "MATH 2820L",
+              "type": "courses",
+              "minCourses": 1,
+              "from": {
+                "codes": [
+                  "MATH 2820L"
+                ],
+                "noPassFail": true
+              },
+              "source": {
+                "doc": "catalog/2026-27/pages/economics.txt",
+                "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+              }
+            },
+            {
+              "id": "stats-math-course",
+              "label": "MATH 2810 or 2820",
+              "type": "courses",
+              "minCourses": 1,
+              "from": {
+                "codes": [
+                  "MATH 2810",
+                  "MATH 2820"
+                ],
+                "noPassFail": true
+              },
+              "source": {
+                "doc": "catalog/2026-27/pages/economics.txt",
+                "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "micro",
+      "label": "ECON 3012 Microeconomics",
+      "type": "courses",
+      "minCourses": 1,
+      "from": {
+        "codes": [
+          "ECON 3012"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+      }
+    },
+    {
+      "id": "electives",
+      "label": "9 hours of electives",
+      "type": "courses",
+      "minHours": 9,
+      "from": {
+        "subject": "ECON",
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+      }
+    },
+    {
+      "id": "advanced",
+      "label": "One elective above ECON 3015",
+      "type": "condition",
+      "over": [
+        "electives"
+      ],
+      "matching": {
+        "subject": "ECON",
+        "numberFrom": 3016
+      },
+      "minCourses": 1,
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "At least one elective must be numbered above 3015."
+      }
+    },
+    {
+      "id": "total",
+      "label": "21 hours in total",
+      "type": "choose",
+      "count": 1,
+      "source": {
+        "doc": "catalog/2026-27/pages/economics.txt",
+        "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+      },
+      "children": [
+        {
+          "id": "total-econ",
+          "label": "21 hours of ECON classes",
+          "type": "condition",
+          "over": [
+            "macro-principles",
+            "micro-principles",
+            "statistics",
+            "micro",
+            "electives"
+          ],
+          "matching": {
+            "subject": "ECON"
+          },
+          "minHours": 21,
+          "source": {
+            "doc": "catalog/2026-27/pages/economics.txt",
+            "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+          }
+        },
+        {
+          "id": "total-math",
+          "label": "21 hours, counting the Math statistics classes",
+          "type": "all",
+          "source": {
+            "doc": "catalog/2026-27/pages/economics.txt",
+            "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+          },
+          "children": [
+            {
+              "id": "total-with-math",
+              "label": "Hours including Math",
+              "type": "condition",
+              "over": [
+                "macro-principles",
+                "micro-principles",
+                "statistics",
+                "micro",
+                "electives"
+              ],
+              "minHours": 21,
+              "source": {
+                "doc": "catalog/2026-27/pages/economics.txt",
+                "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+              }
+            },
+            {
+              "id": "total-math-unclear",
+              "label": "Do the Math hours count?",
+              "type": "unclear",
+              "question": "The catalog doesn't say whether MATH statistics hours count toward the 21. Ask the Economics department.",
+              "source": {
+                "doc": "catalog/2026-27/pages/economics.txt",
+                "quote": "The minor in economics requires 21 credit hours, including 1010, 1020, 1500 or 1510 (or Math 2820L with Math 2810 or Math 2820), 3012, and 9 credit hours of electives."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gpa",
+      "label": "2.000 GPA in the minor",
+      "type": "gpa",
+      "minGpa": 2.0,
+      "matching": {
+        "anyOf": [
+          {
+            "subject": "ECON"
+          },
+          {
+            "codes": [
+              "MATH 2810",
+              "MATH 2820",
+              "MATH 2820L"
+            ]
+          }
+        ]
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/additional-programs-in-the-college-of-arts-and-science.txt",
+        "quote": "A student who completes all designated courses in a minor with a grade point average of at least 2.000 will have the minor entered on the transcript at the time of graduation."
+      }
+    }
+  ],
+  "reviewerNotes": [
+    "Unclear in the catalog: do MATH statistics hours count toward the 21? If a student needs those hours to reach 21, the audit says 'needs confirmation'.",
+    "The minor GPA covers every ECON class taken plus the MATH statistics classes. The catalog says 'all designated courses in a minor', which could be read more narrowly.",
+    "An Economics major can't add this minor without permission from the department and the Office of Academic Services.",
+    "Pass/Fail classes don't count. That comes from the A&S paragraph in course-enrollment-and-management.txt, which isn't highlighted.",
+    "ECON 1510 is named in the catalog but isn't in the 2026-27 course list. It's kept for students who already took it.",
+    "Older ECON 3010 and 3020 are not treated as 3012 and 3022, because the catalog doesn't say they are the same."
+  ]
+}

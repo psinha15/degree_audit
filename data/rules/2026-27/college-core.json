@@ -9,60 +9,319 @@
   "sourceDocs": [
     "catalog/2026-27/pages/degree-programs-in-the-college.txt",
     "catalog/2026-27/pages/advanced-credit.txt",
+    "catalog/2026-27/pages/course-enrollment-and-management.txt",
     "sources/core-checklist-2025.md",
     "sources/project-owner-answers.md"
   ],
   "requirements": [
     {
-      "id": "writing", "label": "Writing requirement", "type": "choose", "count": 1,
-      "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "Competence is demonstrated by completion of ENGL 1100 or any of the following test-based or transfer-credit satisfiers:" },
+      "id": "writing",
+      "label": "Writing requirement",
+      "type": "choose",
+      "count": 1,
+      "source": {
+        "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+        "quote": "Competence is demonstrated by completion of ENGL 1100 or any of the following test-based or transfer-credit satisfiers:"
+      },
       "children": [
-        { "id": "writing-course", "label": "ENGL 1100", "type": "courses", "minCourses": 1, "from": { "codes": ["ENGL 1100"], "notCredit": ["transferAfterAdmission"] },
-          "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "Competence is demonstrated by completion of ENGL 1100" } },
-        { "id": "writing-transfer", "label": "Transfer credit for a listed English course", "type": "courses", "minCourses": 1,
-          "from": { "codes": ["ENGL 1210W", "ENGL 1220W", "ENGL 1230W", "ENGL 1250W", "ENGL 1260W", "ENGL 1270W", "ENGL 1300W"], "onlyCredit": ["transfer"] },
-          "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "Transfer credit for English 1210W, 1220W, 1230W, 1250W, 1260W, 1270W, or 1300W." } },
-        { "id": "writing-sat", "label": "SAT Reading and Writing, 660 or higher", "type": "testScore", "test": "SAT Reading and Writing", "minScore": 660,
-          "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "SAT: Score of at least 660 on the Evidence-Based Reading and Writing section." } },
-        { "id": "writing-act", "label": "ACT English, 30 or higher", "type": "testScore", "test": "ACT English", "minScore": 30, "takenFrom": "2016-3",
-          "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "ACT: Score of at least 30 on the English portion (beginning October 2016)." } },
-        { "id": "writing-ap-language", "label": "AP English Language, 4 or higher", "type": "testScore", "test": "AP English Language", "minScore": 4,
-          "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "AP: Minimum score of 4 on the English Language or English Literature exam." } },
-        { "id": "writing-ap-literature", "label": "AP English Literature, 4 or higher", "type": "testScore", "test": "AP English Literature", "minScore": 4,
-          "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "AP: Minimum score of 4 on the English Language or English Literature exam." } },
-        { "id": "writing-ib", "label": "IB Higher Level English, 6 or higher", "type": "testScore", "test": "IB HL English", "minScore": 6,
-          "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "IB: Minimum score of 6 on the Higher level English" } }
+        {
+          "id": "writing-course",
+          "label": "ENGL 1100",
+          "type": "courses",
+          "minCourses": 1,
+          "from": {
+            "codes": [
+              "ENGL 1100"
+            ],
+            "notCredit": [
+              "transferAfterAdmission"
+            ],
+            "noPassFail": true
+          },
+          "source": {
+            "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+            "quote": "Competence is demonstrated by completion of ENGL 1100"
+          }
+        },
+        {
+          "id": "writing-transfer",
+          "label": "Transfer credit for a listed English course",
+          "type": "courses",
+          "minCourses": 1,
+          "from": {
+            "codes": [
+              "ENGL 1210W",
+              "ENGL 1220W",
+              "ENGL 1230W",
+              "ENGL 1250W",
+              "ENGL 1260W",
+              "ENGL 1270W",
+              "ENGL 1300W"
+            ],
+            "onlyCredit": [
+              "transfer"
+            ],
+            "noPassFail": true
+          },
+          "source": {
+            "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+            "quote": "Transfer credit for English 1210W, 1220W, 1230W, 1250W, 1260W, 1270W, or 1300W."
+          }
+        },
+        {
+          "id": "writing-sat",
+          "label": "SAT Reading and Writing, 660 or higher",
+          "type": "testScore",
+          "test": "SAT Reading and Writing",
+          "minScore": 660,
+          "source": {
+            "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+            "quote": "SAT: Score of at least 660 on the Evidence-Based Reading and Writing section."
+          }
+        },
+        {
+          "id": "writing-act",
+          "label": "ACT English, 30 or higher",
+          "type": "testScore",
+          "test": "ACT English",
+          "minScore": 30,
+          "takenFrom": "2016-3",
+          "source": {
+            "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+            "quote": "ACT: Score of at least 30 on the English portion (beginning October 2016)."
+          }
+        },
+        {
+          "id": "writing-ap-language",
+          "label": "AP English Language, 4 or higher",
+          "type": "testScore",
+          "test": "AP English Language",
+          "minScore": 4,
+          "source": {
+            "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+            "quote": "AP: Minimum score of 4 on the English Language or English Literature exam."
+          }
+        },
+        {
+          "id": "writing-ap-literature",
+          "label": "AP English Literature, 4 or higher",
+          "type": "testScore",
+          "test": "AP English Literature",
+          "minScore": 4,
+          "source": {
+            "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+            "quote": "AP: Minimum score of 4 on the English Language or English Literature exam."
+          }
+        },
+        {
+          "id": "writing-ib",
+          "label": "IB Higher Level English, 6 or higher",
+          "type": "testScore",
+          "test": "IB HL English",
+          "minScore": 6,
+          "source": {
+            "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+            "quote": "IB: Minimum score of 6 on the Higher level English"
+          }
+        }
       ]
     },
-    { "id": "core-1010", "label": "CORE 1010 Being Human", "type": "courses", "minCourses": 1, "waivedFor": "transferStudents",
-      "from": { "codes": ["CORE 1010"] },
-      "source": { "doc": "sources/core-checklist-2025.md", "quote": "First-Year Core. Waived for intra- and extra-university transfers." } },
-    { "id": "core-1020", "label": "CORE 1020 Science, Technology, Values", "type": "courses", "minCourses": 1, "waivedFor": "transferStudents",
-      "from": { "codes": ["CORE 1020"] },
-      "source": { "doc": "sources/core-checklist-2025.md", "quote": "First-Year Core. Waived for intra- and extra-university transfers." } },
-    { "id": "exploratory", "label": "Two Exploratory Core courses", "type": "courses", "minCourses": 2,
-      "from": { "subject": "CORE", "numberFrom": 2200, "numberTo": 2699 },
-      "source": { "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt", "quote": "Then students take two Exploratory Core electives" } },
-    { "id": "capacity", "label": "At least five Capacity courses", "type": "courses", "minCourses": 5,
-      "from": { "anyTag": ["CORE A", "CORE B", "CORE C", "CORE D", "CORE E"], "notCredit": ["test", "transferAfterAdmission"], "except": { "subject": "CORE" } },
-      "source": { "doc": "sources/core-checklist-2025.md", "quote": "Capacity Courses (at least 5 courses)" } },
-    { "id": "capacity-hfa", "label": "A humanities Capacity course", "type": "condition", "over": ["capacity"], "minCourses": 1, "matching": { "anyTag": ["LE HFA"] },
-      "source": { "doc": "sources/core-checklist-2025.md", "quote": "5 Capacity-tagged courses, including 1 from each division." } },
-    { "id": "capacity-sbs", "label": "A social science Capacity course", "type": "condition", "over": ["capacity"], "minCourses": 1, "matching": { "anyTag": ["LE SBS"] },
-      "source": { "doc": "sources/core-checklist-2025.md", "quote": "5 Capacity-tagged courses, including 1 from each division." } },
-    { "id": "capacity-mns", "label": "A natural science Capacity course", "type": "condition", "over": ["capacity"], "minCourses": 1, "matching": { "anyTag": ["LE MNS"] },
-      "source": { "doc": "sources/core-checklist-2025.md", "quote": "5 Capacity-tagged courses, including 1 from each division." } },
-    { "id": "tags", "label": "16 Capacity tags", "type": "tagTotals", "over": ["core-1010", "core-1020", "exploratory", "capacity"],
-      "totals": { "CORE A": 4, "CORE B": 3, "CORE C": 3, "CORE D": 3, "CORE E": 3 },
-      "source": { "doc": "sources/core-checklist-2025.md", "quote": "Courses above should fulfill 16 total Capacity tags: A 4, B 3, C 3, D 3, E 3" } },
-    { "id": "inquiry-lab", "label": "One Inquiry Lab", "type": "courses", "minCourses": 1,
-      "from": { "anyTag": ["CORE LB"], "notCredit": ["test", "transferAfterAdmission"] },
-      "source": { "doc": "sources/core-checklist-2025.md", "quote": "Inquiry Lab (LB); World Language (LA)" } },
-    { "id": "world-language", "label": "One World Language course", "type": "courses", "minCourses": 1,
-      "from": { "anyTag": ["CORE LA"], "notCredit": ["test", "transferAfterAdmission"] },
-      "source": { "doc": "sources/core-checklist-2025.md", "quote": "Inquiry Lab (LB); World Language (LA)" } }
+    {
+      "id": "core-1010",
+      "label": "CORE 1010 Being Human",
+      "type": "courses",
+      "minCourses": 1,
+      "waivedFor": "transferStudents",
+      "from": {
+        "codes": [
+          "CORE 1010"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "sources/core-checklist-2025.md",
+        "quote": "First-Year Core. Waived for intra- and extra-university transfers."
+      }
+    },
+    {
+      "id": "core-1020",
+      "label": "CORE 1020 Science, Technology, Values",
+      "type": "courses",
+      "minCourses": 1,
+      "waivedFor": "transferStudents",
+      "from": {
+        "codes": [
+          "CORE 1020"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "sources/core-checklist-2025.md",
+        "quote": "First-Year Core. Waived for intra- and extra-university transfers."
+      }
+    },
+    {
+      "id": "exploratory",
+      "label": "Two Exploratory Core courses",
+      "type": "courses",
+      "minCourses": 2,
+      "from": {
+        "subject": "CORE",
+        "numberFrom": 2200,
+        "numberTo": 2699,
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "catalog/2026-27/pages/degree-programs-in-the-college.txt",
+        "quote": "Then students take two Exploratory Core electives"
+      }
+    },
+    {
+      "id": "capacity",
+      "label": "At least five Capacity courses",
+      "type": "courses",
+      "minCourses": 5,
+      "from": {
+        "anyTag": [
+          "CORE A",
+          "CORE B",
+          "CORE C",
+          "CORE D",
+          "CORE E"
+        ],
+        "notCredit": [
+          "test",
+          "transferAfterAdmission"
+        ],
+        "except": {
+          "subject": "CORE"
+        },
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "sources/core-checklist-2025.md",
+        "quote": "Capacity Courses (at least 5 courses)"
+      }
+    },
+    {
+      "id": "capacity-hfa",
+      "label": "A humanities Capacity course",
+      "type": "condition",
+      "over": [
+        "capacity"
+      ],
+      "minCourses": 1,
+      "matching": {
+        "anyTag": [
+          "LE HFA"
+        ]
+      },
+      "source": {
+        "doc": "sources/core-checklist-2025.md",
+        "quote": "5 Capacity-tagged courses, including 1 from each division."
+      }
+    },
+    {
+      "id": "capacity-sbs",
+      "label": "A social science Capacity course",
+      "type": "condition",
+      "over": [
+        "capacity"
+      ],
+      "minCourses": 1,
+      "matching": {
+        "anyTag": [
+          "LE SBS"
+        ]
+      },
+      "source": {
+        "doc": "sources/core-checklist-2025.md",
+        "quote": "5 Capacity-tagged courses, including 1 from each division."
+      }
+    },
+    {
+      "id": "capacity-mns",
+      "label": "A natural science Capacity course",
+      "type": "condition",
+      "over": [
+        "capacity"
+      ],
+      "minCourses": 1,
+      "matching": {
+        "anyTag": [
+          "LE MNS"
+        ]
+      },
+      "source": {
+        "doc": "sources/core-checklist-2025.md",
+        "quote": "5 Capacity-tagged courses, including 1 from each division."
+      }
+    },
+    {
+      "id": "tags",
+      "label": "16 Capacity tags",
+      "type": "tagTotals",
+      "over": [
+        "core-1010",
+        "core-1020",
+        "exploratory",
+        "capacity"
+      ],
+      "totals": {
+        "CORE A": 4,
+        "CORE B": 3,
+        "CORE C": 3,
+        "CORE D": 3,
+        "CORE E": 3
+      },
+      "source": {
+        "doc": "sources/core-checklist-2025.md",
+        "quote": "Courses above should fulfill 16 total Capacity tags: A 4, B 3, C 3, D 3, E 3"
+      }
+    },
+    {
+      "id": "inquiry-lab",
+      "label": "One Inquiry Lab",
+      "type": "courses",
+      "minCourses": 1,
+      "from": {
+        "anyTag": [
+          "CORE LB"
+        ],
+        "notCredit": [
+          "test",
+          "transferAfterAdmission"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "sources/core-checklist-2025.md",
+        "quote": "Inquiry Lab (LB); World Language (LA)"
+      }
+    },
+    {
+      "id": "world-language",
+      "label": "One World Language course",
+      "type": "courses",
+      "minCourses": 1,
+      "from": {
+        "anyTag": [
+          "CORE LA"
+        ],
+        "notCredit": [
+          "test",
+          "transferAfterAdmission"
+        ],
+        "noPassFail": true
+      },
+      "source": {
+        "doc": "sources/core-checklist-2025.md",
+        "quote": "Inquiry Lab (LB); World Language (LA)"
+      }
+    }
   ],
   "reviewerNotes": [
+    "New since the first approval: classes graded Pass no longer count. The A&S paragraph in course-enrollment-and-management.txt says Pass/Fail does not apply to 'Courses counted toward AXLE or Core requirements'.",
     "Capacity, Inquiry Lab and World Language leave out AP and IB credit, and transfer credit earned after admission. That comes from the 'College of Arts and Science' paragraphs in advanced-credit.txt, which aren't highlighted.",
     "The writing requirement accepts transfer credit, but not credit earned after admission. The catalog says such credit can 'in no case' satisfy CORE requirements, and this draft assumes that includes writing.",
     "The SAT option for tests before March 2016 is left out, because no student under these rules should have one.",

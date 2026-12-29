@@ -1,0 +1,198 @@
+# Courses named in requirements but not in the 2026-27 course list
+Made by `npm run missing-courses`. They may be retired, renumbered or misprinted. 195 undergraduate codes.
+
+- AADS 2000: degree-programs-in-engineering
+- AADS 2106: history
+- AADS 3880: additional-programs-in-the-college-of-arts-and-science
+- AADS 4256: history
+- AADS 4998: african-american-and-diaspora-studies
+- ANTH 2602: interdisciplinary-majors
+- ANTH 2603: interdisciplinary-majors
+- ANTH 3260: history-of-art-and-architecture
+- ANTH 3371: political-science
+- ASAM 2012: asian-studies
+- ASAM 3102: asian-studies
+- ASIA 2210W: asian-studies
+- ASIA 2520: asian-studies
+- ASIA 2720: asian-studies
+- ASTR 3800: college-of-connected-computing-minors, computer-science
+- BME 2210: school-of-engineering-minors
+- BME 3100: neuroscience
+- BME 3200: computer-science
+- BME 4310: college-of-connected-computing-minors, computer-science
+- BME 4340: school-of-engineering-focus-areas
+- BME 4430: school-of-engineering-focus-areas
+- BME 4550: school-of-engineering-focus-areas
+- BUS 2350: hoogland-undergraduate-business-program
+- BUS 2760: hoogland-undergraduate-business-program
+- BUSA 3200: history-of-art-and-architecture
+- CE 3600: civil-engineering
+- CE 4100: environmental-engineering, political-science, school-of-engineering-minors
+- CE 4211: school-of-engineering-minors
+- CES 4101W: communication-of-science-and-technology
+- CHEM 1020L: interdisciplinary-majors
+- CHEM 2610: nanoscience-and-nanotechnology
+- CHEM 3890: chemistry
+- CHEM 3902: peabody-minors
+- CHEM 4240: chemistry
+- CHIN 3302W: asian-studies
+- CHIN 4402: asian-studies
+- CHIN 4403: asian-studies
+- CLAS 2100: history
+- CLAS 3150: history
+- CMA 2500W: cinema-media-arts-and-theatre, communication-of-science-and-technology
+- CMST 1850: interdisciplinary-majors
+- CMST 2900: interdisciplinary-majors
+- CS 1104: history-of-art-and-architecture, psychology-and-human-development, psychology
+- CS 3000: college-of-connected-computing-minors
+- CS 3259: school-of-engineering-minors
+- CS 3841: school-of-engineering-focus-areas
+- DS 1101: earth-and-environmental-sciences
+- ECON 1510: hoogland-undergraduate-business-program
+- ECON 2170: chemical-engineering, climate-and-environmental-studies, environmental-engineering
+- ECON 4540: political-economy
+- EDUC 1127: peabody-minors
+- EDUC 3114: psychology-and-human-development
+- EDUC 3180: teaching-and-learning
+- EES 1080: interdisciplinary-majors, school-of-engineering-minors
+- EES 1140: interdisciplinary-majors
+- EES 2250: psychology-and-human-development
+- EES 3250: psychology-and-human-development
+- EES 3333: chemical-engineering, environmental-engineering
+- ENED 2100: psychology-and-human-development
+- ENED 3350: teaching-and-learning
+- ENGM 3200: school-of-engineering-focus-areas, school-of-engineering-minors
+- ENVE 4700: school-of-engineering-minors
+- ENVE 4705: school-of-engineering-minors
+- ENVS 1101: climate-and-environmental-studies
+- ES 2900: political-science, school-of-engineering-minors
+- ES 3885: school-of-engineering-minors
+- ES 4233: naval-reserve-officers-training-corps-nrotc
+- FREN 2203: advanced-credit
+- FREN 3000: romance-languages-cultures-and-diasporas
+- FREN 3230: gender-and-sexuality-studies
+- FREN 4232: history
+- GSS 2268: climate-and-environmental-studies
+- GSS 3030: gender-and-sexuality-studies
+- GSS 3313: gender-and-sexuality-studies
+- GSS 3892: gender-and-sexuality-studies
+- GSS 3893: gender-and-sexuality-studies
+- HART 2110: asian-studies
+- HART 2150: climate-and-environmental-studies
+- HART 2600: history-of-art-and-architecture
+- HART 2665: history-of-art-and-architecture
+- HART 3000: history-of-art-and-architecture
+- HIST 1350: interdisciplinary-majors
+- HIST 1360: interdisciplinary-majors
+- HIST 1730: political-science
+- HIST 1881: asian-studies
+- HIST 2110: political-science
+- HMED 2150: teaching-and-learning
+- HNUR 3851: asian-studies
+- HNUR 3852: asian-studies
+- HOD 2051: air-force-reserve-officer-training-corps-afrotc, human-and-organizational-development, peabody-minors
+- HOD 3232: psychology-and-human-development
+- HOD 4981: human-and-organizational-development
+- HODL 3892: human-and-organizational-development
+- INDS 3800: additional-programs-in-the-college-of-arts-and-science
+- INDS 3881: army-reserve-officers-training-corps-rotc
+- JS 1002: jewish-studies
+- LAS 3500: history
+- MATH 1010: advanced-credit, hoogland-undergraduate-business-program, the-degree-programs
+- MATH 1011: earth-and-environmental-sciences, hoogland-undergraduate-business-program, sociology
+- MATH 4600: college-of-connected-computing-minors, computer-science
+- ME 4262: school-of-engineering-minors
+- MHS 1500: biomedical-engineering
+- MHS 1940: medicine-health-and-society
+- MHS 2050: medicine-health-and-society
+- MHS 2240: school-of-engineering-minors
+- MS-PC 3110L: army-reserve-officers-training-corps-rotc
+- MS-PC 3120L: army-reserve-officers-training-corps-rotc
+- MS-PC 4150L: army-reserve-officers-training-corps-rotc
+- MS-PC 4160L: army-reserve-officers-training-corps-rotc
+- MSE 3889: school-of-engineering-minors
+- MUED 2010: the-degree-programs
+- MUSE 1130: the-degree-programs
+- MUSE 1140: the-degree-programs
+- MUSE 2110: the-degree-programs
+- MUSL 1210: classes-for-students-in-other-vanderbilt-schools-and-colleges
+- MUSL 1250: classes-for-students-in-other-vanderbilt-schools-and-colleges
+- MUSL 2610: honors-in-the-blair-school-of-music
+- MUSL 3000: additional-programs-in-the-blair-school-of-music
+- MUSL 3220: additional-programs-in-the-blair-school-of-music, classes-for-students-in-other-vanderbilt-schools-and-colleges
+- MUSO 3100: additional-programs-in-the-blair-school-of-music
+- MUTH 3140: additional-programs-in-the-blair-school-of-music
+- MUTH 3210: additional-programs-in-the-blair-school-of-music, the-degree-programs
+- NSC 2201: additional-programs-in-the-blair-school-of-music, psychology-and-human-development, psychology
+- NSC 3269: additional-programs-in-the-blair-school-of-music, psychology-and-human-development
+- PHIL 3603: teaching-and-learning
+- PHIL 3611: chemical-engineering, environmental-engineering, school-of-engineering-minors
+- PHIL 3613: interdisciplinary-majors
+- PHIL 3616: interdisciplinary-majors, neuroscience
+- PHYS 2250W: school-of-engineering-minors
+- PSCI 2242: interdisciplinary-majors
+- PSCI 2255: communication-of-science-and-technology, political-science
+- PSCI 2256: communication-of-science-and-technology, political-science
+- PSCI 2273: political-science
+- PSCI 3259: political-economy
+- PSCI 4277: political-science
+- PSY 3100: peabody-minors, psychology
+- PSY 3110: psychology
+- PSY 3120: additional-programs-in-the-blair-school-of-music, psychology
+- PSY 3630: chemistry
+- PSY 3750: additional-programs-in-the-blair-school-of-music, psychology
+- PSY 4716: psychology
+- PSY 4730: psychology
+- PSY 4740: psychology
+- PSY-PC 1115: peabody-minors
+- PSY-PC 1157: peabody-minors
+- PSY-PC 2100: psychology-and-human-development
+- PSY-PC 2102: medicine-health-and-society
+- PSY-PC 2150: peabody-minors, psychology-and-human-development
+- PSY-PC 2520: peabody-minors
+- PSY-PC 2660: teaching-and-learning
+- PSY-PC 3120: psychology-and-human-development
+- PSY-PC 3635: peabody-minors
+- PSY-PC 3727: college-of-connected-computing-minors, peabody-minors
+- PSY-PC 3730: peabody-minors
+- PSY-PC 3732: college-of-connected-computing-minors, peabody-minors
+- PSY-PC 3751: college-of-connected-computing-minors
+- PSY-PC 3775: peabody-minors
+- RLST 2012: classical-and-religious-studies
+- RLST 3306: history
+- RLST 4371: history
+- RLST 4503: classical-and-religious-studies
+- RLST 4552: classical-and-religious-studies
+- RLST 4554: classical-and-religious-studies
+- RUSS 2810: history
+- RUSS 3000: european-german-and-russian-studies
+- RUSS 3880: additional-programs-in-the-college-of-arts-and-science
+- SC 3250: college-of-connected-computing-minors, computer-science, electrical-and-computer-engineering, environmental-engineering
+- SC 3260: college-of-connected-computing-minors, computer-science
+- SCED 2200: psychology-and-human-development
+- SCED 3250: teaching-and-learning
+- SOC 2323: climate-and-environmental-studies
+- SOC 3002: psychology-and-human-development
+- SOC 3201: history-of-art-and-architecture
+- SOC 3315: school-of-engineering-minors
+- SOC 3605: history
+- SPAN 2010: advanced-credit
+- SPAN 2011: advanced-credit
+- SPAN 2012: advanced-credit
+- SPAN 3301: romance-languages-cultures-and-diasporas
+- SPAN 3310: romance-languages-cultures-and-diasporas
+- SPED 2120: psychology-and-human-development
+- SPED 2310: peabody-minors, psychology-and-human-development
+- SPED 2340: peabody-minors
+- SPED 2430: interdisciplinary-majors, teaching-and-learning
+- SPED 3312: peabody-minors
+- SPED 3330: peabody-minors
+- SPED 3332: teaching-and-learning
+- SPED 4954: special-education
+- SPEDH 3777: special-education
+- SPEDS 3358: peabody-minors
+- SSED 2200: teaching-and-learning
+- THTR 1010: interdisciplinary-majors
+- THTR 1101: cinema-media-arts-and-theatre
+- THTR 2311W: communication-of-science-and-technology
+- THTR 2711: climate-and-environmental-studies

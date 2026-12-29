@@ -20,6 +20,7 @@ export function matches(u: Usable, m: Matcher): boolean {
     (!m.takenFrom || row.term >= m.takenFrom) &&
     (!m.notCredit || !m.notCredit.includes(row.credit)) &&
     (!m.onlyCredit || m.onlyCredit.includes(row.credit)) &&
+    (!m.noPassFail || row.grade !== "P") &&
     (!m.anyOf || m.anyOf.some((x) => matches(u, x))) &&
     (!m.except || !matches(u, m.except))
   );

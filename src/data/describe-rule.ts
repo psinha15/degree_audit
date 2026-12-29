@@ -25,6 +25,7 @@ export function describeMatcher(m: Matcher): string {
   if (m.takenBefore) parts.push(`taken before ${termName(m.takenBefore)}`);
   if (m.takenFrom) parts.push(`taken in ${termName(m.takenFrom)} or later`);
   if (m.onlyCredit) parts.push(`counting only ${list(m.onlyCredit.map((k) => KIND[k]), "or")}`);
+  if (m.noPassFail) parts.push("not counting classes graded Pass");
   if (m.except) parts.push(`except ${describeMatcher(m.except)}`);
   if (m.notCredit) parts.push(`not counting ${list(m.notCredit.map((k) => KIND[k]), "or")}`);
   return parts.join(", ");
@@ -53,6 +54,7 @@ export function describeRule(r: Requirement, p: Program, labelOf: (id: string) =
       }
       case "testScore":
         return `A score of ${r.minScore} or higher on ${r.test}${r.takenFrom ? `, taken in ${termName(r.takenFrom)} or later` : ""}${r.takenBefore ? `, taken before ${termName(r.takenBefore)}` : ""}.`;
+      case "gpa": return `A GPA of at least ${r.minGpa.toFixed(3)} across all classes taken that are ${describeMatcher(r.matching)}, including failed ones.`;
       case "all": return "Every part below.";
       case "choose": return `Any ${r.count} of the ${r.children.length} options below.`;
       case "track": return `The student picks one track: ${list(r.options.map((o) => o.label), "or")}.`;
