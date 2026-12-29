@@ -1,0 +1,291 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04fd
+# Biomedical Engineering
+Degree Programs
+Facilities
+Undergraduate Honors Program
+Curriculum Requirements
+Specimen Curriculum for Biomedical Engineering
+Double Majors
+CHAIR Michael I. Miga
+ASSOCIATE CHAIR OF EDUCATIONAL PROGRAMS Amanda Lowery
+ASSOCIATE CHAIR OF RESEARCH INITIATIVES Craig Duvall
+DIRECTOR OF UNDERGRADUATE STUDIES Amanda Lowery
+DIRECTOR OF GRADUATE STUDIES Yuankai Tao
+DIRECTOR OF GRADUATE RECRUITING Jonathan Brunger
+PROFESSORS EMERITI Robert L. Galloway, Jr., Thomas R. Harris, Paul H. King, K. Arthur Overholser, Robert J. Roselli
+PROFESSORS Adam W. Anderson, Matthew Bacchetta, Audrey K. Bowden, Daniel Brown, Charles Caskey, Edward Chaum, Li Min Chen, André Churchwell, Christos Constantinidis, James Crowe, Benoit M. Dawant, Mark D. Does, Craig Duvall, Daniel France, Sunil Geevarghese, John C. Gore, Scott A. Guelcher, Paul Harris, Frederick R. Haselton, S. Duke Herrell, E. Duco Jansen, Karen Joos, Bennett A. Landman, Deborah Lannigan, Anita Mahadevan-Jansen, W. David Merryman, Michael I. Miga, Victoria L. Morgan, Jeffry S. Nyman, Reed Omary, Wellington Pham, John J. Reese, Julie Rhodes, Eben Rosenthal, Krishnendu Roy, Joseph Schlesinger, Ashish Shah, Nabil Simaan, Seth A. Smith, Carmen Solorzano, Wesley Thayer, Mark Wallace, James West, John P. Wikswo, Jr, Thilo Womelsdorf.
+PROFESSORS OF THE PRACTICE Amanda Lowery, Marc Moore
+RESEARCH PROFESSORS Andre Diedrich, Zhaohua Ding, Todd D. Giorgio, Jens Meiler, Baxter Rogers
+ADJUNCT PROFESSORS Stacy Klein-Gardner, Robert Labadie
+ADJOINT PROFESSORS Bruce M. Damon, Jacqueline Johnson, Michael R. King, Richard Mu, Cynthia Reinhart-King
+ASSOCIATE PROFESSORS Bret Alvis, Franz J. Baudenbacher, Leon Bellan, Brett C. Byram, James Cassat, Dario Englot, Girish Hiremath, Kari Hoffman, Ethan S. Lippmann, Gregor Neuert, Cynthia B. Paschal, Ramnarayan Ramachandran, Yuankai Tao, Michael Topf, John T. Wilson, Junzhong Xu, Karl Zelik
+ASSOCIATE PROFESSOR OF THE PRACTICE Romina Del Bosque
+RESEARCH ASSOCIATE PROFESSORS Justin Baba, Rebecca Cook, Yurui Gao, Mukesh Gupta, Dmitri Markov, Lisa McCawley, Bryan Millis, Shu-Qun Shi, Zhongliang Zu
+ADJUNCT ASSOCIATE PROFESSOR Ruogu Fang
+ADJOINT ASSOCIATE PROFESSORS Rick Abramson, Nick Adams
+ASSISTANT PROFESSORS Sarah Bick, Jonathan Brunger, Catie Chang, Garrett Coyan, Ryan Darby, Xiaoguang Dong, Daniel Gonzales, Andrea Locke, Jack H. Noble, Kristen O'Grady, Ipek Oguz, Sun Peck, Marjan Rafat, Mikail Rubinov, Nadia Sutton, Eric R. Tkaczyk, Imam Uddin, James Weimer, Shawniqua Williams Roberson, Lauren Woodard, Jie Ying Wu, Xin Maizie Zhao
+ASSISTANT PROFESSORS OF THE PRACTICE Eric Spivey, Jonathan Ehrman
+RESEARCH ASSISTANT PROFESSORS Rafay Ahmen, Charleson S. Bell, Darryl Bornhop, Wenhao Dang, Kevin Harkins, Jon Heiselman, Kyle Hocking, Aditya Nanda, Kyvia Pereira, Pratheepa Rasiah, Veniamin Sidorov, Caleb Snider, Rei Ukita
+ADJUNCT ASSISTANT PROFESSORS Valerie Guenst, Nhung Hoang, Josh Trantum, Abbie Weeks
+ADJOINT ASSISTANT PROFESSORS Frank Block, Judy T. Lewis, Marlon Thomas, Balbir Singh
+COURSES OFFERED: BME
+The foundations of biomedical engineering are the same as those in other engineering disciplines: mathematics, physics, chemistry, and engineering principles. Biomedical engineering builds on these foundations to solve problems in biology and medicine over the widest range of scales-from the nanoscale and molecular levels to the whole body. Biomedical engineering provides a robust platform for employment in the medical device and instrumentation industries as well as careers in companies that specialize in the development and application of biologics, biomaterials, computation, implants and processes. Our graduates gain entry into nationally recognized graduate schools for continuing studies in biomedical engineering.
+Biomedical engineering is also a rigorous path for admission to and success in medical school for those students willing and able to excel in mathematics, physics, chemistry, biology, physiology, and engineering.
+The Department of Biomedical Engineering at Vanderbilt is unique among biomedical engineering programs in its immediate proximity to the world class Vanderbilt Medical Center, located on our compact campus. Our School of Medicine is among the top ten in funding from the National Institutes of Health and includes a National Cancer Institute- recognized Comprehensive Cancer Center, a major children’s hospital and a Level I trauma center. This proximity and the strong relationships among faculty across multiple schools stimulate high impact research and provide unique educational and research opportunities for students.
+Degree Programs. The Department of Biomedical Engineering offers courses of study leading to the B.E., M.S., M.Eng., and Ph.D. Vanderbilt biomedical engineering is a well-established program with undergraduate degrees granted continuously since 1965. Our undergraduate curriculum undergoes regular review and revision to ensure relevancy and to maintain full ABET accreditation. Students have complete flexibility in the selection of biomedical engineering, technical, and open electives. This allows students to design their own focus areas such as regenerative medicine and tissue engineering, wearables and point-of-care diagnostics, global health, surgery and engineering, robotics and prosthetics, lasers and medicine, medical imaging, biotechnology and nanomedicine, medical technology and entrepreneurship.
+Facilities. The Department of Biomedical Engineering is located in Stevenson Center. Undergraduate instructional laboratories are equipped for study of biomedical processes, measurement methods and instrumentation. These facilities are equipped with embedded systems for instrumentation, design, and testing that mirror professional practice. Specialized facilities for biomedical imaging, biophotonics, cell and tissue culture, microfabrication, surgery and intervention, and nanoengineering are used both for faculty-led research and instructional purposes.
+Undergraduate Honors Program. With approval of the Honors Program director, junior and senior students in biomedical engineering who have achieved a minimum grade point average of 3.500 may be accepted into the undergraduate Honors Program. Students in the program take at least 6 credit hours of 5000-level or above (graduate) biomedical engineering courses, which can be counted toward the 127-hour undergraduate degree requirements as biomedical engineering electives or which can be taken for graduate school credit. Students in the Honors Program must also complete a two-semester-long research project and present a research report; this is generally accomplished through the BME 3860 and 3861 Undergraduate Research elective courses. Honors students must make a grade point average of 3.000 in these classes and maintain an overall 3.500 GPA to be designated as an honors graduate. The diploma designation is Honors in Biomedical Engineering.
+Curriculum Requirements
+The B.E. in biomedical engineering requires a minimum of 127 hours, distributed as follows:
+Mathematics (15 hours): MATH 1300, 1301, 2300, 2400.
+Basic Science (20 hours): CHEM 1601, 1601L, 1602, 1602L; PHYS 1601, 1601L, 1602, 1602L; BSCI 1510, 1510L. 
+Engineering Fundamentals (6 hours): ES 1401, 1402, 1403; CS 1100 or 1101 or 1103 or 1104. (CS 1103 is strongly recommended except for students minoring in Computer Science).
+Electrical Engineering (3 hours): ECE 2112.
+Biomedical Engineering (38 hours): BME 2100, 2301, 2302, 2400, 2900W, 3000, 3301, 3301L, 3302, 3302L, 3400, 3500, 3900W, 4901W, 4950, 4951, 4959.
+Biomedical Engineering electives (12 hours) comprising:
+BME courses numbered 2210 and higher (except BME 2860 and designated sections of 3890–3893) to include up to 6 hours total of BME 3860, 3861.
+Any one of the following: CHBE 4500, 4800, 4805, 4810, 4820, 4870; ECE 3214, 4353, 4354; ENVE 4610; ME 2220.
+Technical electives (9 hours) comprising:
+BME, CHBE, CE, CS, DF, DS, ECE, ENGM, ENVE, ME, MSE, NANO, and SC courses numbered 2000 or higher except CHBE 3300, CE 2200, DS 2100, 3850, 3851, ENGM 2160, 2440, 3100, 3350, 4800, ME 2171, and courses numbered 2860. Up to 3 hours of independent study courses in these subject areas may be taken as technical electives. Up to 6 hours of Undergraduate Research (3860, 3861), summed across all programs in these disciplines, may be counted as BME electives and/or technical electives.
+ES 3230, 3231, and 3232
+Courses numbered 2000 or higher in the College of Arts and Science listed in the mathematics and natural sciences (MNS) AXLE distribution category except MATH 2610, 2810, 2820, and 3000.
+BSCI 1511, 1511L; NSC 1400; MHS 1500, 1600.
+Liberal Arts Core (18 hours). To be selected to fulfill the Liberal Arts Core requirements listed in the Degree Programs in Engineering.
+Open electives (6 hours).
+Undergraduates in biomedical engineering may apply the pass/fail option only to courses taken as liberal arts core or open electives, subject to school requirements for pass/fail.
+Note: Certain mathematics and physics courses cannot be credited to a School of Engineering degree. Please see the Degree Programs in Engineering/Mathematics and Physics section of the catalog for more information.
+Specimen Curriculum for Biomedical Engineering
+ | 
+ | 
+Semester hours
+ | 
+SOPHOMORE YEAR
+ | 
+ | 
+FALL
+ | 
+SPRING
+ | 
+BSCI 1510, 1510L
+ | 
+Molecules & Cells, Biological Sciences Laboratory
+ | 
+4
+ | 
+–
+ | 
+BME 2100
+ | 
+Biomechanics
+ | 
+–
+ | 
+3
+ | 
+BME 2301, 2302
+ | 
+Systems Physiology I, II
+ | 
+3
+ | 
+3
+ | 
+BME 2400
+ | 
+Quantitative Methods I: Statistical Analysis
+ | 
+–
+ | 
+3
+ | 
+BME 2900W
+ | 
+Biomedical Engineering Laboratory I
+ | 
+–
+ | 
+1
+ | 
+ECE 2112
+ | 
+Circuits I
+ | 
+–
+ | 
+3
+ | 
+MATH 2300
+ | 
+Multivariable Calculus
+ | 
+3
+ | 
+–
+ | 
+MATH 2400
+ | 
+Differential Equations with Linear Algebra
+ | 
+–
+ | 
+4
+ | 
+PHYS 1602, 1602L
+ | 
+General Physics with Laboratory II
+ | 
+4
+ | 
+–
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+–
+ | 
+ | 
+ | 
+17
+ | 
+17
+ | 
+ | 
+ | 
+ | 
+ | 
+JUNIOR YEAR
+ | 
+ | 
+ | 
+ | 
+BME 3000
+ | 
+Physiological Transport Phenomena
+ | 
+3
+ | 
+–
+ | 
+BME 3301, 3301L, 3302, 3302L
+ | 
+Biomedical Instrumentation I, II with Laboratory
+ | 
+4
+ | 
+4
+ | 
+BME 3400
+ | 
+Quantitative Methods II: Signals and Modeling
+ | 
+3
+ | 
+–
+ | 
+BME 3500
+ | 
+Biomedical Materials
+ | 
+–
+ | 
+3
+ | 
+BME 3900W
+ | 
+Biomedical Engineering Laboratory II
+ | 
+1
+ | 
+–
+ | 
+ | 
+Biomedical Engineering and/or Technical Elective
+ | 
+3
+ | 
+6
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+ | 
+ | 
+17
+ | 
+16
+ | 
+ | 
+ | 
+ | 
+ | 
+SENIOR YEAR
+ | 
+ | 
+ | 
+ | 
+BME 4901W
+ | 
+Biomedical Engineering Laboratory III
+ | 
+1
+ | 
+–
+ | 
+BME 4950, 4951
+ | 
+Design of Biomedical Engineering Systems I, II
+ | 
+2
+ | 
+3
+ | 
+BME 4959
+ | 
+Senior Engineering Design Seminar
+ | 
+1
+ | 
+–
+ | 
+ | 
+Biomedical Engineering and/or Technical Elective
+ | 
+6
+ | 
+6
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+ | 
+Open Elective
+ | 
+3
+ | 
+3
+ | 
+ | 
+ | 
+16
+ | 
+15
+ | 
+Double Major with Electrical and Computer Engineering
+The double major in biomedical engineering and electrical and computer engineering requires a minimum of 129 semester hours. A specimen curriculum for the double major with electrical and computer engineering can be found on the biomedical engineering department’s website. The requirements include those numbered 1, 2, and 8 for the B.E. in biomedical engineering and the following: 
+Engineering Fundamentals (6 hours): ES 1401, 1402, 1403; CS 1100, 1101, or 1104.
+Biomedical Engineering Core (31 hours): BME 2100, 2301, 2302, 2400, 2900W, 3000, 3302, 3302L, 3500, 3900W, 4901W, 4950, 4951, 4959.
+Biomedical Engineering Electives (3 hours): BME courses numbered 2210 and higher (except BME 2860, 3301, 3301L, 3400 and designated sections of 3890–3893).
+Electrical Engineering Core (18 hours): ECE 2112, 2112L, 2123, 2123L, 2214, 3235, 3235L; ECE 2201 or 2204.
+Electrical and Computer Engineering Electives (18 hours) selected as described by item 6 of the Curriculum Requirements in the Electrical and Computer Engineering section of the catalog, but totaling at least 18 hours. The courses must include:
+at least 9 hours in one and at least 6 hours in another of the Areas of Concentration listed under Electrical and Computer Engineering in the Undergraduate Catalog. BME 3302 and 3302L may be included toward satisfying the Area of Concentration requirement but cannot be counted as an Electrical and Computer Engineering elective.
+at least one Design Domain Expertise course as designated in the catalog.

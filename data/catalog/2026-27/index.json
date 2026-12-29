@@ -1,0 +1,788 @@
+[
+ {
+  "section": "",
+  "title": "The Undergraduate Catalog",
+  "file": "pages/the-undergraduate-catalog.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69cd2eeeab6d6898413be8fd"
+ },
+ {
+  "section": "",
+  "title": "Calendar 2026/2027",
+  "file": "pages/calendar-2026-2027.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861621adcd935bcbec05e6"
+ },
+ {
+  "section": "Special Programs for Undergraduates",
+  "title": "Immersion Vanderbilt",
+  "file": "pages/immersion-vanderbilt.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861618adcd935bcbec0435"
+ },
+ {
+  "section": "Special Programs for Undergraduates",
+  "title": "Hoogland Undergraduate Business Program",
+  "file": "pages/hoogland-undergraduate-business-program.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861618adcd935bcbec0431"
+ },
+ {
+  "section": "Special Programs for Undergraduates",
+  "title": "Undergraduate Minor in Legal Studies",
+  "file": "pages/undergraduate-minor-in-legal-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861621adcd935bcbec067a"
+ },
+ {
+  "section": "Special Programs for Undergraduates",
+  "title": "Air Force Reserve Officer Training Corps (AFROTC)\u00a0",
+  "file": "pages/air-force-reserve-officer-training-corps-afrotc.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861618adcd935bcbec0429"
+ },
+ {
+  "section": "Special Programs for Undergraduates",
+  "title": "Army Reserve Officers' Training Corps (ROTC)",
+  "file": "pages/army-reserve-officers-training-corps-rotc.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861618adcd935bcbec042b"
+ },
+ {
+  "section": "Special Programs for Undergraduates",
+  "title": "Naval Reserve Officers' Training Corps (NROTC)",
+  "file": "pages/naval-reserve-officers-training-corps-nrotc.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861617adcd935bcbec0427"
+ },
+ {
+  "section": "Admission",
+  "title": "Admission",
+  "file": "pages/admission.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861617adcd935bcbec03e7"
+ },
+ {
+  "section": "Admission",
+  "title": "Advanced Credit",
+  "file": "pages/advanced-credit.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861617adcd935bcbec0400"
+ },
+ {
+  "section": "Admission",
+  "title": "International Students",
+  "file": "pages/international-students.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861617adcd935bcbec0403"
+ },
+ {
+  "section": "Admission",
+  "title": "Transfer Credit",
+  "file": "pages/transfer-credit.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69dd0890027d668f5bb4f2f2"
+ },
+ {
+  "section": "Admission",
+  "title": "Prior Degrees",
+  "file": "pages/prior-degrees.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec0534"
+ },
+ {
+  "section": "Admission",
+  "title": "Intra-University Transfer",
+  "file": "pages/intra-university-transfer.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161dadcd935bcbec0536"
+ },
+ {
+  "section": "Admission",
+  "title": "Division of Unclassified Studies",
+  "file": "pages/division-of-unclassified-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161dadcd935bcbec0538"
+ },
+ {
+  "section": "Admission",
+  "title": "Summer Session",
+  "file": "pages/summer-session.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861617adcd935bcbec0405"
+ },
+ {
+  "section": "Admission",
+  "title": "Maymester",
+  "file": "pages/maymester.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161dadcd935bcbec053a"
+ },
+ {
+  "section": "Financial Information",
+  "title": "Financial Information",
+  "file": "pages/financial-information.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861617adcd935bcbec0407"
+ },
+ {
+  "section": "Financial Information",
+  "title": "Payment of Tuition and Fees",
+  "file": "pages/payment-of-tuition-and-fees.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861617adcd935bcbec0409"
+ },
+ {
+  "section": "Financial Information",
+  "title": "Transcripts",
+  "file": "pages/transcripts.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861617adcd935bcbec0423"
+ },
+ {
+  "section": "Financial Information",
+  "title": "Fraternity and Sorority Membership",
+  "file": "pages/fraternity-and-sorority-membership.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861617adcd935bcbec0421"
+ },
+ {
+  "section": "Financial Information",
+  "title": "Need-Based Financial Aid",
+  "file": "pages/need-based-financial-aid.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861617adcd935bcbec040b"
+ },
+ {
+  "section": "Financial Information",
+  "title": "University General Medals, Prizes, and Awards",
+  "file": "pages/university-general-medals-prizes-and-awards.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861618adcd935bcbec0437"
+ },
+ {
+  "section": "Undergraduate Academic Regulations",
+  "title": "Institutional Policies and Student Obligations",
+  "file": "pages/institutional-policies-and-student-obligations.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec0692"
+ },
+ {
+  "section": "Undergraduate Academic Regulations",
+  "title": "Academic Advising",
+  "file": "pages/academic-advising.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec0688"
+ },
+ {
+  "section": "Undergraduate Academic Regulations",
+  "title": "Course Enrollment and Management",
+  "file": "pages/course-enrollment-and-management.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec0694"
+ },
+ {
+  "section": "Undergraduate Academic Regulations",
+  "title": "Grading and Credits ",
+  "file": "pages/grading-and-credits.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec0690"
+ },
+ {
+  "section": "Undergraduate Academic Regulations",
+  "title": "Degree Requirements",
+  "file": "pages/degree-requirements.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec0696"
+ },
+ {
+  "section": "Undergraduate Academic Regulations",
+  "title": "Examinations",
+  "file": "pages/examinations.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec0698"
+ },
+ {
+  "section": "Undergraduate Academic Regulations",
+  "title": "Academic Standards-Discipline",
+  "file": "pages/academic-standards-discipline.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec069a"
+ },
+ {
+  "section": "Undergraduate Academic Regulations",
+  "title": "Enrollment Status-Changes ",
+  "file": "pages/enrollment-status-changes.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec069c"
+ },
+ {
+  "section": "Undergraduate Academic Regulations",
+  "title": "Study Abroad",
+  "file": "pages/study-abroad.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec068e"
+ },
+ {
+  "section": "College of Arts and Science",
+  "title": "College of Arts and Science Administration and Faculty",
+  "file": "pages/college-of-arts-and-science-administration-and-faculty.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec050f"
+ },
+ {
+  "section": "College of Arts and Science",
+  "title": "A Community of Interdisciplinary Learning",
+  "file": "pages/a-community-of-interdisciplinary-learning.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec0511"
+ },
+ {
+  "section": "College of Arts and Science",
+  "title": "Degree Programs in the College",
+  "file": "pages/degree-programs-in-the-college.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec0513"
+ },
+ {
+  "section": "College of Arts and Science",
+  "title": "Additional Programs in the College of Arts and Science",
+  "file": "pages/additional-programs-in-the-college-of-arts-and-science.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec0515"
+ },
+ {
+  "section": "College of Arts and Science",
+  "title": "Honors in the College of Arts and Science",
+  "file": "pages/honors-in-the-college-of-arts-and-science.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec052e"
+ },
+ {
+  "section": "College of Arts and Science",
+  "title": "College of Arts and Science Programs of Study",
+  "file": "pages/college-of-arts-and-science-programs-of-study.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec0530"
+ },
+ {
+  "section": "College of Arts and Science",
+  "title": "College of Arts and Science Courses",
+  "file": "pages/college-of-arts-and-science-courses.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec0532"
+ },
+ {
+  "section": "Blair School of Music",
+  "title": "Music at Vanderbilt",
+  "file": "pages/music-at-vanderbilt.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861618adcd935bcbec043b"
+ },
+ {
+  "section": "Blair School of Music",
+  "title": "Classes for Students in Other Vanderbilt Schools and Colleges",
+  "file": "pages/classes-for-students-in-other-vanderbilt-schools-and-colleges.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861618adcd935bcbec043d"
+ },
+ {
+  "section": "Blair School of Music",
+  "title": "Blair School of Music Administration and Faculty",
+  "file": "pages/blair-school-of-music-administration-and-faculty.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861618adcd935bcbec0439"
+ },
+ {
+  "section": "Blair School of Music",
+  "title": "The Degree Programs",
+  "file": "pages/the-degree-programs.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861619adcd935bcbec043f"
+ },
+ {
+  "section": "Blair School of Music",
+  "title": "Blair-Specific Regulations",
+  "file": "pages/blair-specific-regulations.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec069e"
+ },
+ {
+  "section": "Blair School of Music",
+  "title": "Additional Programs in the Blair School of Music",
+  "file": "pages/additional-programs-in-the-blair-school-of-music.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861621adcd935bcbec0629"
+ },
+ {
+  "section": "Blair School of Music",
+  "title": "Honors in the Blair School of Music",
+  "file": "pages/honors-in-the-blair-school-of-music.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861619adcd935bcbec0443"
+ },
+ {
+  "section": "Blair School of Music",
+  "title": "Blair School of Music Courses",
+  "file": "pages/blair-school-of-music-courses.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861619adcd935bcbec0445"
+ },
+ {
+  "section": "College of Connected Computing",
+  "title": "College of Connected Computing Administration and Faculty",
+  "file": "pages/college-of-connected-computing-administration-and-faculty.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec06a5"
+ },
+ {
+  "section": "College of Connected Computing",
+  "title": "College of Connected Computing",
+  "file": "pages/college-of-connected-computing.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec06a3"
+ },
+ {
+  "section": "College of Connected Computing",
+  "title": "Immersion",
+  "file": "pages/immersion.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69b86ac78b695e0bb050ccb3"
+ },
+ {
+  "section": "College of Connected Computing",
+  "title": "Computer Science",
+  "file": "pages/computer-science.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69c2fce0669fce6b26bed783"
+ },
+ {
+  "section": "College of Connected Computing",
+  "title": "College of Connected Computing Minors",
+  "file": "pages/college-of-connected-computing-minors.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec06a7"
+ },
+ {
+  "section": "College of Connected Computing",
+  "title": "College of Connected Computing Courses",
+  "file": "pages/college-of-connected-computing-courses.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69b869adf46a5af19fce65eb"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "School of Engineering Administration and Faculty",
+  "file": "pages/school-of-engineering-administration-and-faculty.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec04ed"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Engineering Education in a University Setting",
+  "file": "pages/engineering-education-in-a-university-setting.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec04ef"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Degree Programs in Engineering",
+  "file": "pages/degree-programs-in-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec04f1"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Special Programs in the School of Engineering",
+  "file": "pages/special-programs-in-the-school-of-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04f3"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Honors in the School of Engineering",
+  "file": "pages/honors-in-the-school-of-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04f5"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Engineering Courses of Study",
+  "file": "pages/engineering-courses-of-study.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04f9"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "The First Year",
+  "file": "pages/the-first-year.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04fb"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Biomedical Engineering",
+  "file": "pages/biomedical-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04fd"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Chemical Engineering",
+  "file": "pages/chemical-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04ff"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Civil Engineering",
+  "file": "pages/civil-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0501"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Computer Science (Engineering)",
+  "file": "pages/computer-science-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0503"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Electrical and Computer Engineering",
+  "file": "pages/electrical-and-computer-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0505"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Engineering Science and Management",
+  "file": "pages/engineering-science-and-management.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0507"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Environmental Engineering",
+  "file": "pages/environmental-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec0686"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Mechanical Engineering",
+  "file": "pages/mechanical-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0509"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "School of Engineering Minors",
+  "file": "pages/school-of-engineering-minors.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec067e"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "School of Engineering Focus Areas",
+  "file": "pages/school-of-engineering-focus-areas.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec0680"
+ },
+ {
+  "section": "School of Engineering",
+  "title": "Engineering Courses",
+  "file": "pages/engineering-courses.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec050d"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Peabody College Administration and Faculty",
+  "file": "pages/peabody-college-administration-and-faculty.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861619adcd935bcbec0449"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Education and Human Development at Vanderbilt",
+  "file": "pages/education-and-human-development-at-vanderbilt.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861619adcd935bcbec044b"
+ },
+ {
+  "section": "Peabody College",
+  "title": "The Undergraduate Program",
+  "file": "pages/the-undergraduate-program.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861619adcd935bcbec044d"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Licensure for Teaching",
+  "file": "pages/licensure-for-teaching.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861619adcd935bcbec044f"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Special Program in Peabody College",
+  "file": "pages/special-program-in-peabody-college.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec0453"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Interdisciplinary Majors",
+  "file": "pages/interdisciplinary-majors.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec0455"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Human and Organizational Development",
+  "file": "pages/human-and-organizational-development.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec04e7"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Psychology and Human Development",
+  "file": "pages/psychology-and-human-development.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec0457"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Special Education",
+  "file": "pages/special-education.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec04e9"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Teaching and Learning",
+  "file": "pages/teaching-and-learning.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec04e5"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Peabody Minors",
+  "file": "pages/peabody-minors.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec06a0"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Honors in Peabody College",
+  "file": "pages/honors-in-peabody-college.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161aadcd935bcbec04eb"
+ },
+ {
+  "section": "Peabody College",
+  "title": "Peabody College Courses",
+  "file": "pages/peabody-college-courses.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861619adcd935bcbec0447"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "African American and Diaspora Studies",
+  "file": "pages/african-american-and-diaspora-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161dadcd935bcbec053e"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Anthropology",
+  "file": "pages/anthropology.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161dadcd935bcbec0542"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Arabic",
+  "file": "pages/arabic.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161dadcd935bcbec0544"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Art",
+  "file": "pages/art.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161dadcd935bcbec0546"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Asian Studies",
+  "file": "pages/asian-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161dadcd935bcbec0548"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Biochemistry and Chemical Biology",
+  "file": "pages/biochemistry-and-chemical-biology.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161eadcd935bcbec054a"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Biological Sciences",
+  "file": "pages/biological-sciences.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161eadcd935bcbec054c"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Biomedical Engineering",
+  "file": "pages/biomedical-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04fd"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Business Studies",
+  "file": "pages/business-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161eadcd935bcbec054e"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Chemical Engineering",
+  "file": "pages/chemical-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04ff"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Chemistry",
+  "file": "pages/chemistry.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161eadcd935bcbec0550"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Civil Engineering",
+  "file": "pages/civil-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0501"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Cinema, Media Arts, and Theatre",
+  "file": "pages/cinema-media-arts-and-theatre.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161eadcd935bcbec0567"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Classical and Religious Studies",
+  "file": "pages/classical-and-religious-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161eadcd935bcbec0569"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Climate and Environmental Studies",
+  "file": "pages/climate-and-environmental-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161fadcd935bcbec0577"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Communication of Science and Technology",
+  "file": "pages/communication-of-science-and-technology.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161eadcd935bcbec056b"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Communication Studies",
+  "file": "pages/communication-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161eadcd935bcbec056d"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Computer Science",
+  "file": "pages/computer-science.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69c2fce0669fce6b26bed783"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Computer Science (Engineering)",
+  "file": "pages/computer-science-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0503"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Culture, Advocacy, & Leadership",
+  "file": "pages/culture-advocacy-leadership.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161dadcd935bcbec0540"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Earth and Environmental Sciences",
+  "file": "pages/earth-and-environmental-sciences.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161eadcd935bcbec056f"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Economics",
+  "file": "pages/economics.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161fadcd935bcbec0573"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Economics and History",
+  "file": "pages/economics-and-history.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161eadcd935bcbec0571"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Electrical and Computer Engineering",
+  "file": "pages/electrical-and-computer-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0505"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Engineering Science and Management",
+  "file": "pages/engineering-science-and-management.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0507"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "English",
+  "file": "pages/english.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161fadcd935bcbec0575"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Environmental Engineering",
+  "file": "pages/environmental-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec0686"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "European, German, and Russian Studies",
+  "file": "pages/european-german-and-russian-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161fadcd935bcbec0593"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Gender and Sexuality Studies",
+  "file": "pages/gender-and-sexuality-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161fadcd935bcbec0591"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "History",
+  "file": "pages/history.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161fadcd935bcbec0597"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "History of Art and Architecture",
+  "file": "pages/history-of-art-and-architecture.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161fadcd935bcbec0599"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Jewish Studies",
+  "file": "pages/jewish-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec059d"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Latin American, Caribbean, and Latinx Studies",
+  "file": "pages/latin-american-caribbean-and-latinx-studies.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec059f"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Mathematics",
+  "file": "pages/mathematics.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec05a3"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Mechanical Engineering",
+  "file": "pages/mechanical-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0509"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Medicine, Health, and Society",
+  "file": "pages/medicine-health-and-society.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec05a5"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Nanoscience and Nanotechnology",
+  "file": "pages/nanoscience-and-nanotechnology.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec050b"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Neuroscience",
+  "file": "pages/neuroscience.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec05bb"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Philosophy",
+  "file": "pages/philosophy.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec05bd"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Physics and Astronomy",
+  "file": "pages/physics-and-astronomy.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec05bf"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Political Economy",
+  "file": "pages/political-economy.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861621adcd935bcbec0665"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Political Science",
+  "file": "pages/political-science.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec05c1"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Psychology",
+  "file": "pages/psychology.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec05c3"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Quantum Information Science and Engineering",
+  "file": "pages/quantum-information-science-and-engineering.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec068a"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Romance Languages, Cultures, and Diasporas",
+  "file": "pages/romance-languages-cultures-and-diasporas.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69ea6d57551397d1a6ca8124"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Scientific Computing",
+  "file": "pages/scientific-computing.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861621adcd935bcbec05dd"
+ },
+ {
+  "section": "Undergraduate Programs of Study",
+  "title": "Sociology",
+  "file": "pages/sociology.txt",
+  "url": "https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861621adcd935bcbec05df"
+ }
+]

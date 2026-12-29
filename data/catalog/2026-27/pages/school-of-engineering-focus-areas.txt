@@ -1,0 +1,162 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec0680
+# School of Engineering Focus Areas
+Aerospace
+Biomedical Imaging
+Biomolecular Engineering
+Engineering Communications
+Human Computer Interactions
+Materials Processing
+Microelectronics
+Nanotechnology
+Product Development
+Regenerative Medicine
+Risk, Reliability, and Resilience Engineering
+Robotics
+Strategic and Technical Consulting
+Technology Entrepreneurship
+Focus areas provide guidance to students wishing to concentrate on a specialized topic within engineering. Focus areas are typically nine credit hours, and qualifying courses are listed in the catalog. Students can declare a maximum of three focus areas; however, a qualifying course cannot be applied to more than one focus area. Students interested in declaring a focus area must do so before the start of their final semester at Vanderbilt. Successful completion of a declared focus area will be designated on a student’s transcript upon graduation.
+Aerospace
+FACULTY POINT OF CONTACT Amrutur Anilkumar
+The aerospace industry touches many aspects of our lives including national defense, transportation, recreation, communication, and space exploration. This focus area provides students with a foundation in science and technology fundamental to the study of aerospace engineering.
+Students must take ME 4267 – Aerospace Propulsion and at least two of the following courses for a total of no less than nine credit hours:
+ME 4261 Airplane Aerodynamics
+ME 4263 Computational Fluid Dynamics (CFD)
+ME 4226 Gas Dynamics
+CE 3300 Risk and Reliability
+ME 3890 - Special Topics: Combustion
+Biomedical Imaging
+FACULTY POINT OF CONTACT Adam Anderson
+Advances in imaging technology provide an unprecedented level of detail in image data, improving diagnosis, treatment monitoring, and our fundamental understanding of healthy organ function and pathophysiology. Students in this focus area explore the principles of image formation, analysis, and applications in biomedicine.
+Students must take at least three courses and 9 credit hours from:
+BME 4400 Foundations of Medical Imaging
+BME 4420 Quantitative and Functional Imaging
+BME 4430 Medical Imaging Instrumentation
+BME 4460 Ultrasound Imaging
+BME 3890 Special Topics in Molecular Imaging
+BME 3890 Special Topics in Optical Microscopy
+ECE 4353 Image Processing
+Biomolecular Engineering
+FACULTY POINT OF CONTACT Ethan Lippmann
+Advances in areas of molecular biology allow an unprecedented purposeful manipulation of molecules of biological origin. These methods are providing new approaches for synthesizing chemicals and biologics, for directing biological processes, and for advancing medical treatments and diagnostics. Students in this focus area explore how engineering principles are integrated with biomolecular manipulation.
+Student must take at least three courses and 9 credit hours from:
+ChBE 4500 Bioprocess Engineering
+ChBE 4800 The Molecular and Cellular Mechanome
+ChBE 4805 Biomolecular Engineering and Design
+ChBE 4810 Metabolic Engineering
+ChBE 4820 Immunoengineering
+ChBE 4825 Biomaterials for Drug Delivery
+BME 4340 Drug Delivery
+BME 4500 Nanobiotechnology
+BME 4530 Synthetic Biology and Cell Design
+BME 4550 Drug Development & Biotechnology: Pharmaceutical Engineering
+Engineering Communications
+FACULTY POINT OF CONTACT Yiorgos Kostoulas
+Communication is an essential skill for every career path. In this collection of courses, students will learn how to communicate within and outside their fields and within project teams and organizations.
+Students must take these three courses (9 credit hours):
+ES 2100W – Technical Communications
+ENGM 2440 – Applied Behavioral Science
+ENGM 3350 – Organizational Behavior
+Human Computer Interaction (HCI)
+FACULTY POINT OF CONTACT Graham Hemingway
+HCI is valuable for creating technology that is not only functional but also user-friendly, accessible, and aligned with the diverse needs of users. This approach contributes to the success and sustainability of technological products and systems in a rapidly evolving digital landscape. Students who study HCI are well equipped for careers in user experience (UX) design, usability engineering, accessibility, product design and augmented and virtual reality.
+Students must take at least three courses and 9 credit hours from:
+CS 3258 – Introduction to Computer Graphics
+CS 4376 – Foundations of Human Computer Interaction
+CS 4275 – Error Analysis in Safety Critical Systems
+CS 4247 – Data Visualization
+CS 4249 – Projects in Virtual Reality Design
+Special Topics if specified in the Class Note on YES.
+Materials Processing
+FACULTY POINT OF CONTACT Ethan Lippmann
+Modern materials rely on processing strategies that yield products with required structural and compositional architectures and that allow economies of scale. This focus area provides students with a background on the methods used for preparing various types of materials, the factors that affect their properties, and the design principles for producing materials with targeted properties.
+Students must take at least three courses and 9 credit hours from:
+ChBE 2100 Chemical Process Principles
+ChBE 4200 Additive and Polymer-based Manufacturing
+ChBE 4840 Synthesis and Applications of 2D Nanomaterials
+ChBE 4850 Semiconductor Materials Processing
+ChBE 4860 Molecular Aspects of Chemical Engineering
+ChBE 4870 Polymer Science and Engineering
+ChBE 4875 Colloid Science and Engineering
+ChBE 4880 Corrosion Science and Engineering
+Microelectronics
+FACULTY POINT OF CONTACT W. Timothy Holman
+The field of microelectronics has enabled technological developments in areas such as computing, robotics, manufacturing, communications, transportation, power systems, and medical instrumentation. This focus area provides students with a foundation in the science and engineering behind the field of microelectronics.
+Students must take three courses (at least 9 credit hours) selected from the following list:
+ECE 4267 – Power System Analysis
+ECE 4268 – Distributed Energy Systems
+ECE 4275 – Microelectronic Systems
+ECE 4283 – Semiconductor Devices
+ECE 4284 – IC Technology and Fabrication
+ECE 4287 – Engineering Reliability
+ECE 4289 – Spacecraft Systems
+ECE 4334 – RF & Microwave Design
+ECE 4335 – Fundamentals of Quantum Engineering
+ECE 4380 – Electronics II
+ECE 4385 – VLSI Design
+MSE 2500 – Materials Science II
+Nanotechnology
+FACULTY POINT OF CONTACT W. Timothy Holman
+Nanotechnology sits at the intersection of various scientific disciplines, promising revolutionary advancements across medicine, materials science, electronics, and energy production. This focus area equips students with the knowledge and skills to contribute to cutting-edge innovations. Students interested in this area may, with appropriate additional courses, complete the related minor in Nanoscience and Nanotechnology.
+Students must take three courses (at least 9 credit hours) selected from the following list:
+ECE 3891 – Special Topics: Nanoscale Innovation and Making
+ECE 3892 – Special Topics: Optical Tweezers in Biology and Medicine
+ECE 4283 – Semiconductor Devices
+ECE 4284 – IC Technology and Fabrication
+ECE 4288 – Optoelectronics
+ECE 4335 – Fundamentals of Quantum Engineering
+MSE 2500 – Materials Science II
+BME 4200 – Principles and Applications of BioMEMS
+BME 4500 – Nanobiotechnology
+CHBE 4840 – Synthesis and Applications of 2D Nanomaterials
+CHBE 4850 – Semiconductor Materials Processing
+CHBE 4875 – Colloid Science and Engineering
+Product Development
+FACULTY POINT OF CONTACT Yiorgos Kostoulas
+In this focus area, students will learn key stages for product planning, development, and marketing.
+Students must take these three courses (9 credit hours):
+ENGM 3200 – Technology Marketing
+ENGM 3300 – Technology Assessment and Forecasting
+ENGM 4500 – New Product Design and Development
+Regenerative Medicine
+FACULTY POINT OF CONTACT Jonathan Brunger
+This focus area gives students broad knowledge of engineering methods that restore, maintain, or improve the function of damaged or diseased tissues or organs.
+Required for all students:
+BME 3500 - Biomaterials
+BME majors select any 3 of the following courses; non-BME majors must take BME 3500 (above) and any 2 of the following electives.
+Electives:
+BME 4530 Synthetic Biology and Cell Design
+BME 3890 Special Topics in Cell & Tissue Engineering
+CHBE 4820 Immunoengineering
+CHBE 4800 The Molecular and Cellular Mechanome
+Risk, Reliability and Resilience Engineering
+FACULTY POINT OF CONTACT Hiba Baroud
+Critical systems, processes and devices associated with built infrastructure and natural environment that support the social and economic well-being of society are subject to long-term and short-term risks of disruptive events. These events resulting from natural and man-made changes and hazards, or accidents during the lifetime of these systems, processes or devices. Civil infrastructure and environment must be able to not only withstand such events but also recover from them to an acceptable level of performance within a desired time frame. The focus area on risk, reliability and resilience is designed to develop understanding, expertise, and leadership in making informed decisions to respond to uncertainty and risk, in order to enhance quality, efficiency, safety, security and environmental protection.
+Students must take at least 9 hours of coursework from the following:
+CE 3300 Risk, Reliability, and Resilience Engineering, MATH 2810 Probability and Statistics for Engineering, or MATH 2820 Introduction to Probability and Mathematical Statistics
+CE 4300 Reliability and Risk Case Studies
+CE 4320 Data Analytics for Engineers
+CE 4340 Risk and Decision Analysis
+ENVE 4305 Enterprise Risk Management
+BME, CE, ChBE, ECE, ENVE, ME, CS 3841 Directed Study or 3860, 3861, 3862 Undergraduate Research (3 hours maximum) with approved topic(s)
+Robotics
+FACULTY POINT OF CONTACT Nabil Simaan
+We find robotic devices everywhere such as surgery, manufacturing, entertainment, and search and rescue. This focus area provides students with a foundation in science and technology fundamental to the study of robotic devices.
+Students must take ME 4271 – Robotics and at least two of the following courses for a total of no less than nine credit hours:
+ME 4273 Bio-inspired Robotics
+ME 4284 Modeling and Simulation of Dynamic Systems
+ME 4236 Linear Control Theory
+ME 4280 Advanced Dynamics of Mechanical Systems
+Strategic and Technical Consulting
+FACULTY POINT OF CONTACT Yiorgos Kostoulas
+In this focus area, students learn essential skills such as organizational leadership, finance, and technology strategy.
+Students must take these three courses (9 credit hours):
+ENGM 2210 – Technology Strategy
+ENGM 3100 – Finance and Accounting for Engineering
+ENGM 3350 – Organizational Behavior
+Technology Entrepreneurship
+FACULTY POINT OF CONTACT Yiorgos Kostoulas
+In this focus area, students will learn essential skills such as technology strategy, risk management, and venture capital funding.
+Students must take these three courses (9 credit hours):
+ENGM 2210 – Technology Strategy
+ENGM 3600 – Technology-Based Entrepreneurship
+ENGM 3891 – Special Topics with approval by associated faculty (will be included in the course description in YES)

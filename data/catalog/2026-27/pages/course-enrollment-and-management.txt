@@ -1,0 +1,144 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861623adcd935bcbec0694
+# Course Enrollment and Management
+Course Registration 
+Normal Course Load
+Add/Drop a Course
+Pass/Fail 
+Course Withdrawal
+Taking Courses for Zero Credit Hours
+Taking Courses that do not Count Toward the Degree
+Auditing
+Independent Study
+Duplication of Course Content
+Repeating a Course
+Undergraduate Enrollment in Graduate School Courses
+Reserving Credit for Graduate School
+Course Registration
+A period is designated in each semester during which continuing students, after consultation with their advisers, register for courses to be taken during the next term. Entering students receive instructions to register in the summer. Students can access their registration appointment times and the registration system via YES at yes.vanderbilt.edu. Any holds on registration will also be shown in YES.
+Normal Course Load
+A student must be enrolled in a minimum of 12 hours eligible to count toward degree requirements. Students wishing to carry more than 18 hours or fewer than 12 hours must obtain the approval of the relevant Office of Academic Services of their home college or school. Tuition is charged on the basis of a normal course load of 12 to 18 semester hours. Credit hours either above or below the norm, which must be approved, are charged at an hourly tuition rate. Students taking fewer than 12 hours are placed on probation, unless their underload is pre-approved. A student must be enrolled in a minimum of 12 hours to be classified as a full-time student.
+A&S: Summer loads exceeding 14 credit hours must be authorized by the A&S Office of Academic Services.
+Engineering: An underload of fewer than six credit hours in one term will not generally be authorized.
+Add/Drop a Course 
+During the add/drop period of registration, also referred to as open enrollment and published in the Academic Calendar, students may add or drop courses without academic penalty. No record of courses dropped during the change period/open enrollment appears on the academic record.
+Pass/Fail 
+Students may elect to take a limited number of courses on a Pass/Fail basis. To enroll for a course on a Pass/Fail basis, students must have completed at least two semesters at Vanderbilt and must have achieved at least sophomore standing.
+Students may elect grading on a Pass/Fail basis or change from Pass/Fail to graded status until the deadline date published in the Academic Calendar. Those electing the Pass/Fail option must meet all course requirements (e.g. reports, papers, examinations, attendance, etc.) and are graded in the normal way. Instructors are not informed of the names of students enrolled on a Pass/Fail basis. At the end of the semester, a regular grade is submitted for the student enrolled under the Pass/Fail option. Any grade of D- or above is converted in student records to a P. The grade of P is neither counted in the grade point average nor used in the determination of honors. A failing grade will appear on the student record as F and will be counted in the student's grade point average.
+Please see below for details that apply based on the student's home college/school.
+A&S: Students on probation cannot elect Pass/Fail. A student must be enrolled in a minimum of 12 graded hours to be classified as a full-time student. A graduating senior who has permission to take fewer than 12 credit hours on a graded basis may take one course on a P/F basis in addition to the courses required for graduation. If the student does not graduate at the end of that semester, the P grade is automatically converted to the grade actually earned. No more than one course per term may be taken P/F, and no more than 18 credit hours graded P may be counted toward the degree. The P/F option does not apply to courses in the following categories: Courses counted toward AXLE or Core requirements; Courses in the major field(s), other courses that may be counted toward the major(s), or courses required for the major(s); For students with a defined interdisciplinary major, courses that are required for the major or that are eligible to count toward the major; For students with an individually designed interdisciplinary major, courses listed in the student’s plan of study; For students planning an optional minor, courses in the minor field or those eligible to count toward an interdisciplinary minor; Courses eligible to count toward the major or minor, regardless of whether the student has already satisfied major or minor requirements; Courses that have been specifically excluded from the P/F option; Courses taken previously. Pass/Fail rules, requirements, and deadlines are not able to be petitioned. The grade for a class will be converted from P to the recorded letter grade if a student later declares a major or minor toward which that class counts. The recorded letter grade will be included in both the overall and the major or minor grade point average.
+Blair: Students on probation cannot elect pass/fail. For B.Mus. and B.Mus.Arts students, the Pass/Fail option is limited to courses taken as free electives. Course work in the area of a minor or second major is governed by the school in which the department or program is housed. No more than one course may be elected on a Pass/Fail basis in any one semester. Only a total of 18 hours towards the 126-hour degree total may be taken on a Pass/Fail basis. Students electing course work on a Pass/Fail basis must be enrolled for 12 graded hours. A graduating senior who has permission to take fewer than 12 hours on a graded basis may take one course on a P/F basis in addition to the courses required for graduation. If the student does not graduate at the end of that semester, the grade P is automatically converted to the grade actually earned. Performance-based courses and independent studies are not eligible to take Pass/Fail; this includes private lessons, group lessons, chamber ensembles, and large ensembles.
+Connected Computing: Students on probation cannot take courses pass/fail. No more than 1 course may be taken on a Pass/Fail basis in a semester. A minimum of 12 hours must be taken on a graded basis in any semester that a Pass/Fail course is taken. No more than 18 credit hours graded P may be counted toward the degree and no more than 6 hours may count toward General Education courses. A course previously taken cannot be repeated as pass/fail. The grade for a class will be converted from P to the recorded letter grade if a student later declares a major or minor that requires the course on a graded basis. The recorded letter grade will be included in both the overall and the major or minor grade point average.
+Engineering: No more than 9 hours graded Pass will be accepted toward the B.S. or B.E. degree, as designated by each program's curriculum. No more than two courses may be taken on a Pass/Fail basis in any one semester. A minimum of 12 hours must be taken on a graded basis in any semester that a Pass/Fail course is taken. A graduating senior may take one course (up to 3 hours) on a Pass/Fail basis in their final semester without having to also take 12 hours on a graded basis, subject to meeting all other pass/fail rules.
+Pass/Fail Electives Options by Program
+ | 
+Open Elective
+ | 
+Liberal Arts Core
+ | 
+Technical Elective
+ | 
+BME
+ | 
+X
+ | 
+X
+ | 
+ | 
+CE
+ | 
+X
+ | 
+X
+ | 
+ | 
+CHE
+ | 
+X
+ | 
+ | 
+ | 
+CS
+ | 
+X
+ | 
+X
+ | 
+X
+ | 
+ECE
+ | 
+X
+ | 
+ | 
+ | 
+ENVE
+ | 
+X
+ | 
+X
+ | 
+ | 
+ES
+ | 
+X
+ | 
+X
+ | 
+ | 
+ME
+ | 
+X
+ | 
+X
+ | 
+X (non-ME)
+ | 
+Peabody: No more than one course per semester may be taken on a P/F basis and no more than three total during the undergraduate career. No more than one course from any Liberal Education Core area (e.g. humanities) may be taken under this option. Note that neither courses taken for transfer credit (grade of “T”) nor courses that are only offered on a pass/fail basis by the university (e.g., certain field experience courses) are counted against the number of courses that a student may voluntarily elect to take on a pass/fail basis, either within or across semesters. The P/F option does not apply to courses in the following categories: Liberal Education Core Courses that have been specifically identified by the student’s primary major as needing to be taken on a graded basis. For students with a single or double major, courses in the department(s) of the major(s) or other courses that may be counted for the major(s); For students with an interdisciplinary major, courses listed in the student’s plan of study; For students planning an optional minor, courses in the department of the minor or those counting toward an interdisciplinary minor. Students taking a course on a P/F basis must be enrolled for at least 12 additional hours on a regularly graded basis. If a student drops a course and falls below 12 graded hours, the P/F course is converted automatically to a regularly graded basis. Seniors who meet the above criteria and have permission to take fewer than 12 hours on a graded basis may take one course on a P/F basis in one of their last two semesters (e.g., a semester in which an internship or student teaching is not being taken). If the student does not graduate at the end of the senior year, the grade of P is automatically converted to the grade actually earned. When a student wishes to complete a major or minor in a field in which a grade of P has been received, the registrar converts this grade to the regular grade originally earned.
+Course Withdrawal
+After the end of the add/drop period / open enrollment and extending to the withdrawal deadline published in the Undergraduate Academic Calendar, a student may withdraw from a course. Under certain conditions, withdrawal may require approval by the student's adviser and college/school leadership. A mark of W is recorded in the student record for any course from which a student withdraws. A course in which a W is recorded is not used in computing grade point averages. A student who defaults in a course without dropping or withdrawing from it receives the grade F.
+Taking Courses for Zero Credit Hours
+In certain circumstances, students may be permitted to take specially designated courses for zero credit hours. These courses and their corresponding grades are listed in the academic record. These courses do not count in the computation of the student's academic load, tuition, or grade point average. They do not count toward full-time status or in the attainment of class standing. Such courses also do not count toward credit hours required for academic standing, though poor performance in such a course may inform academic standing decisions.
+Taking Courses That do not Count Toward the Degree
+Certain courses do not count toward degree requirements. This is specified either in the course description, in the course note in YES, or in the portion of this catalog defining degree requirements for a given college or school. Such courses count in computation of the student's academic load, tuition, and grade point average and they do count in the determination of full-time status. However, such courses may not count in the determination of academic standing or class standing.
+Auditing 
+Regularly enrolled students who want to audit courses in any of the undergraduate schools of the university must submit the appropriate online form to request permission. Not all courses are available to audit. No permanent record is kept of the audit and no grade or credit is awarded. Regular students may audit one class each semester free of charge.
+Blair: Performance-based courses and independent studies are not eligible to audit. These include large ensembles, chamber ensembles, jazz combos, and private lessons. If you are unsure whether a course is eligible for audit, please contact the Blair Office of Academic Services.
+Independent Study
+A&S: Independent study and directed study courses are intended primarily for students in their junior and senior years. Students may not take an independent study or directed study course that duplicates a regular course being offered in the same semester. Juniors or seniors who wish to take independent study or directed study courses must use the following procedure:
+Students may initiate the independent study enrollment process in YES by clicking on the Individual Study link on the student landing page.
+Students must be registered in the independent study before the end of the change period.
+Blair: Students must obtain permission to enroll in Independent Study from the instructor of their choice prior to registration. Independent Study request forms must be submitted via Kuali before the end of the Change Period. The instructor’s approval of the request form indicates a willingness to supervise the Independent Study project. A contract or study plan, approved by the instructor in consultation with the appropriate department chair and the associate dean, must be attached to the Kuali Independent Study request, submitted before the end of the Change Period. Kuali Independent Study requests missing a study plan will automatically be denied. An Independent Study project should result in a substantial written report, paper, or lecture/recital. The report, recording, or some physical manifestation of the project should be retained by the instructor. Independent Study projects proposed by students for cross-school registration should be approved through the mechanisms of both schools. Consult associate deans from both schools for guidance.
+A student may register for a maximum of 3 hours in Independent Study in a semester. A student may count a total of 6 hours in Independent Study toward the degree. A faculty member may supervise no more than four students per semester in Independent Study projects.
+Independent Study cannot substitute for courses which are part of the curriculum.
+Peabody: Independent study courses, ranging from zero to three hours of credit, are listed in the Schedule of Courses and are intended for students in their junior and senior years. Students wanting to undertake an independent study must follow these guidelines: 1. Students must be in academic “good standing” (may not be on probation or Leave of Absence). 2. Students must arrange the independent study with a Vanderbilt full time faculty member who has agreed to supervise and grade this course. 3. Students may enroll for up to 3 hours of independent study in one semester. 4. Students must make a study plan detailing the nature of the project and the amount of credit. The Individual Learning/Directed Study contract must be approved by the instructor and the department chair (or the chair’s designee) by the last day of the change period. 5. Registration for the course occurs when the completed Individual Learning/Directed Study contract is submitted to the Peabody Office of Academic Services. Registration for an independent study will not be allowed after the change period has ended. Students may not repeat independent study courses for grade replacement.
+Duplication of Course Content
+Students may not take for credit more than one course with the same content. Certain courses (e.g. ensemble, performance instruction, special topics, and directed study) are designated in the course description as repeatable as they contain evolving or iteratively new content. These courses may be taken multiple times for credit.
+Repeating a Course
+Students may repeat a course*,**,*** to replace a grade, with no additional credit hours earned, subject to the following conditions:
+Courses taken at Vanderbilt may not be repeated elsewhere.
+Failed courses may be repeated until passed; passed courses may be repeated only once.
+A course may be repeated only on a graded basis, even if the course was originally taken Pass/Fail.
+Courses taken Pass/Fail in which the student earned a Pass may not be repeated.
+A course cannot be repeated through credit by examination.
+Independent and directed study courses may not be repeated for grade replacement.
+Only the most recent final grade is calculated in the grade point average, though all grades show on the transcript.
+Students should note that repeating a course may improve the grade point average, but it may also lead to problems in meeting minimum hour requirements for class standing and progress toward a degree. 
+*A&S: Students in the College of Arts and Science cannot repeat Core 1010 and Core 1020.
+**CCC: Students in the College of Connected Computing may only repeat courses in which a grade of C+ or below was earned.
+***Engineering: Students in the School of Engineering may only repeat courses in which a grade of C+ or below was earned.
+Undergraduate Enrollment in Graduate School Courses 
+A qualified student with appropriate permissions may take certain 5000-level or above graduate courses; these are limited to courses approved for graduate credit, excluding thesis and dissertation research courses and similar individual research and reading courses.
+For A&S and Peabody students, if the 5000-level or above course has a co-taught 3000- or 4000-level (i.e., undergraduate) course, only the undergraduate version may be taken.
+Credit from 5000-level or above graduate courses may be applied to undergraduate degree requirements or may be reserved for a future graduate career (see next section for more information). Vanderbilt cannot guarantee that another graduate school will grant credit for such courses. Permission for undergraduates to enroll in graduate-level courses does not constitute a commitment on the part of any department or program to accept the student as a graduate or professional student in the future. 
+The student must use the online Special Enrollment Action form available in YES to obtain approval of their academic adviser, the instructor of the course, and the director of graduate studies in the discipline of the course. 
+An undergraduate student exercising this option will be treated as a graduate student with regard to class requirements and grading standards.
+A&S: Students must have senior standing and a 3.000 GPA or better. The total course load, graduate and undergraduate courses, must not exceed 15 hours in that semester. A&S students may not take professional courses for credit.
+Blair: Students must have senior standing and a 3.000 GPA or better. The total course load, graduate and undergraduate courses, must not exceed 18 hours in that semester.
+Engineering: Students must have junior or senior standing and must, at the time of registration, have a 3.500 grade point average in the preceding two semesters. The total course load, graduate and undergraduate courses, must not exceed 18 hours in that semester.
+Peabody: Students must have senior standing and a 3.000 GPA or better. The total course load, graduate and undergraduate courses, must not exceed 15 hours in that semester. Peabody undergraduates with appropriate permission may enroll in select Peabody professional courses.
+Reserving Credit for Graduate School
+Undergraduates enrolling in graduate/professional courses according to the guidelines of the previous section may elect to reserve the credit from such courses for a future possible graduate degree program as long as the following conditions are met:
+The credits must be in excess of those needed for the bachelor's degree.
+The election to reserve the credit must be made at the time of registration.
+The student must be simultaneously enrolled in at least 12 credit hours applied to the bachelor's degree in order to preserve full-time student-status and, if relevant, to remain eligible for financial aid. If fewer than 12 credit hours remain to complete the undergraduate degree, the student only need register for the hours required for the degree. 
+A grade is recorded on the transcript for a reserved course but with a notation that it does not count toward the degree. Such courses count in computation of the student’s total academic load and in computation of tuition but not in computation of the grade point average. The credits also do not count toward the attainment of class standing.

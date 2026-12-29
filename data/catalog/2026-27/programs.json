@@ -1,0 +1,1836 @@
+[
+ {
+  "code": "AADSASBA",
+  "title": "African American and Diaspora Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HyW9buy4o_"
+ },
+ {
+  "code": "AADS",
+  "title": "African American and Diaspora Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "rJ5-d1Ej_"
+ },
+ {
+  "code": "AMERASBA",
+  "title": "American Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "S1lcWdkNiu"
+ },
+ {
+  "code": "AMER",
+  "title": "American Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "H1b5Z_y4j_"
+ },
+ {
+  "code": "ANTHASBA",
+  "title": "Anthropology (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "Hkxcbdk4i_"
+ },
+ {
+  "code": "ANTH",
+  "title": "Anthropology (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "Sy9b_JVsO"
+ },
+ {
+  "code": "ARA",
+  "title": "Arabic Language (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SkcWdy4jO"
+ },
+ {
+  "code": "ARCHASBA",
+  "title": "Architecture/Built Environment (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "Hkl9WO1Nj_"
+ },
+ {
+  "code": "ARCH",
+  "title": "Architecture/Built Environment (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SyTWOJNsu"
+ },
+ {
+  "code": "ASTDASBA",
+  "title": "Art (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HJo-u1Esu"
+ },
+ {
+  "code": "ASTD",
+  "title": "Art (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "BkjZdJEsu"
+ },
+ {
+  "code": "ASIAASBA",
+  "title": "Asian Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HJoZdJNsd"
+ },
+ {
+  "code": "ASIA",
+  "title": "Asian Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "HJ2bO1Vju"
+ },
+ {
+  "code": "ASTR",
+  "title": "Astronomy (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "rJejWOkEs_"
+ },
+ {
+  "code": "BINST",
+  "title": "Baroque Instrument (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HklYE_JNiO"
+ },
+ {
+  "code": "BINST_MA",
+  "title": "Baroque Instrument (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "BJMYVdyNs_"
+ },
+ {
+  "code": "BVLA",
+  "title": "Baroque Viola (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rJQtNOkNo_"
+ },
+ {
+  "code": "BVLA_MA",
+  "title": "Baroque Viola (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rJNt4_1EjO"
+ },
+ {
+  "code": "BVLN",
+  "title": "Baroque Violin (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rJWFEuJEju"
+ },
+ {
+  "code": "BVLN_MA",
+  "title": "Baroque Violin (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rkZY4dJNsO"
+ },
+ {
+  "code": "BASSBLRBMA",
+  "title": "Bass",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "SJQK4_JEsu"
+ },
+ {
+  "code": "BASS",
+  "title": "Bass (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "H1u0sz6s_"
+ },
+ {
+  "code": "BASS_MA",
+  "title": "Bass (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HyWY4d1VoO"
+ },
+ {
+  "code": "BASSBLRBMU",
+  "title": "Bass Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "HkeKEuyNiu"
+ },
+ {
+  "code": "BSNBLRBMA",
+  "title": "Bassoon (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "BJZKE_1EsO"
+ },
+ {
+  "code": "BSN_MA",
+  "title": "Bassoon (Major) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "HyXYVdkNsO"
+ },
+ {
+  "code": "BSN",
+  "title": "Bassoon (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SJMm0e6jd"
+ },
+ {
+  "code": "BSNBLRBMU",
+  "title": "Bassoon Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "rkfFNO14iO"
+ },
+ {
+  "code": "BCBASBA",
+  "title": "Biochemistry & Chemical Biology (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "Hy2Zd1Ei_"
+ },
+ {
+  "code": "BSCIASBA",
+  "title": "Biological Sciences (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "Hko-d14ou"
+ },
+ {
+  "code": "BSCI",
+  "title": "Biological Sciences (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "B1Zj-dJVod"
+ },
+ {
+  "code": "BMEENGBE",
+  "title": "Biomedical Engineering (Major)",
+  "school": "School of Engineering",
+  "degree": "BE",
+  "pid": "Hyblrdk4id"
+ },
+ {
+  "code": "BRZL",
+  "title": "Brazilian Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "rkyzOJEiu"
+ },
+ {
+  "code": "BUS",
+  "title": "Business (Minor)",
+  "school": "Vanderbilt",
+  "degree": null,
+  "pid": "Sy93dkVjd"
+ },
+ {
+  "code": "CLLOBLRBMA",
+  "title": "Cello (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "HkWtN_k4jO"
+ },
+ {
+  "code": "CLLO_MA",
+  "title": "Cello (Major) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "BkzKVuyNsu"
+ },
+ {
+  "code": "CLLO",
+  "title": "Cello (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "BJzm0eaoO"
+ },
+ {
+  "code": "CLLOBLRBMU",
+  "title": "Cello Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "r1eqE_JVsO"
+ },
+ {
+  "code": "CHEENGBE",
+  "title": "Chemical Engineering (Major)",
+  "school": "School of Engineering",
+  "degree": "BE",
+  "pid": "H18bHuJEsO"
+ },
+ {
+  "code": "CHEMASBA",
+  "title": "Chemistry (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "ryFQdJVi_"
+ },
+ {
+  "code": "CHEM",
+  "title": "Chemistry (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "rJJMu1Vi_"
+ },
+ {
+  "code": "CDGPCBS",
+  "title": "Child Development (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "rJbQuOJ4o_"
+ },
+ {
+  "code": "CD",
+  "title": "Child Development (Minor)",
+  "school": "Peabody College",
+  "degree": null,
+  "pid": "S17u_1Esu"
+ },
+ {
+  "code": "CSTGPCBS",
+  "title": "Child Studies (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "r1lQOuy4jO"
+ },
+ {
+  "code": "CHIN",
+  "title": "Chinese Language and Culture (minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "HyZyfO1Vi_"
+ },
+ {
+  "code": "CMAASBA",
+  "title": "Cinema and Media Arts (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HJMkMuJNiu"
+ },
+ {
+  "code": "CMA",
+  "title": "Cinema and Media Arts (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "r1xkz_JNs_"
+ },
+ {
+  "code": "CEENGBE",
+  "title": "Civil Engineering (Major)",
+  "school": "School of Engineering",
+  "degree": "BE",
+  "pid": "ByW-HO1Nj_"
+ },
+ {
+  "code": "CLARBLRBMA",
+  "title": "Clarinet (Major",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "rJzc4_J4iu"
+ },
+ {
+  "code": "CLAR",
+  "title": "Clarinet (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HJZ5Nu1Eju"
+ },
+ {
+  "code": "CLAR_MA",
+  "title": "Clarinet (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HymcE_yNi_"
+ },
+ {
+  "code": "CLARBLRBMU",
+  "title": "Clarinet Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "BJiV_1Nid"
+ },
+ {
+  "code": "CLAMSASBA",
+  "title": "Classical & Mediterranean Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "Hyyz_JNoO"
+ },
+ {
+  "code": "CLIMASBA",
+  "title": "Climate Change (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HyxHmjNpK"
+ },
+ {
+  "code": "CGSGPCBS",
+  "title": "Cognitive Studies (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "Syx7_OyNiO"
+ },
+ {
+  "code": "CGS",
+  "title": "Cognitive Studies (Minor)",
+  "school": "Peabody College",
+  "degree": null,
+  "pid": "BkXduy4i_"
+ },
+ {
+  "code": "CSET",
+  "title": "Comm of Science & Technology (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "rkJGuJ4id"
+ },
+ {
+  "code": "CSETASBA",
+  "title": "Communication of Science & Technology (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "r1yMO1Vs_"
+ },
+ {
+  "code": "CMSTASBA",
+  "title": "Communication Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "SJgkfuk4jd"
+ },
+ {
+  "code": "CMST",
+  "title": "Communication Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "rylkzOyEju"
+ },
+ {
+  "code": "COMPBLRBMU",
+  "title": "Composition (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "S15E_kNod"
+ },
+ {
+  "code": "COMPBLRBMA",
+  "title": "Composition (Musical Arts) (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "BkqEOkVs_"
+ },
+ {
+  "code": "CMPEENGBE",
+  "title": "Computer Engineering (Major)",
+  "school": "School of Engineering",
+  "degree": "BE",
+  "pid": "S1WWSukNi_"
+ },
+ {
+  "code": "CMPE",
+  "title": "Computer Engineering (Minor)",
+  "school": "School of Engineering",
+  "degree": null,
+  "pid": "ryxWS_JVid"
+ },
+ {
+  "code": "CSENGBS",
+  "title": "Computer Science (Major)",
+  "school": "School of Engineering",
+  "degree": "BS",
+  "pid": "HkeZHOkNjd"
+ },
+ {
+  "code": "CS",
+  "title": "Computer Science (Minor)",
+  "school": "School of Engineering",
+  "degree": null,
+  "pid": "HyHZr_yVi_"
+ },
+ {
+  "code": "MUCA",
+  "title": "Concentration in Collaborative Arts",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SJ94d1NiO"
+ },
+ {
+  "code": "MUCA_MA",
+  "title": "Concentration in Collaborative Arts - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "Bkq4O1VjO"
+ },
+ {
+  "code": "MUCC",
+  "title": "Concentration in Composition",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "BybsVu1Ni_"
+ },
+ {
+  "code": "MUCC_MA",
+  "title": "Concentration in Composition - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HJ9Nd1EsO"
+ },
+ {
+  "code": "JAZZ",
+  "title": "Concentration in Jazz",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "ByqNukNo_"
+ },
+ {
+  "code": "MUCT_MA",
+  "title": "Concentration in Music Theory",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "Hyes4u1NiO"
+ },
+ {
+  "code": "MUCT",
+  "title": "Concentration in Music Theory (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rycEOyNoO"
+ },
+ {
+  "code": "MUCL",
+  "title": "Concentration in Musicology",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SkxqVO14ou"
+ },
+ {
+  "code": "MUCL_MA",
+  "title": "Concentration in Musicology (UBLRA)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "r1eoN_14iO"
+ },
+ {
+  "code": "MUCP",
+  "title": "Concentration in Pedagogy",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SJBiE_kEjd"
+ },
+ {
+  "code": "MUCP_MA",
+  "title": "Concentration in Pedagogy - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "B1gs4Oy4ju"
+ },
+ {
+  "code": "COND",
+  "title": "Conducting (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SJsEuk4s_"
+ },
+ {
+  "code": "DS",
+  "title": "Data Science (Minor)",
+  "school": "Vanderbilt",
+  "degree": null,
+  "pid": "BkchOJViO"
+ },
+ {
+  "code": "DISTGPCBS",
+  "title": "Disability Studies (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "Bymu_yEiu"
+ },
+ {
+  "code": "ECEGPCBS",
+  "title": "Early Childhood Education (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "rJx7ddyVod"
+ },
+ {
+  "code": "ECEEGPCBS",
+  "title": "Early Childhood or Elementary Education (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "ByBuuyNjO"
+ },
+ {
+  "code": "EESASBA",
+  "title": "Earth & Environmental Sciences (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "Sk5Xdk4iu"
+ },
+ {
+  "code": "EES",
+  "title": "Earth and Environmental Sciences (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "rkcXuy4sO"
+ },
+ {
+  "code": "EEOBASBA",
+  "title": "Ecology, Evolution, & Organismal Biology (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HyZcmdJ4jd"
+ },
+ {
+  "code": "ECONASBA",
+  "title": "Economics (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "rkc7uyEjd"
+ },
+ {
+  "code": "ECON",
+  "title": "Economics (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "Sk57_k4sO"
+ },
+ {
+  "code": "EHSTASBA",
+  "title": "Economics & History (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "B1-cmu1Ej_"
+ },
+ {
+  "code": "ESTGPCBS",
+  "title": "Educational Studies (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "SyHudkEsu"
+ },
+ {
+  "code": "EST",
+  "title": "Educational Studies (Minor)",
+  "school": "Peabody College",
+  "degree": null,
+  "pid": "SyxHOdk4jO"
+ },
+ {
+  "code": "EEENGBE",
+  "title": "Electrical Engineering (Major)",
+  "school": "School of Engineering",
+  "degree": "BE",
+  "pid": "SkQHukVsu"
+ },
+ {
+  "code": "EE",
+  "title": "Electrical Engineering (Minor)",
+  "school": "School of Engineering",
+  "degree": null,
+  "pid": "r1e7SdyEsO"
+ },
+ {
+  "code": "ELEMGPCBS",
+  "title": "Elementary Education (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "S1Bduy4sd"
+ },
+ {
+  "code": "ENGY",
+  "title": "Energy and Environmental Systems (Minor)",
+  "school": "School of Engineering",
+  "degree": null,
+  "pid": "Sy7ruJVou"
+ },
+ {
+  "code": "ENGM",
+  "title": "Engineering Management (Minor)",
+  "school": "School of Engineering",
+  "degree": null,
+  "pid": "r1Qru14ju"
+ },
+ {
+  "code": "ESENGBS",
+  "title": "Engineering Science (Major)",
+  "school": "School of Engineering",
+  "degree": "BS",
+  "pid": "S1mHdkNsu"
+ },
+ {
+  "code": "ENGLASBA",
+  "title": "English (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "B1cXdyEi_"
+ },
+ {
+  "code": "ENGL",
+  "title": "English (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "BJecm_14i_"
+ },
+ {
+  "code": "ENVS",
+  "title": "Environmental and Sustainability Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "ryxjQOkNsu"
+ },
+ {
+  "code": "ENVE",
+  "title": "Environmental Engineering (Minor)",
+  "school": "School of Engineering",
+  "degree": null,
+  "pid": "rJgVHdkEoO"
+ },
+ {
+  "code": "ENSC",
+  "title": "Environmental Science (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "H1i7d14sd"
+ },
+ {
+  "code": "ESOCASBA",
+  "title": "Environmental Sociology (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "r1bjmukViO"
+ },
+ {
+  "code": "ETHM",
+  "title": "Ethnomusicology (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "ryfiVuJEo_"
+ },
+ {
+  "code": "EUPHBLRBMA",
+  "title": "Euphonium (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "BJo4ukNod"
+ },
+ {
+  "code": "EUPHBLRBMU",
+  "title": "Euphonium Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "B1esN_k4i_"
+ },
+ {
+  "code": "EUSASBA",
+  "title": "European Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HyWimOy4j_"
+ },
+ {
+  "code": "EUS",
+  "title": "European Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "BJi7dJVod"
+ },
+ {
+  "code": "FLUTBLRBMA",
+  "title": "Flute (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "S1oNdy4jO"
+ },
+ {
+  "code": "FLUT",
+  "title": "Flute (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rk-sEOkVj_"
+ },
+ {
+  "code": "FLUT_MA",
+  "title": "Flute (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rkjVO14ju"
+ },
+ {
+  "code": "FLUTBLRBMU",
+  "title": "Flute Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "BJjV_k4i_"
+ },
+ {
+  "code": "FRENASBA",
+  "title": "French (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "SJj7OJEod"
+ },
+ {
+  "code": "FREN",
+  "title": "French (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "B1pmdkNsd"
+ },
+ {
+  "code": "FRESASBA",
+  "title": "French & European Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "rk6mOkNou"
+ },
+ {
+  "code": "GSSASBA",
+  "title": "Gender and Sexuality Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "S1ej7OkEsO"
+ },
+ {
+  "code": "GSS",
+  "title": "Gender and Sexuality Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "BJsXd14j_"
+ },
+ {
+  "code": "GERASBA",
+  "title": "German (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "Hy0mdyNsd"
+ },
+ {
+  "code": "GER",
+  "title": "German (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "Sk-AQOkNiO"
+ },
+ {
+  "code": "GMESASBA",
+  "title": "German & European Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HkxAQdkVsu"
+ },
+ {
+  "code": "GERSASBA",
+  "title": "German Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "r1Cm_J4ou"
+ },
+ {
+  "code": "GERS",
+  "title": "German Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SJ14OkVsd"
+ },
+ {
+  "code": "GTR",
+  "title": "Guitar (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "r1j4O1EjO"
+ },
+ {
+  "code": "GTR_MA",
+  "title": "Guitar (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "Bygi4_1Nsu"
+ },
+ {
+  "code": "HARPBLRBMA",
+  "title": "Harp (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "H1Ni4d1EiO"
+ },
+ {
+  "code": "HARP",
+  "title": "Harp (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "Sk7iVuJEi_"
+ },
+ {
+  "code": "HARP_MA",
+  "title": "Harp (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "Byxh4dJEou"
+ },
+ {
+  "code": "HARPBLRBMU",
+  "title": "Harp Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "rJx2VdJNsu"
+ },
+ {
+  "code": "HRPD",
+  "title": "Harpsichord (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SknEuyEou"
+ },
+ {
+  "code": "HRPD_MA",
+  "title": "Harpsichord (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rJh4uk4i_"
+ },
+ {
+  "code": "HISTASBA",
+  "title": "History (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "rJgRXO1Nsu"
+ },
+ {
+  "code": "HIST",
+  "title": "History (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SyCXOkEjd"
+ },
+ {
+  "code": "HARTGSMA",
+  "title": "History of Art (MA)",
+  "school": "College of Arts & Science",
+  "degree": "MA",
+  "pid": "ryl0muJVoO"
+ },
+ {
+  "code": "HARTASBA",
+  "title": "History of Art (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "SJZCXOy4jO"
+ },
+ {
+  "code": "HART",
+  "title": "History of Art (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SJ0mu1VjO"
+ },
+ {
+  "code": "MUCH",
+  "title": "Honors in Musicology/ Ethnomusicology (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "S1n4_JVj_"
+ },
+ {
+  "code": "HORNBLRBMA",
+  "title": "Horn (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "ryxnVOyEi_"
+ },
+ {
+  "code": "HORN",
+  "title": "Horn (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rkZnEu1NiO"
+ },
+ {
+  "code": "HORN_MA",
+  "title": "Horn (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "Byg2Vu1Njd"
+ },
+ {
+  "code": "HORNBLRBMU",
+  "title": "Horn Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "rk3NuJNod"
+ },
+ {
+  "code": "HODGPCBS",
+  "title": "Human & Organizational Development (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "HJzBOdyEod"
+ },
+ {
+  "code": "H&OD",
+  "title": "Human & Organizational Development (Minor)",
+  "school": "Peabody College",
+  "degree": null,
+  "pid": "H1bH__1EsO"
+ },
+ {
+  "code": "HOSGPCBS",
+  "title": "Human & Organizational Studies (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "rkOc_JNi_"
+ },
+ {
+  "code": "SPED_IN",
+  "title": "Instruction in SPED",
+  "school": "Peabody College",
+  "degree": null,
+  "pid": "ryds1us4t"
+ },
+ {
+  "code": "ARTSBLRBMU",
+  "title": "Integrated Studies (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "SJh4OyVsO"
+ },
+ {
+  "code": "TCHIBLRBMU",
+  "title": "Integrated Studies/Teacher Education, Instrumental (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "Syb3V_JNs_"
+ },
+ {
+  "code": "TCHVBLRBMU",
+  "title": "Integrated Studies/Teacher Education, Vocal, Choral (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "Sy2EOJEjd"
+ },
+ {
+  "code": "INOTASBA",
+  "title": "Interdisciplinary (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "S1RQuJNjd"
+ },
+ {
+  "code": "IMST",
+  "title": "Islamic Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "ryglVuyVid"
+ },
+ {
+  "code": "ITESASBA",
+  "title": "Italian & European Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "rkxEO1Vsu"
+ },
+ {
+  "code": "ITAS",
+  "title": "Italian Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SkleNO14od"
+ },
+ {
+  "code": "JAPN",
+  "title": "Japanese Language and Culture (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "rkWgEu14jO"
+ },
+ {
+  "code": "JAZZ_MA",
+  "title": "Jazz (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "H16NdJ4o_"
+ },
+ {
+  "code": "JAZZBLRBMU",
+  "title": "Jazz Studies (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "SyT4uJEou"
+ },
+ {
+  "code": "JSASBA",
+  "title": "Jewish Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HJQlNd1Vod"
+ },
+ {
+  "code": "JS",
+  "title": "Jewish Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SkzeNOk4id"
+ },
+ {
+  "code": "KORL",
+  "title": "Korean Language and Culture (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "S1WxEdyNoO"
+ },
+ {
+  "code": "LGSC",
+  "title": "Language Sciences",
+  "school": "Peabody College",
+  "degree": null,
+  "pid": "Hydq_J4oO"
+ },
+ {
+  "code": "ILASASBA",
+  "title": "Latin American Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "S1-WEuJ4jO"
+ },
+ {
+  "code": "ILAS",
+  "title": "Latin American Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SyWN_kEjO"
+ },
+ {
+  "code": "LATSASBA",
+  "title": "Latino & Latina Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HkxZ4OyNsd"
+ },
+ {
+  "code": "LATS",
+  "title": "Latino & Latina Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "ry-Vuy4sO"
+ },
+ {
+  "code": "LHSASBA",
+  "title": "Law, History, & Society (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "SJfZVdJEiO"
+ },
+ {
+  "code": "MSCS",
+  "title": "Managerial Studies: Corporate Strategy (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "ryZVukEou"
+ },
+ {
+  "code": "FNEC",
+  "title": "Managerial Studies: Financial Economics (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "HkzZV_kEod"
+ },
+ {
+  "code": "MSE",
+  "title": "Materials Science (Minor)",
+  "school": "School of Engineering",
+  "degree": null,
+  "pid": "SyNH_kVoO"
+ },
+ {
+  "code": "MATHASBA",
+  "title": "Mathematics (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "S1ZVuy4iO"
+ },
+ {
+  "code": "MATH",
+  "title": "Mathematics (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "S1gbEOyViO"
+ },
+ {
+  "code": "MEENGBE",
+  "title": "Mechanical Engineering (Major)",
+  "school": "School of Engineering",
+  "degree": "BE",
+  "pid": "BJVB_yEju"
+ },
+ {
+  "code": "MHSASBA",
+  "title": "Medicine, Health, & Society (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HJMVdkEju"
+ },
+ {
+  "code": "MHS",
+  "title": "Medicine, Health, and Society (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SkbGVdyNid"
+ },
+ {
+  "code": "MARC",
+  "title": "Mediterranean Archaeology (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SJM4dJ4iO"
+ },
+ {
+  "code": "MEDS",
+  "title": "Mediterranean Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "BkeMEukNj_"
+ },
+ {
+  "code": "MCBASBA",
+  "title": "Molecular & Cellular Biology (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "rkGE_JEju"
+ },
+ {
+  "code": "WWND",
+  "title": "Multiple Woodwinds (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SJ34u1ViO"
+ },
+ {
+  "code": "WWND_MA",
+  "title": "Multiple Woodwinds (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HJ7CEuJ4ou"
+ },
+ {
+  "code": "MUSM",
+  "title": "Music (Eventual Major)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SkCN_1Vsu"
+ },
+ {
+  "code": "MUS",
+  "title": "Music (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HyCV_k4od"
+ },
+ {
+  "code": "MMND",
+  "title": "Music and the Mind (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HyCEdkNou"
+ },
+ {
+  "code": "MMND_MA",
+  "title": "Music and the Mind (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "r1b0Ed1Esd"
+ },
+ {
+  "code": "COMP",
+  "title": "Music Composition (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "Hyx04_y4iu"
+ },
+ {
+  "code": "MUSP",
+  "title": "Music Performance (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "ryZ04OJVju"
+ },
+ {
+  "code": "MARTBLRBMA",
+  "title": "Musical Arts (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "SJAEuyNod"
+ },
+ {
+  "code": "MUSL",
+  "title": "Musicology/ Ethnomusicology (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "Hk0EO1Vjd"
+ },
+ {
+  "code": "NANO",
+  "title": "Nanoscience and Nanotechnology (Minor)",
+  "school": "School of Engineering",
+  "degree": null,
+  "pid": "SySH_y4od"
+ },
+ {
+  "code": "NSCASBA",
+  "title": "Neuroscience (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "Bkz4d1Ni_"
+ },
+ {
+  "code": "NSC",
+  "title": "Neuroscience (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SyzEd1Esu"
+ },
+ {
+  "code": "OBOEBLRBMA",
+  "title": "Oboe (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "Bkf0V_1Vsu"
+ },
+ {
+  "code": "OBOE",
+  "title": "Oboe (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rye0EOJ4jd"
+ },
+ {
+  "code": "OBOE_MA",
+  "title": "Oboe (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HkQR4dJNi_"
+ },
+ {
+  "code": "OBOEBLRBMU",
+  "title": "Oboe Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "r1zRNOyViu"
+ },
+ {
+  "code": "ORGN",
+  "title": "Organ (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "S1R4_1NjO"
+ },
+ {
+  "code": "ORGN_MA",
+  "title": "Organ (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HklRNuJNj_"
+ },
+ {
+  "code": "PERCBLRBMA",
+  "title": "Percussion (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "SkbJSdk4iu"
+ },
+ {
+  "code": "PERC",
+  "title": "Percussion (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "ByJrdJNiu"
+ },
+ {
+  "code": "PERC_MA",
+  "title": "Percussion (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rJMJB_kNjO"
+ },
+ {
+  "code": "PERCBLRBMU",
+  "title": "Percussion Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "rykBOkEi_"
+ },
+ {
+  "code": "PHILASBA",
+  "title": "Philosophy (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "r1MGE_1Ejd"
+ },
+ {
+  "code": "PHIL",
+  "title": "Philosophy (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "HJMNdkNjd"
+ },
+ {
+  "code": "PHYSASBA",
+  "title": "Physics (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "S1GXNuyEsu"
+ },
+ {
+  "code": "PHYS",
+  "title": "Physics (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SJXN_kNjO"
+ },
+ {
+  "code": "PIANBLRBMA",
+  "title": "Piano (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "BJxJruJ4id"
+ },
+ {
+  "code": "PIAN",
+  "title": "Piano (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SyyBukVs_"
+ },
+ {
+  "code": "PIAN_MA",
+  "title": "Piano (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rkyrukEsu"
+ },
+ {
+  "code": "PIANBLRBMU",
+  "title": "Piano Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "S1yrd1No_"
+ },
+ {
+  "code": "PSCIASBA",
+  "title": "Political Science (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HkQ4uyVoO"
+ },
+ {
+  "code": "PSCI",
+  "title": "Political Science (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "H1gXN_y4od"
+ },
+ {
+  "code": "PORT",
+  "title": "Portuguese (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "r1lX4_k4id"
+ },
+ {
+  "code": "PSYASBA",
+  "title": "Psychology (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "SkvE_14su"
+ },
+ {
+  "code": "PSY",
+  "title": "Psychology (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SkdEd1Nj_"
+ },
+ {
+  "code": "PPSASBA",
+  "title": "Public Policy Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "ryO4OJEj_"
+ },
+ {
+  "code": "QUANT",
+  "title": "Quantitative Methods (Minor)",
+  "school": "Peabody College",
+  "degree": null,
+  "pid": "S1KquJViO"
+ },
+ {
+  "code": "QSSASBA",
+  "title": "Quantitative Social Sciences (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HJWw4_k4iO"
+ },
+ {
+  "code": "RLE",
+  "title": "Reading/Literacy Education (Minor)",
+  "school": "Peabody College",
+  "degree": null,
+  "pid": "ryt5uJNsd"
+ },
+ {
+  "code": "RLSTASBA",
+  "title": "Religious Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "ByP4d14o_"
+ },
+ {
+  "code": "RLST",
+  "title": "Religious Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "Sy4P4OkNiu"
+ },
+ {
+  "code": "RUSSASBA",
+  "title": "Russian (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "rkD4uk4oO"
+ },
+ {
+  "code": "RUSS",
+  "title": "Russian (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "B1MwNd14j_"
+ },
+ {
+  "code": "SAXBLRBMA",
+  "title": "Saxophone (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "ByWkSu1VoO"
+ },
+ {
+  "code": "SAX",
+  "title": "Saxophone (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "ByQJruyVoO"
+ },
+ {
+  "code": "SAX_MA",
+  "title": "Saxophone (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SkxyHuJ4j_"
+ },
+ {
+  "code": "SAXBLRBMU",
+  "title": "Saxophone Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "BygJBdyNjd"
+ },
+ {
+  "code": "SC",
+  "title": "Scientific Computing (Minor)",
+  "school": "School of Engineering",
+  "degree": null,
+  "pid": "rkxEHd1Vi_"
+ },
+ {
+  "code": "SEDGPCBS",
+  "title": "Secondary Education (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "ryK9OJVoO"
+ },
+ {
+  "code": "SOCASBA",
+  "title": "Sociology (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HylDVd1Ei_"
+ },
+ {
+  "code": "SOC",
+  "title": "Sociology (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "HyedV_kVi_"
+ },
+ {
+  "code": "SALC",
+  "title": "South Asian Language & Culture (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "SylKEOyNsu"
+ },
+ {
+  "code": "SPANASBA",
+  "title": "Spanish (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "rylFN_kEi_"
+ },
+ {
+  "code": "SPAN",
+  "title": "Spanish (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "BkYNOk4iO"
+ },
+ {
+  "code": "SNESASBA",
+  "title": "Spanish & European Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "ByKE_J4su"
+ },
+ {
+  "code": "SPPGASBA",
+  "title": "Spanish & Portuguese (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "HygYV_JVjO"
+ },
+ {
+  "code": "SPESASBA",
+  "title": "Spanish, Portuguese, & European Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "B1KV_kNid"
+ },
+ {
+  "code": "SPEDGPCBS",
+  "title": "Special Education (Major)",
+  "school": "Peabody College",
+  "degree": "BS",
+  "pid": "r1gc3OJNod"
+ },
+ {
+  "code": "SPED",
+  "title": "Special Education (Minor)",
+  "school": "Peabody College",
+  "degree": null,
+  "pid": "HyZ93dyVsu"
+ },
+ {
+  "code": "TLD",
+  "title": "Teaching and Learning Diversity (Minor)",
+  "school": "Peabody College",
+  "degree": null,
+  "pid": "BkqhdJViO"
+ },
+ {
+  "code": "THTRASBA",
+  "title": "Theatre (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "r1OVuyEiO"
+ },
+ {
+  "code": "THTR",
+  "title": "Theatre (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "HJgO4_1Esu"
+ },
+ {
+  "code": "TROMBLRBMA",
+  "title": "Trombone (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "r11HOk4j_"
+ },
+ {
+  "code": "TROM",
+  "title": "Trombone (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "ryeyS_yEju"
+ },
+ {
+  "code": "TROM_MA",
+  "title": "Trombone (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HJWJSOkEju"
+ },
+ {
+  "code": "TROMBLRBMU",
+  "title": "Trombone Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "rygxBdyVod"
+ },
+ {
+  "code": "TRPTBLRBMA",
+  "title": "Trumpet (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "SygeBuk4ou"
+ },
+ {
+  "code": "TRPT",
+  "title": "Trumpet (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rkgeSdJNi_"
+ },
+ {
+  "code": "TRPT_MA",
+  "title": "Trumpet (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "ryeSu1Vo_"
+ },
+ {
+  "code": "TRPTBLRBMU",
+  "title": "Trumpet Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "HyWxBOJNj_"
+ },
+ {
+  "code": "TUBABLRBMA",
+  "title": "Tuba (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "r1gBd1Ej_"
+ },
+ {
+  "code": "TUBA",
+  "title": "Tuba (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "B1WxBuyEou"
+ },
+ {
+  "code": "TUBA_MA",
+  "title": "Tuba (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HJexru14i_"
+ },
+ {
+  "code": "TUBABLRBMU",
+  "title": "Tuba Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "rkgxH_k4jd"
+ },
+ {
+  "code": "VLABLRBMA",
+  "title": "Viola (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "BJeS_JViO"
+ },
+ {
+  "code": "VLA",
+  "title": "Viola (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "rJer_JNi_"
+ },
+ {
+  "code": "VLA_MA",
+  "title": "Viola (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SJgBu14od"
+ },
+ {
+  "code": "VLABLRBMU",
+  "title": "Viola Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "rkeB_kVoO"
+ },
+ {
+  "code": "VLNBLRBMA",
+  "title": "Violin (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "S1ZxrOyVjO"
+ },
+ {
+  "code": "VLN",
+  "title": "Violin (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "H1er_yEiO"
+ },
+ {
+  "code": "VLN_MA",
+  "title": "Violin (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "H1br_1Nou"
+ },
+ {
+  "code": "VLNBLRBMU",
+  "title": "Violin Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "HyWgB_JVjd"
+ },
+ {
+  "code": "VOICBLRBMA",
+  "title": "Voice (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMA",
+  "pid": "SyxWr_JNou"
+ },
+ {
+  "code": "VOIC",
+  "title": "Voice (Minor)",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "SyGlHO1Njd"
+ },
+ {
+  "code": "VOIC_MA",
+  "title": "Voice (Minor) - UBLRA",
+  "school": "Blair School of Music",
+  "degree": null,
+  "pid": "HyMxH_yViu"
+ },
+ {
+  "code": "VOICBLRBMU",
+  "title": "Voice Performance (Major)",
+  "school": "Blair School of Music",
+  "degree": "BMU",
+  "pid": "B1bH_kViu"
+ },
+ {
+  "code": "WGSASBA",
+  "title": "Women's & Gender Studies (Major)",
+  "school": "College of Arts & Science",
+  "degree": "BA",
+  "pid": "SJONd1Viu"
+ },
+ {
+  "code": "WGS",
+  "title": "Women's and Gender Studies (Minor)",
+  "school": "College of Arts & Science",
+  "degree": null,
+  "pid": "B1MtNu1Viu"
+ }
+]

@@ -1,0 +1,122 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec05c3
+# Psychology
+Programs of Concentration in Psychology
+Honors Program
+Comprehensive Exam
+Minor in Psychology
+CHAIR Thomas Palmeri
+VICE CHAIR Isabel Gauthier
+DIRECTOR OF UNDERGRADUATE STUDIES Adriane E. Seiffert
+DIRECTOR OF GRADUATE STUDIES René Marois
+DIRECTOR OF CLINICAL TRAINING Bunmi O. Olatunji
+Professors, Emeriti: Randolph Blake, Thomas Burish, William Caul, Keith Clayton, Ford Ebner, Jeffery Franks, Joseph Lappin, Richard McCarty, Richard Odom, William Smith, Andrew Tomarken
+Professors: Jo-Anne Bachorowski, Robert Bodenheimer, David Calkins, Li Min Chen, Bruce Compas, Christos Constantinidis, Blythe Corbett, Laurie Cutting, Isabel Gauthier, Troy Hackett, Stephan Heckers, Steven Hollon, Angela Jefferson, Jon Kaas, Gordon Logan, ReneMarois, Timothy McNamara, Lisa Monteggia, Bunmi Olatunji, Thomas Palmeri, Sohee Park, C. Cybele Raver, Sandra Simmons, Frank Tong, Mark Wallace, Duane Watson, Thilo Womelsdorf, Geoffrey Woodman
+Associate Professors: Carissa Cascio, Reyna Gordon, Suzana Herculano, Kari Hoffman, Alexander Maier, Sean Polyn, Ramnarayan Ramachandran, David Schlundt
+Assistant Professors: André Bastos, Antonia Kaczkurkin, Miriam Lense, Mikail Rubinov, Jonathan Schaefer, Ashley Watts
+Principal Senior Lecturer, Retired: Leslie Smith
+Principal Senior Lecturer: Adriane Seiffert
+Senior Lecturers: Devin Burns, Ashleigh Maxcey, Elisabeth Sandberg, Meredyth Wegener
+Adjoint Professors: Jeffrey Schall, Jennifer Trueblood, David Zald
+Adjoint Assistant Professor: Jacob Westerberg
+COURSES OFFERED: PSY
+Psychology is the scientific study of brain, behavior, and cognitive processes. At Vanderbilt, the undergraduate program introduces students to the major areas of contemporary psychology: clinical science, human cognition and cognitive neuroscience, developmental psychology, neuroscience, and social psychology. Clinical science studies human personality, emotion, abnormal behavior, and therapeutic treatments. Human cognition and cognitive neuroscience are the study of processes such as learning, remembering, perceiving objects and events, and neural mechanisms underlying these processes. Developmental psychology examines human development from conception through adulthood, including cognitive, emotional, physical, and social aspects. Neuroscience studies the structure and function of the brain and how nerve cells process sensory information, mediate decisions, and control motor actions. Social psychology examines interpersonal and intergroup relations and the influence of social conditions on cognitive, emotional, and behavioral processes.
+The Department of Psychology offers two general programs of study for students who desire a broad background in contemporary psychology, as well as an honors program. The Bachelor of Arts major provides students with a flexible pathway that allows them to complete major requirements easily and helps them explore interdisciplinary interests. The Bachelor of Science major provides students with the skills needed to pursue investigation in Psychological Science and overlapping fields, such as computational modeling and health sciences. The department offers a wide variety of opportunities for undergraduates to gain research experience through active participation in faculty research projects. Such research experience is considered a fundamental aspect of education in psychological science.
+Programs of Concentration in Psychology
+General Program for the Bachelor of Arts (B.A.)
+PSY 2100 Quantitative Methods or PSY-PC 2110 Introduction to Statistical Analysis (Peabody)
+PSY 2150
+3 Distribution Courses*
+15 credit hours of Psychology Electives**
+Total credit hours: 30
+General Program for the Bachelor of Science (B.S.)
+PSY 2100 Quantitative Methods or PSY-PC 2110 Introduction to Statistical Analysis (Peabody)
+PSY 2150
+4 Distribution Courses* constrained to 2 courses from 2 categories*
+1 Advanced Quantitative/Computational course
+1 Advanced Research Techniques and Methods course
+9 credit hours of Psychology Electives*** at the 3000 or 4000 level**
+Total credit hours: 33
+The Advanced Quantitative/Computational course options are:
+PSY 3101 Computational Statistics for Psychology
+PSY-PC 2120 Statistical Analysis
+PSY 3270 Computational Neuroscience
+PSY-PC 3722 Psychometric Methods
+PSY 4218 Computational Cognitive Modeling
+PSY 4219 Scientific Computing
+PSY 4775 Models of Human Memory
+DS 3100 Fundamentals of Data Science
+The Advanced Research Techniques and Methods course options are:
+PSY 3740 Attention
+PSY 3560 Sports Psychology
+PSY 3840 Directed Study
+PSY 3850 Independent Study
+PSY 3980 Honors Seminar
+PSY 3981 Honors Seminar
+PSY 4720 Experimental Methods in Neuroscience
+PSY 4730 Laboratory in Experimental Psychology
+PSY 4740 Electrophysical Techniques
+PSY 4716 Brain Imaging Methods
+In addition, the B.S. major has the following basic skills requirement:
+One course from
+CS 1100: Applied Programming and Problem Solving with Python (DS 1100); or CS 1101, or CS 1103, or CS 1104
+DS 1100: Data Science: How Data Shape Our World
+MATH 1100: Survey of Calculus or MATH 1200 or MATH 1300, or MATH 1301
+Two courses from Natural Sciences with any of these course codes:
+BSCI
+BCB
+CHEM
+CSET
+NSC
+PHYS
+Courses for the basic skills requirement may not also fulfill other requirements for the major.
+Honors Program
+The Honors Program offers qualified majors the opportunity to conduct research projects in collaboration with faculty members. This research culminates in the writing and public presentation of a senior thesis.
+The Honors Program offers unusual opportunities for interested and qualified students, including special seminars and individual research projects. The program should substantially aid those intending to do graduate work.
+The program requires three or four semesters of honors research and participation in the Honors Seminars, which are PSY 3980, 3981, 4998, and 4999. (Students must have at least 9 credit hours total, with mandatory enrollment in PSY 4999). Students may enroll in the three-semester options of the Honors Program—provided they can complete the research project by extra work during three regular semesters and/or a summer, and provided this arrangement is acceptable to the faculty mentor and to the director of the Honors Program. Students who take the three-semester option will need to take an additional PSY elective course to fulfill their 42 credit hours.
+Students who are majoring in psychology should apply to the Honors Program at the end of their sophomore year.
+Applicants are required to have a cumulative grade point average of at least 3.3, both overall and in all courses that count toward the psychology major. Students must also find a faculty mentor who is willing to sponsor them in the program. Students who intend to apply the three-semester option should identify a faculty mentor and obtain permission for the option at the end of their sophomore year, but are not required to apply to the program until the end of the first term of their junior year. Students who complete the program successfully and have a final cumulative and major grade point average of 3.3 or higher will receive honors or highest honors in psychology.
+Requirements of the Honors Program
+All the same requirements as the B.A. major plus
+PSY 3980
+PSY 3981
+PSY 4998
+PSY 4999
+~ OR ~
+All the same requirements as the B.S. major, except the Advanced Research Techniques and Methods course is not required. The four Honors seminar courses listed are required
+PSY 3980
+PSY 3981
+PSY 4998
+PSY 4999
+Students may request to take only two semesters of PSY 3980, 3981, and 4998; and will be required to take additional elective courses to fulfill their 42 credit hours. Requests should be sent directly to the DUS or as part of the Honors Program Application.
+Total credit hours: 42
+*Distribution Courses
+The following courses provide grounding in core content areas of psychological science.
+PSY 2200: Abnormal Psychology (formerly PSY 3100)
+PSY 2210: Social Psychology (formerly PSY 3110)
+PSY 2220: Cognitive Psychology (formerly PSY 3120)
+PSY 2230: Sensation & Perception (formerly PSY 3750: Perception)
+NSC 1400: Neuroscience (formerly NSC 2201)
+PSY-PC 1250: Developmental Psychology (Peabody)
+The B.S. major also has the following constraint on the Distribution courses requirement:
+Two courses from Area I
+NSC 1400 Neuroscience
+PSY 2230 Sensation & Perception
+PSY 2220 Cognitive Psychology
+Two courses from Area II
+PSY 2210 Social Psychology
+PSY 2200 Abnormal Psychology
+PSY-PC 1250 Developmental Psychology
+** Electives
+For the Bachelor of Arts major, any course in the Department of Psychology (PSY) or the Department of Psychology and Human Development (PSY-PC) or Neuroscience (NSC) that is not being used to meet another psychology requirement can be used as an elective, unless otherwise stated in the course catalog. This includes PSY 1200: General Psychology and any Distribution course beyond the requirement.
+For the Bachelor of Science major, any course in the Department of Psychology (PSY) at the 3000 or 4000 level that is not being used to meet another psychology requirement can be used as an elective. Neither PSY 1200: General Psychology nor any Distribution course will qualify. Any course from the Department of Psychology and Human Development (PSY-PC) at the 2000 or 3000 level that is not being used to meet another psychology requirement can be used as an elective, except PSY-PC 2110: Introduction to Statistical Analysis. Courses at the 3000 or 4000 level offered by the Neuroscience program (NSC) count as electives as well.
+Comprehensive Exam
+In order to graduate with a psychology major, students must take a comprehensive exam during their senior year. Students are expected to take the comprehensive exam at the beginning of their last semester, typically spring semester of their senior year. The exam is not graded, and no grade will appear on the student’s transcript. The purpose of the exam is to assess the extent to which psychology majors are retaining core aspects of the psychology curriculum.
+Minor in Psychology
+The minor in psychology is intended for those students who want to gain an overview of the science of psychology and its methodological foundations, and to sample more advanced work in the areas of specialization within psychology at Vanderbilt.
+Students are required to complete 18 credit hours of course work inside the department, distributed as follows:
+PSY 2100 or PSY-PC 2110 
+PSY 2150
+2 Distribution Courses 
+2 Psychology Electives 
+Total credit hours: 18
+Independent/Directed Study courses (3850 and 3840/3860) may not be counted as electives for the minor.

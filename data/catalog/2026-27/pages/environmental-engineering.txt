@@ -1,0 +1,310 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861622adcd935bcbec0686
+# Environmental Engineering
+Curriculum Requirements
+Specimen Curriculum for Environmental Engineering
+CHAIR Caglar Oskay
+ASSOCIATE CHAIR Hiba Baroud
+DIRECTOR OF GRADUATE STUDIES Alan R. Bowers
+DIRECTOR OF GRADUATE RECRUITING Alan R. Bowers 
+DIRECTOR OF UNDERGRADUATE STUDIES Eugene J. LeBoeuf 
+PROFESSORS EMERITI Prodyot K. Basu, Peter G. Hoadley, George M. Hornberger, Richard E. Speece, Robert E. Stammer, Jr., Edward L. Thackston
+PROFESSORS Mark D. Abkowitz, Douglas E. Adams, John Ayers, Yuri Bazilevs, David J. Furbish, Jonathan Gilligan, David S. Kosson, Eugene J. LeBoeuf, Sankaran Mahadevan, Hussam Mahmoud, Caglar Oskay, Florence Sanchez, Jonathan Sprinkle, Matthew Weinger, Daniel B. Work
+PROFESSORS OF THE PRACTICE Sanjiv Gokhale, Steven L. Krahn, Lori A. Troxel
+RESEARCH PROFESSORS Kevin G. Brown, Andrew G. Garrabrants, Craig E. Philip
+ADJUNCT ASSISTANT PROFESSOR Richard Stringer-Hye
+ASSOCIATE PROFESSORS Hiba Baroud, Ravindra Duddu, Ahmad Taha
+ASSISTANT PROFESSORS Pranav Karve, Yinghao Wen
+ASSOCIATE PROFESSOR OF THE PRACTICE Alan R. Bowers
+ASSISTANT PROFESSOR OF THE PRACTICE Ghina Absi
+RESEARCH ASSISTANT PROFESSORS Ishita Dash, Leah Dundon, Chen Gruber
+ADJUNCT PROFESSORS Budhu Bhaduri, Gregory L. Cashion, Allen G. Croff, James P. Dobbins, Andrea George, Boualem Hadjerioua, Ofra Klein-BenDavid, Janette Meyers, Vic L. McConnell L. Hampton Turner IV, Hans A. Van der Sloot
+ADJUNCT INSTRUCTORS Scott Alpert, PJ Ashford, Will Barbour, Brad Freeze, David Livingston, Keith Loiseau, Heather Smith, Bryan Tharpe, Hannah Walter, Adrian Ward
+LECTURER Phillip Collins
+COURSES OFFERED: ENVE
+B.E. in environmental engineering. The curriculum includes analysis and design courses in environmental engineering. Vanderbilt’s B.E. in environmental engineering prepares students for entry-level positions in many specialty areas of environmental engineering, as well as a variety of other careers, such as business, government, and law. The major will provide students with the tools necessary to develop effective solutions to emerging and existing issues, including water resources, quality, and treatment; aging infrastructure; climate change and carbon-neutral innovations; energy and material resources; waste and pollution; and other environmental challenges. Recognizing that environmental solutions cannot be realized without consideration of social, cultural, economic, and political factors, students will be required to broaden their studies through courses in data science and global perspectives in the social sciences, economics, political science, and the humanities. These will be in addition to foundational courses in the basic and applied sciences, mathematics, engineering, and advanced courses in fate, transport, and treatment of contaminants in the environment. The curriculum culminates in a senior design project in which students will have the opportunity to draw on and integrate the broad knowledge they have gained from the data science and global perspectives courses with the science and engineering knowledge they have gained in the major. Due to the field's complex interdisciplinary nature, many undergraduate students continue their environmental engineering education and earn either a professional (MEng) degree or a graduate (MS or PhD) degree. 
+Undergraduate Honors Program. The Honors Program in environmental engineering provides an opportunity for selected students to develop individually through independent study and research. The environmental engineering honors program requires a minimum overall GPA of 3.500. Acceptance to the program is made by petition to the faculty during the junior year. Transfer students may be considered for admission after completing one semester at Vanderbilt. Candidates for honors choose their technical courses with the consent of a faculty honors adviser. A three-credit hour independent study course and a summer research internship with a final report and presentation given in the spring semester of the senior year to the ENVE faculty and students are required. The independent study course may also be counted towards environmental engineering technical electives. The diploma designation is Honors in Environmental Engineering.
+Facilities: The environmental laboratories are fully supplied with modern instrumentation for chemical, physical, biological, and radiological analysis of soils, sediments, water, wastewater, air, and solid waste. They include equipment for studying biological waste treatment, physical-chemical waste treatment, contaminant mass transfer, and state-of-the-art instrumentation. All are available for student use in courses, demonstrations, and research. 
+Undergraduates in environmental engineering may apply the pass/fail option only to courses taken as open or liberal arts core electives, subject to the school's pass/fail requirements.
+A double major in Environmental Engineering and Chemical Engineering is offered as a unitary ChE-ENVE curriculum, which is described in the Chemical Engineering section of the catalog under its curriculum requirements. It requires a minimum of 135 semester hours. Undergraduates in the double major may apply the pass/fail option only to courses taken as open electives, subject to the school's pass/fail requirements.
+Curriculum requirements
+The B.E. in environmental engineering will require a minimum of 120 hours, distributed as follows:
+Mathematics (14 hours). Required courses: MATH 1300, 1301, 2300, 2420.
+Basic science (18 hours). Required courses: CHEM 1601, 1601L, 1602, 1602L; PHYS 1601, 1601L; BSCI 1510; EES 1510 or EES 1515.
+Computing (3 hours). To be selected from: CS 1100 (recommended), 1101 or 1103.
+Engineering Fundamentals (16 hours). Required courses: ES 1401, 1402, 1403; CE 2200, 3700, 3700L; CHBE 2200 (preferred) or ME 2220, ME 2190.
+Environmental Engineering Core (24 hours). Required courses: CE 2120, 3300, 3705; ENGM 3700; ENVE 3200L, 3600, 4605, 4950, 4951, and 4959.
+Environmental Engineering Program Electives (6 hours). To be selected from: CE 4150, 4240, 4300, 4425, 4430; EES 3310, 4550, 4650, 4750; ENVE 3610, 4305, 4600, 4610, 4615, 4620, 4625, 4700, 4710, 4800.
+Environmental Engineering Design Electives (6 hours). To be selected from: CE 4150, 4240, 4425, 4430; ENVE 4305, 4610, 4625, 4710.
+Liberal Arts Core (18 hours). To be selected to fulfill the Liberal Arts Core requirements listed under Degree Programs in Engineering.
+Global Perspective electives (6 hours). At least 6 hours of courses designated as Global Perspectives must be included in the Liberal Arts Core (#8) or Open Electives (#12). To be selected from ANTH 2150, 2220W, 2224, 2225, 2400, 3130, 3345, 4154; ECON 2170; EES 3333; PHIL 3611; PSCI 3266; SOC 3311, 3312, 3314, 3315, 3316, 3317, 3318, 3319.
+Data science electives (6 hours). To be selected from: CE 4100, 4320, 4340; CS 2204, 3262, 4262, 4266; DS 3100, 3262; EES 4760; MATH 3620, 3670; ME 4263; SC 3250.
+Technical electives (3 hours). To be selected from: a) MSE 1500; courses numbered 2000 or above in BME, CHBE, CE, CS, DF, ECE, ENVE, ME, MSE, and, ENGM 3000, 3010, 3200, and 3650, except any course numbered 2860; b) courses numbered 1500 or above in the College of Arts and Science listed in the mathematics and natural sciences (MNS) AXLE distribution category; and c) MATH 2410, 2600, and courses 2811 and above (except 3000).
+Open electives (6 hours).
+Note: Certain mathematics and physics courses cannot be credited to a School of Engineering degree. Please see the Degree Programs in Engineering/Mathematics and Physics section of the catalog for more information
+Specimen Curriculum for Environmental Engineering
+ | 
+ | 
+Semester hours
+ | 
+SOPHOMORE YEAR
+ | 
+ | 
+FALL
+ | 
+SPRING
+ | 
+MATH 2300
+ | 
+Multivariable Calculus
+ | 
+3
+ | 
+–
+ | 
+CE 2200
+ | 
+Statics
+ | 
+3
+ | 
+–
+ | 
+BSCI 1510
+ | 
+Introduction to Biological Sciences
+ | 
+3
+ | 
+–
+ | 
+CE 2120
+ | 
+Sustainable Design in Civil and Environmental Engineering
+ | 
+3
+ | 
+–
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+EES 1510 or EES 1515
+ | 
+The Dynamic Earth: Introduction to Geological Science
+ | 
+–
+ | 
+3
+ | 
+MATH 2420
+ | 
+Methods of Ordinary Differential Equations
+ | 
+–
+ | 
+3
+ | 
+ME 2190
+ | 
+Dynamics
+ | 
+–
+ | 
+3
+ | 
+CHBE 2200*
+ | 
+Thermodynamics (or ME 2220)
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+15
+ | 
+15
+ | 
+*preferred
+ | 
+ | 
+ | 
+ | 
+ | 
+JUNIOR YEAR
+ | 
+ | 
+ | 
+ | 
+CE 3700
+ | 
+Fluid Mechanics
+ | 
+3
+ | 
+–
+ | 
+CE 3700L
+ | 
+Fluid Mechanics Laboratory
+ | 
+1
+ | 
+–
+ | 
+ENVE 3600
+ | 
+Fundamentals in Environmental Engineering
+ | 
+3
+ | 
+–
+ | 
+ | 
+Technical Elective
+ | 
+3
+ | 
+–
+ | 
+ | 
+Open Elective
+ | 
+3
+ | 
+–
+ | 
+ | 
+Global Perspectives Elective (Liberal Arts Core)
+ | 
+3
+ | 
+3
+ | 
+ENVE 3200L
+ | 
+Environmental Engineering Analysis Laboratory
+ | 
+–
+ | 
+2
+ | 
+CE 3705
+ | 
+Water Resources Engineering
+ | 
+–
+ | 
+3
+ | 
+CE 3300
+ | 
+Risk, Reliability and Resilience Engineering
+ | 
+–
+ | 
+3
+ | 
+ENGM 3700*
+ | 
+Program and Project Management
+ | 
+–
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+16
+ | 
+17
+ | 
+*CE 4400 Construction Project Management may be substituted for ENGM 3700
+ | 
+ | 
+ | 
+ | 
+ | 
+SENIOR YEAR
+ | 
+ | 
+ | 
+ | 
+ENVE 4950
+ | 
+Environmental Engineering Design I
+ | 
+1
+ | 
+–
+ | 
+ENVE 4959
+ | 
+Senior Engineering Design Seminar
+ | 
+1
+ | 
+–
+ | 
+ENVE 4605
+ | 
+Thermodynamics Kinetics and Mass Transfer
+ | 
+3
+ | 
+–
+ | 
+ | 
+ENVE Program Elective
+ | 
+3
+ | 
+3
+ | 
+ | 
+Data Science Elective
+ | 
+3
+ | 
+3
+ | 
+ | 
+ENVE Design Elective
+ | 
+3
+ | 
+3
+ | 
+ENVE 4951
+ | 
+Environmental Engineering Design II
+ | 
+–
+ | 
+2
+ | 
+ | 
+Open Elective
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+14
+ | 
+14
+ | 

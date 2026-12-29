@@ -1,0 +1,36 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04f9
+# Engineering Courses of Study
+1000–1999: Lower-level introductory courses. Generally no prerequisite.
+2000–2999: Intermediate undergraduate courses. May have prerequisite courses.
+3000–4999: Upper-level undergraduate course. Usually have prerequisite courses.
+5000+: Courses for graduate credit.
+Bracketed numbers indicate semester hours credit, e.g., [3].
+W symbols used in course numbers designate courses that meet departmental writing requirements.
+Abbreviations
+BME | 
+Biomedical Engineering | 
+CE | 
+Civil Engineering | 
+CHBE | 
+Chemical and Biomolecular Engineering | 
+CS* | 
+Computer Science | 
+DF | 
+Digital Fabrication | 
+ECE | 
+Electrical and Computer Engineering | 
+ENGM | 
+Engineering Management | 
+ES | 
+Engineering Science | 
+ENVE | 
+Environmental Engineering | 
+IDS | 
+Innovation and Design Strategy | 
+ME | 
+Mechanical Engineering | 
+MSE | 
+Materials Science and Engineering | 
+NANO | 
+Nanoscience and Nanotechnology | 
+*Courses offered by the College of Connected Computing

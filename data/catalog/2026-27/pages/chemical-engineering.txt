@@ -1,0 +1,317 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec04ff
+# Chemical Engineering
+Mission
+Degree Programs
+Undergraduate Honors Program
+Facilities
+Curriculum Requirements
+Dual Majors
+Specimen Curriculum for Chemical Engineering
+CHAIR Jamey D. Young
+DIRECTOR OF GRADUATE PROGRAM Ethan S. Lippmann
+DIRECTOR OF GRADUATE RECRUITING G. Kane Jennings
+DIRECTOR OF UNDERGRADUATE STUDIES Allison Pereira
+PROFESSORS EMERITI Peter T. Cummings, Todd D. Giorgio, Thomas R. Harris, M. Douglas LeVan, K. Arthur Overholser, Peter N. Pintauro, Robert J. Roselli, Robert D. Tanner 
+PROFESSORS Shekhar Bhansali, Pratim Biswas, Craig L. Duvall, Ivelin Georgiev, Scott A. Guelcher, G. Kane Jennings, De-en Jiang, David S. Kosson, Paul E. Laibinis, Matthew J. Lang, Ethan S. Lippmann, Sandra J. Rosenthal, Krishnendu Roy, Florence Sanchez, John T. Wilson, Jamey D. Young, Marija Zanic
+RESEARCH PROFESSOR Todd D. Giorgio
+ADJUNCT PROFESSORS Russell F. Dunn, Shihong Lin
+ASSOCIATE PROFESSOR EMERITUS Kenneth A. Debelak
+ASSOCIATE PROFESSOR Bridget R. Rogers
+ASSOCIATE PROFESSOR OF THE PRACTICE Julianne Vernon
+RESEARCH ASSOCIATE PROFESSOR Carlos A. Silvera Batista
+ASSISTANT PROFESSORS Ashley P. Chapman, Mona Ebrish, Yang Han, Bin Ouyang, Sun H. Peck, Marjan Rafat, Zhongyue Yang
+ASSISTANT PROFESSORS OF THE PRACTICE David C. Florian, Allison Pereira
+RESEARCH ASSISTANT PROFESSORS Karan Arora, Clinton M. Hasenour, Hyosung Kim, Bo Li, Turgay Yildirim
+ADJUNCT ASSISTANT PROFESSOR Bryan R. Beyer
+COURSES OFFERED: CHBE
+Chemical engineers play key roles in the development and production of commodity chemicals, pharmaceuticals, and bioengineered materials, high strength composites and specialty polymers, semiconductors and microelectronic devices, and a wide range of ultrapure fine chemicals. Indeed, chemical engineering is essential for the operation of contemporary society. The solutions to many of the problems that we face today—e.g., energy, the environment, development of high-performance materials—will involve chemical engineers.
+Vanderbilt's undergraduate program in chemical engineering prepares students to contribute to the solution of these and similar problems. Our graduates find meaningful careers in industry, in government laboratories, and as consultants. Some continue their education through graduate studies in chemical engineering, medicine, law, or business.
+Mission. The mission of the Department of Chemical and Biomolecular Engineering is to educate those who will advance the knowledge base in chemical engineering, become practicing chemical engineers, and be leaders in the chemical and process industries, academia, and government; to conduct both basic and applied research in chemical engineering and related interdisciplinary areas; and to provide service to the chemical engineering profession, the School of Engineering, Vanderbilt University, the country, and the world.
+Degree Programs. The Department of Chemical and Biomolecular Engineering offers the B.E. in chemical engineering and graduate study leading to the M.Eng., M.S., and Ph.D.
+Undergraduate chemical engineering students acquire a solid background in mathematics, chemistry, biology, physics, and computing. As its basis, the chemical engineering program has courses in transport phenomena, thermodynamics, separations, and kinetics. Other courses address the principles and techniques of chemical engineering design, economic analysis, process control, chemical process safety, bioprocessing, process simulation, and engineering ethics. Laboratory courses offer opportunities to make fundamental measurements of momentum, heat transfer, separations, and mass transport, gaining hands-on experience with bench scale and small scale pilot-plant equipment, which can be computer controlled. Effective report writing and technical communication are principal skills gained in the laboratory and design courses. Additionally, many students perform individual research projects in collaboration with faculty and graduate students.
+A specimen curriculum for a chemical engineering major follows. This standard program includes electives that students, in consultation with their faculty advisers, select to pursue breadth, a minor, or a focus area with their chemical engineering major. Dual majors may be arranged in consultation with a faculty adviser.
+Students are recommended to take the Fundamentals of Engineering Examination (FE) in their senior year. This is the first step in obtaining a license as a professional engineer.
+Undergraduate Honors Program. The Honors Program in chemical engineering provides an opportunity for selected students to develop individually through independent study and research. The chemical and biomolecular engineering department requires a minimum overall GPA of 3.5. Acceptance to the program is made by petition to the faculty during the junior year. Transfer students may be considered for admission after completing one semester at Vanderbilt. Candidates for honors choose their technical courses with the consent of a faculty honors adviser. Requirements include at least 6 hours of CHBE courses numbered 5000 or above, plus 6 hours of CHBE 3860 and 3861 taken in the junior and/or senior year under the direction of a faculty honors adviser. A formal written research report is submitted each semester CHBE 3860 or 3861 is taken with a final report and presentation given in the spring semester of the senior year to the CHBE faculty and students. The diploma designation is Honors in Chemical Engineering.
+Facilities. The Chemical and Biomolecular Engineering department is located in Olin Hall. Undergraduate instructional laboratories are equipped for study of transport phenomena, unit operations, kinetics, and process control. Current research areas for which facilities are available include biochemical engineering and biotechnology; materials processing and characterization; colloid and surface science; molecular modeling; energy and the environment.
+Curriculum Requirements
+The B.E. in chemical engineering requires a minimum of 124 hours, distributed as follows:
+Mathematics (14 hours): MATH 1300, 1301, 2300, 2420.
+Basic Science (24 hours): CHEM 1601, 1601L, 1602, 1602L, 2221, 2221L, 2222, 2222L; PHYS 1601, 1601L, 1602, 1602L.
+Engineering Fundamentals (6 hours): ES 1401, 1402, 1403; CS 1100 or 1101 or 1103 (CS 1100 is recommended except for students minoring in Computer Science).
+Liberal Arts Core (18 hours). To be selected to fulfill the Liberal Arts Core requirements listed in the Degree Programs in Engineering.
+Chemical and Biomolecular Engineering (41 hours): CHBE 2100, 2200, 2250, 2900W, 3200, 3250, 3300, 3350, 3600, 3900W, 4500, 4900W, 4950W, 4951W.
+Chemical and Biomolecular Engineering electives: 6 hours selected from CHBE courses numbered 4000 or above, CHBE 3890 with DUS approval, and ENVE 4625.
+Statistics (3 hours): One of DS 2100, BME 2400, CE 3300 or MATH 2810
+Technical electives (6 hours). To be selected from: a) courses numbered 2000 or above in BME, CHBE, CE, CS, DF, ECE, ENVE, ME, MSE, NANO, and SC, except BME 2110, ME 2220 and any course in these disciplines numbered 2860; b) courses numbered 1510 or above in the College of Arts and Science listed in the mathematics and natural sciences (MNS) AXLE distribution category; c) ENGM 3000, 3010, 3300, 3650, 3700, 4500; d) DS 3100; and e) ES 3230. At least 3 hours must be selected from BSCI 2201, 2520; CHEM 3300, 3310; ENVE 4600 or CHBE courses numbered 4000 and above or CHBE 3890 with DUS approval.
+Open electives (6 hours).
+Undergraduates in chemical engineering, including dual majors in chemical engineering, may apply the pass/fail option only to courses taken as open electives, subject to the school requirements for pass/fail. No more than 6 total hours of courses numbered 2860 and courses numbered 3840 to 3885 inclusive may be applied toward degree requirements.
+Note: Certain mathematics and physics courses cannot be credited to a School of Engineering degree. Please see the Degree Programs in Engineering/Mathematics and Physics section of the catalog for more information.
+Dual Majors
+The double major in chemical engineering with a second major in chemistry requires a minimum of 129 semester hours. The requirements include those numbered 1, 2, 3, 4, and 6 for the B.E. in chemical engineering and the following:
+Chemical and Biomolecular Engineering (39 hours): CHBE 2100, 2200, 2250, 2900W, 3200, 3250, 3300, 3350, 3600, 4500, 4900W, 4950W, 4951W.
+Science (23 hours): CHEM 2100, 2100L, 3010, 3315; 3 hours selected from CHEM courses numbered 3020 and above except 3320, 3600, 3841, 3842, 3860, 3902; either CHEM 4965 and 4966 or 6 hours selected from CHEM 3980, 4980, and 4999; BSCI 1510, 2520.
+The double major in chemical engineering and environmental engineering requires a minimum of 135 semester hours. The requirements include those numbered 1, 2, 3 and 5 for the B.E. in chemical engineering and the following:
+Environmental Engineering Core (23 hours): CE 2120, 3300, 3600, 3705; EES 1510; ENVE 3200L, 4600, 4625, 4959.
+Environmental Engineering Electives (6 hours) comprising:
+At least 3 hours selected from CE 4150, 4240, 4425, 4430; ENVE 4305, 4610,
+At most 3 hours selected from CE 4300; EES 3310, 4550, 4650, 4750; ENVE 4615, 4620,
+Chemical and Biomolecular Engineering electives: 3 hours selected from CHBE courses numbered 4000 or above (ChBE 4860 is recommended).
+Liberal Arts Core (18 hours). To be selected to fulfill the Liberal Arts Core requirements listed in the Degree Programs in Engineering. To include 6 hours of Global Perspective Electives selected from ANTH 2150, 2220W, 2224, 2225, 2400, 3130, 3345, 4154; ECON 2170; EES 3333; PHIL 3611; PSCI 3266; SOC 3311, 3312, 3314, 3315, 3316, 3317, 3318, 3319.
+Specimen Curriculum for Chemical Engineering
+ | 
+ | 
+Semester hours
+ | 
+SOPHOMORE YEAR
+ | 
+ | 
+FALL
+ | 
+SPRING
+ | 
+CHEM 2221, 2222
+ | 
+Organic Chemistry
+ | 
+3
+ | 
+3
+ | 
+CHEM 2221L, 2222L
+ | 
+Organic Chemistry Laboratory
+ | 
+1
+ | 
+1
+ | 
+MATH 2300
+ | 
+Multivariable Calculus
+ | 
+3
+ | 
+–
+ | 
+MATH 2420
+ | 
+Methods of Ordinary Differential Equations
+ | 
+–
+ | 
+3
+ | 
+PHYS 1602, 1602L
+ | 
+General Physics II and Laboratory
+ | 
+4
+ | 
+–
+ | 
+CHBE 2100
+ | 
+Chemical Process Principles
+ | 
+3
+ | 
+–
+ | 
+CHBE 2200
+ | 
+Chemical Engineering Thermodynamics
+ | 
+–
+ | 
+3
+ | 
+CHBE 2250
+ | 
+Modeling and Simulation in Chemical Engineering
+ | 
+–
+ | 
+3
+ | 
+CHBE 2900W
+ | 
+Technical Communications for Chemical Engineers
+ | 
+–
+ | 
+1
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+ | 
+ | 
+17
+ | 
+17
+ | 
+ | 
+ | 
+ | 
+ | 
+JUNIOR YEAR
+ | 
+ | 
+ | 
+ | 
+CHBE 3200
+ | 
+Separations Processes
+ | 
+3
+ | 
+–
+ | 
+CHBE 3250
+ | 
+Chemical Reaction Engineering
+ | 
+–
+ | 
+3
+ | 
+CHBE 3300
+ | 
+Transport I
+ | 
+3
+ | 
+–
+ | 
+CHBE 3350
+ | 
+Transport II
+ | 
+–
+ | 
+3
+ | 
+CHBE 3900W
+ | 
+Chemical Engineering Laboratory I
+ | 
+–
+ | 
+3
+ | 
+CHBE 4500
+ | 
+Bioprocess Engineering 
+ | 
+–
+ | 
+3
+ | 
+ | 
+Statistics Elective: DS 2100, BME 2400, CE 3300, or MATH 2810
+ | 
+3
+ | 
+–
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+ | 
+Open Elective
+ | 
+3
+ | 
+–
+ | 
+ | 
+ | 
+15
+ | 
+15
+ | 
+ | 
+ | 
+ | 
+ | 
+SENIOR YEAR
+ | 
+ | 
+ | 
+ | 
+CHBE 3600
+ | 
+Chemical Process Control
+ | 
+3
+ | 
+–
+ | 
+CHBE 4900W
+ | 
+Chemical Engineering Laboratory II
+ | 
+3
+ | 
+–
+ | 
+CHBE 4950W
+ | 
+Chemical Engineering Process and Product Design
+ | 
+4
+ | 
+–
+ | 
+CHBE 4951W
+ | 
+Chemical Engineering Design Projects
+ | 
+–
+ | 
+3
+ | 
+ | 
+Chemical and Biomolecular Engineering Elective
+ | 
+3
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+–
+ | 
+3
+ | 
+ | 
+Technical Elective*
+ | 
+3
+ | 
+3
+ | 
+ | 
+Open Elective
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+16
+ | 
+15
+ | 
+*At least 3 hours must be selected from BSCI 2201, 2520; CHEM 3300, 3310; ENVE 4600 or CHBE courses numbered 4000 and above or CHBE 3890 with DUS approval.
+Specimen curricula for the dual majors with environmental engineering, and with chemistry can be found on the department’s website. 

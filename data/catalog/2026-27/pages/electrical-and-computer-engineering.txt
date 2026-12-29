@@ -1,0 +1,412 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161badcd935bcbec0505
+# Electrical and Computer Engineering
+Undergraduate Honors Program
+Facilities
+Curriculum Requirements
+Electrical and Computer Engineering Areas of Concentration
+Specimen Curriculum for Electrical and Computer Engineering
+Minor in Electrical and Computer Engineering
+CHAIR Shekhar Bhansali
+ASSOCIATE CHAIR Catherine Chang
+DIRECTOR OF UNDERGRADUATE STUDIES W. Timothy Holman
+DIRECTOR OF GRADUATE STUDIES Richard Alan Peters II
+DIRECTOR OF GRADUATE RECRUITING Jack H. Noble
+PROFESSORS EMERITI Arthur J. Brodersen, James A. Cadzow, Benoit Dawant, Jimmy L. Davidson, J. Michael Fitzpatrick, Kenneth F. Galloway, Robert W. House, Kazuhiko Kawamura, Robert A. Weller, Francis M. Wells, Edward J. White, James E. Wittig
+PROFESSORS Shekhar Bhansali, Bharat L. Bhuva, Gautam Biswas, Audrey K. Bowden, Joshua D. Caldwell, Laurie Cutting, Philippe M. Fauchet, Daniel M. Fleetwood, Michael Goldfarb, Matthew Johnson-Roberson, Weng Poo Kang, Gábor Karsai, Xenofon D. Koutsoukos, Bennett A. Landman, Bradley Malin, Lloyd W. Massengill, Sokrates Pantelides, Robert A. Reed, Nilanjan Sarkar, Ronald D. Schrimpf, Seth Smith, Jonathan Sprinkle, Robert J. Webster III, Sharon M. Weiss, Thilo Womelsdorf
+PROFESSOR OF THE PRACTICE Walter Collett
+RESEARCH PROFESSORS Michael L. Alles, Theodore A. Bapty, Benoit M. Dawant, Zhaohua Ding, Kenneth F. Galloway, James McBride, Philipe Roche, Arthur F. Witulski, ZhongLiang Zu
+ASSOCIATE PROFESSORS You Chen, Abhishek Dubey, Dario Englot, Ruogu Fang, Justus Ndukaife, Jason G. Valentine, D. Mitchell Wilkes, Xinqiang Yan
+ASSOCIATE PROFESSOR EMERITUS Richard Alan Peters II
+RESEARCH ASSOCIATE PROFESSORS W. Timothy Holman, Jeffrey S. Kauppila, Brian D. Sierawski
+ASSISTANT PROFESSORS Derek Archer, Catie Chang, Matthew Day, Xiaoguang Dong, Yayun Du, Mona Ebrish, Yu Huang, Karan Jani, Soheil Kolouri, Alan Kuntz, Jack H. Noble, Ipek Oguz, Grant Ruan, Eric Robert Tkaczyk, Brian Ward, Jie Ying Wu, Yoni Xiong, Zhijun Yin
+RESEARCH ASSISTANT PROFESSORS Vivek Kamat, Yihao Liu, Christine McGahan, Kurt Schilling, James Trippe
+ASSISTANT PROFESSORS OF THE PRACTICE Ashwaq Amat, Jonathan Jaramillo, Lucas Remedios
+ADJOINT PROFESSOR David Kerns
+ADJOINT ASSOCIATE PROFESSORS Pierre-Francois D'Haese, Arto Javanainen, Jeffrey Kauppila
+ADJOINT ASSISTANT PROFESSORS Shunxing Bao, Shuren Hu
+ADJUNCT PROFESSOR Mason Rice
+ADJUNCT ASSOCIATE PROFESSOR John Hutson
+ADJUNCT ASSISTANT PROFESSOR Andrew L. Sternberg
+SENIOR LECTURER Richard Alan Peters II
+VISITING SCHOLARS Mustafa Abdalla, Amii Obiakara-Amaechi, Wenbin Liu
+POSTDOCTORAL RESEARCH SCHOLARS Yimeng Dou, James Ferguson, Nithesh Kumar, Kewei Li, Andrew McNeil, Kaixuan Xu, Lianrui Zuo
+COURSES OFFERED: ECE
+Electrical and computer engineering spans the technologies that define modern life - from the chips and circuits inside every device to the way AI systems, medical devices, power grids, robots, and satellite networks that are transforming entire industries. The discipline sits at the intersection of hardware, software, and the physical world, giving engineers the tools to design systems that sense, compute, communicate, and act.
+Vanderbilt's ECE curriculum builds a strong foundation in circuit analysis, digital systems, electronics, electromagnetics, energy, and computing, then offers flexibility through areas of concentration in photonics and quantum engineering, microelectronics, embedded computing and Internet of Things (IoT), robotics and controls, signal and image processing, artificial intelligence, and medical systems. Students work alongside faculty in world-class research centers - including the Institute for Space and Defense Electronics (ISDE), the Vanderbilt Institute of Nanoscale Science and Engineering (VINSE), the Vanderbilt Institute for Software Integrated Systems (VISIS), the Vanderbilt Institute for Surgery and Engineering (VISE), and the Vanderbilt Lab for Immersive AI Translation (VALIANT) - gaining hands-on experience with problems that matter.
+Graduates are prepared for immediate impact in industry, government, healthcare, and the military, as well as for advanced study in engineering, science, medicine, and law.
+Undergraduate Honors Program. With faculty approval, junior and senior students may be accepted into the Honors Program. To achieve honors status, the student must:
+achieve and maintain a minimum GPA of 3.500.
+complete 3 hours of undergraduate research (ECE 3860, 3861) with final written report.
+complete 6 hours of ECE program elective credit from the following list:
+up to 3 additional hours of undergraduate research (ECE 3860, 3861), or
+Design Domain Expertise courses beyond the one course required by the program, or
+5000-level ECE courses.
+The diploma designation is Honors in Electrical and Computer Engineering.
+Facilities. Electrical and computer engineering supports undergraduate laboratories emphasizing the principal areas of the disciplines: analog and digital electronics, microcomputers, microprocessors, microelectronics, and instrumentation. In addition, several specialized facilities are available for graduate research: The Vanderbilt Institute of Nanoscale Science and Engineering (VINSE), the Vanderbilt Institute for Software Integrated Systems (VISIS), the Institute for Space and Defense Electronics (ISDE), the Vanderbilt Labe for Immersive AI Translation (VALIANT), and the Vanderbilt Institute for Surgery and Engineering (VISE).
+The work in electrical and computer engineering is supported by a variety of computers and networks, including the high-performance computing facilities of the Advanced Computing Center for Research and Education. Vanderbilt is one of the founding partners of the Internet II initiative.
+Curriculum Requirements
+The B.E. in electrical and computer engineering requires a minimum of 122 hours, distributed as follows:
+Mathematics (18 hours). Required courses: MATH 1300, 1301, 2300, 2400, 2810.
+Basic Science (16 hours). Required courses: CHEM 1601, 1601L; PHYS 1601, 1601L, 1602, 1602L; MSE 1500, 1500L or CHEM 1602, 1602L.
+Engineering Fundamentals (6 hours). Required courses: ES 1401, 1402, 1403, ES 2100W.
+Culminating Design Experience (5 hours). Required courses: ECE 4959, 4960, 4961.
+Electrical and Computer Engineering Core (29 hours). Required courses: CS 1101 or 1105; ECE 2201 or CS 2205; ECE 2101, 2112, 2112L, 2123, 2123L, 2214; ECE 2281 and 2281L or ECE 3218 and 3218L; ECE 3233, 3235, 3235L.
+Electrical and Computer Engineering Electives (18 hours). To comprise:
+12 hours selected from the ECE Depth courses listed below.
+other courses listed in the Electrical and Computer Engineering Areas of Concentration below, or ECE courses numbered above 3000 (including ECE 3860 and 3861).
+ Additional requirements for (a) and (b) include:
+at least 6 hours completed in one of the four Areas of Concentration listed below.
+at least 6 additional hours completed in a second distinct Area of Concentration listed below.
+at least one Design Domain Expertise course as designated below taken before ECE 4961.
+courses with associated labs require completion of both the lecture and lab portions to count as Electrical and Computer Engineering Electives.
+courses count in only one Area of Concentration; they cannot be double counted
+ 7. Liberal Arts Core (18 hours). To be selected to fulfill the Liberal Arts Core requirements listed in the Degree Programs in Engineering.
+ 8. Technical Electives (9 hours). To be selected from the following (excluding all courses numbered 2860)
+BME; CE; ENVE; ME; CHBE (except 2150, 2900W)
+ECE (above basic requirement in sections 5 and 6 above)
+ENGM 2160, 2210, 3000, 3010, 3100, 3300, 3650, 3700, 4500
+DF 2100; DS 3100; ES 3300
+MSE (except 1500, 1500L, unless CHEM 1602, 1602L is used for basic science requirement)
+NANO 2500, 3000; SC 3250, 3260
+CS (except 1000, 1100, 1101, 1103, 1104, 1105, 1151, 2201, 2205)
+Astronomy (except 1010, 1111, 2130)
+Biological Sciences (except 1111)
+Chemistry (except 1010, 1020, 1601, 1602, 1111)
+Earth and Environmental Sciences (except 1080, 1111, 2150)
+Mathematics 2410 and above
+Neuroscience 1400, 2201, 3269, 4961
+Physics above 2000
+Psychology 2100, 3270, 3780, 4218, 4219
+ 9. Open Elective (3 hours).
+Note: Certain mathematics and physics courses cannot be credited to a School of Engineering degree. Please see the Degree Programs in Engineering/Mathematics and Physics section of the catalog for more information.
+Electrical and Computer Engineering Areas of Concentration
+ | 
+Photonics & Nanomaterials
+ | 
+Microelectronics
+ | 
+Embedded Computing & Cyber-Physical Systems
+ | 
+Signal, Image, Data, and Medical Systems
+ | 
+ECE Depth Courses
+ | 
+ECE 4283
+ECE 4284
+ECE 4288*
+ECE 4334*
+ECE 4335
+ | 
+ECE 4267
+ECE 4268
+ECE 4275
+ECE 4283
+ECE 4284
+ECE 4287
+ECE 4289
+ECE 4334*
+ECE 4335
+ECE 4380*
+ECE 4385*
+ | 
+ECE 2281/2281L†§ 
+ECE 3218/3218L†§ 
+ECE 3251†
+ECE 3265†
+ECE 3274†*
+ECE 4239
+ECE 4257
+ECE 4275
+ECE 4277†
+ECE 4278†*
+ECE 4285†
+ECE 4356*
+ECE 4358*
+ECE 4375/4375L*
+ECE 4377*
+ECE 4383
+ECE 4385*
+ECE4484†*
+ | 
+ECE 3251†
+ECE 4260†
+ECE 4262†
+ECE 4286
+ECE 4353*
+ECE 4354*
+ECE 4356*
+ECE 4363
+ECE 4370
+ | 
+Non-ECE Depth Courses
+ | 
+BME 4100
+ME 4265
+NANO 3000
+PHYS 2210
+PHYS 2660
+PHYS 3640
+ | 
+ | 
+CS 4279*
+ME 4271
+ | 
+BME 3000
+BME 3302 + 3302L
+BME 4400
+BME 4420
+CS 4266*
+CS 4269*
+ME 3204
+ | 
+†Designates a course that is cross-listed with the Department of Computer Science.
+§ Can only be taken for ECE elective credit if not taken for ECE core credit.
+*Designates a Design Domain Expertise course.
+Double majors have special curricula that require more than 122 hours and a different distribution of electives. See the ECE webpage or the ECE double major adviser for these curricula.
+A double major in Biomedical Engineering and Electrical and Computer engineering is offered as a unitary BME-ECE curriculum, which is described in the Biomedical Engineering section of the catalog under its curriculum requirements. It requires a minimum of 129 semester hours.
+Undergraduates in electrical and computer engineering, including double majors in electrical and computer engineering, may apply the pass/fail option only to courses taken as open electives subject to the school requirements for pass/fail.
+Specimen Curriculum for Electrical and Computer Engineering
+ | 
+ | 
+Semester hours
+ | 
+SOPHOMORE YEAR
+ | 
+ | 
+FALL
+ | 
+SPRING
+ | 
+MATH 2300
+ | 
+Multivariable Calculus
+ | 
+3
+ | 
+–
+ | 
+MATH 2400
+ | 
+Differential Equations with Linear Algebra
+ | 
+–
+ | 
+4
+ | 
+PHYS 1602, 1602L
+ | 
+General Physics II and Laboratory
+ | 
+4
+ | 
+–
+ | 
+ECE 2201 or CS 2205
+ | 
+Program Design and Data Structures
+ | 
+3
+ | 
+–
+ | 
+ECE 2101
+ | 
+Introduction to ECE Design
+ | 
+1
+ | 
+–
+ | 
+ECE 2112, 2112L
+ | 
+Circuits and Laboratory
+ | 
+4
+ | 
+–
+ | 
+ECE 2123, 2123L
+ | 
+Digital Systems and Laboratory
+ | 
+–
+ | 
+4
+ | 
+ECE 2214
+ | 
+Analog Circuits and Systems
+ | 
+–
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+–
+ | 
+3
+ | 
+ | 
+ECE Program Elective or Technical Elective‡
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+15
+ | 
+17
+ | 
+ | 
+ | 
+ | 
+ | 
+JUNIOR YEAR
+ | 
+ | 
+ | 
+ | 
+MATH 2810
+ | 
+Probability and Statistics for Engineering
+ | 
+3
+ | 
+–
+ | 
+ES 2100W
+ | 
+Technical Communications
+ | 
+–
+ | 
+3
+ | 
+ECE 3235, 3235L
+ | 
+Electronics I and Laboratory
+ | 
+4
+ | 
+–
+ | 
+ECE 3233
+ | 
+Electromagnetics
+ | 
+3
+ | 
+–
+ | 
+ECE 3218, 3218L
+ | 
+Microcontrollers and Edge Computing and Laboratory
+ | 
+4
+ | 
+–
+ | 
+or ECE 2281, 2281L
+ | 
+or Computer Architecture and Laboratory
+ | 
+ | 
+ECE Program Electives‡‡
+ | 
+–
+ | 
+6
+ | 
+ | 
+Technical Elective or ECE Program Elective‡
+ | 
+–
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+ | 
+ | 
+17
+ | 
+15
+ | 
+ | 
+ | 
+ | 
+ | 
+SENIOR YEAR
+ | 
+ | 
+ | 
+ | 
+ECE 4959
+ | 
+Senior Engineering Design Seminar 
+ | 
+1
+ | 
+–
+ | 
+ECE 4960
+ | 
+Electrical and Computer Engineering Design I
+ | 
+2
+ | 
+–
+ | 
+ECE 4961
+ | 
+Electrical and Computer Engineering Design II
+ | 
+– 
+ | 
+2
+ | 
+ | 
+ECE Program Electives‡‡
+ | 
+6
+ | 
+3
+ | 
+ | 
+Liberal Arts Core
+ | 
+3
+ | 
+3
+ | 
+ | 
+Technical Electives
+ | 
+3
+ | 
+3
+ | 
+ | 
+Open Elective
+ | 
+–
+ | 
+3
+ | 
+ | 
+ | 
+15
+ | 
+14
+ | 
+‡ECE 3251 (Intermediate Software Design) is recommended in spring of the sophomore year as preparation for advanced computer science courses, with a technical elective taken in the junior year. Otherwise, students may choose a technical elective in spring of the sophomore year and an ECE program elective in the junior year.
+‡‡As described in Electrical and Computer Engineering Degree Requirements section 6. At least one Design Domain Expertise (DE) course required prior to ECE 4961.

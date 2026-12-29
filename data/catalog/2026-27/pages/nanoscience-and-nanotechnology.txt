@@ -1,0 +1,66 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/6986161cadcd935bcbec050b
+# Nanoscience and Nanotechnology
+Nanoscience and Nanotechnology Minor
+DIRECTORS Paul E. Laibinis, Sandra J. Rosenthal
+COURSES OFFERED: NANO
+Faculty in the School of Engineering and the College of Arts and Science offer an interdisciplinary minor in nanoscience and nanotechnology. The minor is administered by the School of Engineering.
+Nanoscience and nanotechnology are based on the ability to synthesize, organize, characterize, and manipulate matter systematically at dimensions of ~1 to 100 nm, creating uniquely functional materials that differ in properties from those prepared by traditional approaches. At these length scales, materials can take on new properties that can be exploited in a wide range of applications such as for solar energy conversion, ultra-sensitive sensing, and new types of vaccines. These activities require the integration of expertise from various areas of science and engineering, often relying on methods of synthesis, fabrication, and characterization that are beyond those encountered in an individual course of study.
+Students who minor in nanoscience and nanotechnology learn the principles and methods used in this rapidly growing field. Its core originates in the physical sciences by providing key approaches for describing the behavior of matter on the nanoscale. Synthetic approaches are used to manipulate matter systematically, for creating uniquely functional nanomaterials that can be inorganic, organic, biological, or a hybrid of these. With a third component of characterization, a process for designing systems to have particular properties as a result of their composition and nanoscale arrangement emerges. Students are introduced to these areas through foundational and elective courses for the minor that are specified below, the latter of which can be selected to fulfill the degree requirements for their major.
+The minor in nanoscience and nanotechnology is supported by the Vanderbilt Institute of Nanoscale Science and Engineering (VINSE) that brings together faculty from the College of Arts and Science, the School of Engineering, and the Medical Center. A specialized laboratory facility maintained by VINSE provides students in the minor with capstone experiences that allow them to prepare and characterize a variety of nanostructured systems using in-house state-of-the-art instrumentation. This hands-on laboratory component enhances the attractiveness of students to both employers and graduate schools.
+Nanoscience and Nanotechnology Minor
+The minor in nanoscience and nanotechnology requires a total of 15 credit hours, distributed as follows:
+Nano Core (9 hours). NANO 3000, PHYS 2660, and either CHEM 2610 or CHBE 4840.
+Elective courses. 6 hours selected from the following list of approved subjects:
+BME 4200 | 
+Principles and Applications of BioMicro ElectroMechanical Systems (BioMEMS) | 
+BME 4500 | 
+Nanobiotechnology | 
+CHBE 4830 | 
+Molecular Simulation | 
+CHBE 4840 | 
+Synthesis and Applications of 2D Nanomaterials | 
+CHBE 4850 | 
+Semiconductor Materials Processing | 
+CHBE 4860 | 
+Molecular Aspects of Chemical Engineering | 
+CHBE 4870 | 
+Polymer Science and Engineering | 
+CHBE 4880 | 
+Corrosion Science and Engineering | 
+CHEM 2610 | 
+Introduction to Nanochemistry | 
+CHEM 3300 | 
+Physical Chemistry: Quantum Mechanics, Spectroscopy, and Kinetics | 
+CHEM 3610 | 
+Introduction to Nanochemistry | 
+CHEM 3630 | 
+Macromolecular Chemistry: Polymers, Dendrimers, and Surface Modification | 
+CHEM 5610 | 
+Chemistry of Inorganic Materials | 
+ECE 4283 | 
+Principles and Models of Semiconductor Devices | 
+ECE 4284 | 
+Integrated Circuit Technology and Fabrication | 
+ECE 4288 | 
+Optoelectronics | 
+ECE 4385 | 
+VLSI Design | 
+ECE 6306 | 
+Solid-State Effects and Devices I | 
+IMS 5320 | 
+Nanoscale Science and Engineering | 
+IMS 6310 | 
+Atomic Arrangements in Solids | 
+ME 8320 | 
+Statistical Thermodynamics | 
+ME 8323 | 
+Micro/Nanoelectromechanical Systems | 
+ME 8365 | 
+Micro/Nanoscale Energy Transport | 
+PHYS 2255 | 
+Modern Physics and the Quantum World | 
+PHYS 2660 | 
+Experimental Nanoscale Fabrication and Characterization | 
+PHYS 3640 | 
+Physics of Condensed Matter | 
+Courses taken to satisfy relevant degree requirements for majors in the College of Arts and Science and the School of Engineering may also be counted toward fulfilling the minor.

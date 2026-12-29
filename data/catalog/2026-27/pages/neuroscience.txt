@@ -1,0 +1,47 @@
+Source: https://www.vanderbilt.edu/catalogs/kuali/undergraduate-26-27/#/content/69861620adcd935bcbec05bb
+# Neuroscience
+Program of Concentration
+Honors Program
+Minor in Neuroscience
+DIRECTOR Douglas McMahon
+DIRECTOR OF UNDERGRADUATE STUDIES Amanda Avona
+Professor: Christos Constantinidis 
+Associate Professor of the Practice: Elizabeth Catania
+Senior Lecturers: Amanda Avona, Pamela Popp, Meredyth Wegener
+COURSES OFFERED: NSC
+The study of the nervous system is an interdisciplinary enterprise that draws upon a variety of scientific disciplines ranging from molecular biology and biophysics to computational science and engineering to the study of behavior and cognition. To meet the challenge of providing training for entry into this exciting and growing field, Vanderbilt offers an interdisciplinary program of concentration in neuroscience that utilizes expertise from several departments within the university. The program consists of three components. The first provides for a broad foundation in the basic sciences and mathematics. Second, the program provides for exposure to each of the general areas of neuroscience including courses in cellular/molecular, systems, computational neuroscience and AI, and integrative/cognitive neuroscience. This course work is supplemented with exposure to the laboratory techniques utilized in neuroscience research. Finally, the program allows students to pursue more work in the specific sub-disciplines of neuroscience and in areas of inquiry related to neuroscience through elective courses. Students are especially encouraged to participate in research in the laboratories of neuroscience faculty under the auspices of the undergraduate research courses. More extensive research experience is available through the Honors Program in Neuroscience. For additional information, see as.vanderbilt.edu/neuroscience.
+Program of Concentration
+The neuroscience major consists of 38 credit hours of course work that includes 8 credit hours of organic chemistry and 30 credit hours of neuroscience and related courses distributed among specific disciplines associated with the study of neuroscience. Students majoring in neuroscience are additionally required to complete introductory courses in mathematics, statistics or computer science, biology and physics that provide the broad scientific background necessary to the study of neuroscience. The areas and associated course options are listed below. Excluding research credit (3861, 3862, 3863, 3864, and 4999), the neuroscience and related courses must be drawn from at least two departments or programs. 
+Required Math and Science Courses
+Biological Sciences (8 credit hours)
+BSCI 1510, 1511, 1510L, and either 1511L or 1512L.
+Chemistry (8 credit hours)
+CHEM 2211 or 2221; CHEM 2212 or 2222; and CHEM 2221L and 2222L.
+Mathematics, Statistics, Computer Science (6–8 credit hours)
+MATH 1100, 1200, or 1300; and one of MATH 1201, 1301, BSCI 3270, PSY 2100, PSY-PC 2110, CS 1101, 1103, or 1104.
+Physics (8 credit hours)
+PHYS 1501, 1601 or 2051; PHYS 1502, 1602 or 2053; PHYS 1501L, 1601L or 2052; and PHYS 1502L, 1602L, or 2054.
+Neuroscience Courses
+Introduction to Neuroscience (3 credit hours)
+NSC 1400 (formerly 2201).
+Cellular and Molecular Neuroscience (6 credit hours)
+BSCI 3252, 3256; NSC 2235 (formerly 3235), 2260 (formerly 3260), 2269 (formerly 3269), 3240, 3245, 3250, 3251, 3891.
+Systems, Integrative, and Cognitive Neuroscience (6 credit hours)
+BSCI 3230, 3254, 3271; NSC 3270, 3274, 3275, 3892, 4961, 4969; PSY 2220, 2230, 3620, 3700, 3715, 3730, 3733, 3760, 3765, 3775, 3780, 3785, 3892, 4720; PSY-PC 3190.
+Neuroscience Laboratory (6 credit hours)
+NSC 3861, 3862.
+Neuroscience Electives (6 credit hours)
+Two additional courses from the Cellular and Molecular Neuroscience and/or Systems, Integrative, and Cognitive Neuroscience courses listed above. NSC 3863 or NSC 4999 may be used to count for one elective course.
+Related Course Electives
+(3 credit hours; one course not used to satisfy the Required Math and Science course requirement above.)
+BSCI 2201, 2201L, 2210, 2210L, 2520, 3270, 4265; BME 3100, 3101; CHEM 2100, 3310, 3710, 4720; CS 1101 or 1103 or 1104; MATH 2300, 2400 or 2420; PHIL 3616, 3630; PSY 2100, 2200, 3600, 3625, 3705, 3715, 3810.
+Honors Program
+Superior students with a strong interest in research are encouraged to consider the Honors Program in Neuroscience. Normally a student will apply to enter the Honors Program in the second semester of the junior year and assemble an Honors Committee that will consist of the research mentor and at least two other appropriate members of the faculty. Entrance into and satisfactory completion of the Honors Program requires that students maintain a cumulative grade point average of 3.3 and a grade point average of 3.3 in courses counting toward the neuroscience major. Honors candidates must meet all the normal requirements for the neuroscience major, but are expected to complete at least 6 hours of advanced research course work (from NSC 3863, 3864 and 4999). Three of these research-credit hours may count toward neuroscience elective course work. As part of this research course work, the candidate will be expected to write an honors thesis, present the thesis during the final semester in residence, and satisfactorily pass an oral examination by the student’s Honors Committee. Students interested in becoming honors candidates should consult with the director of honors. For more information on the Honors Program, please see as.vanderbilt.edu/neuroscience/the-honors-program.
+Minor in Neuroscience
+This program provides a foundation of knowledge in neuroscience that is appropriate for students majoring in a related discipline or who have a general interest in the nervous system. As prerequisites, students are required to complete CHEM 1601 and 1601L, BSCI 1510 –1511, 1510L, and either 1511L or 1512L. The minor program consists of 18 credit hours of course work distributed as follows:
+NSC 1400 (formerly 2201).
+3 credit hours in Statistics/Computer Science: BSCI 3270, PSY 2100, PSY-PC 2110, CS 1101, 1103, or 1104.
+6 credit hours chosen from the courses listed as “Cellular and Molecular Neuroscience.”
+6 credit hours chosen from the courses listed as “Systems, Integrative and Cognitive Neuroscience.”
+The chosen courses counting towards the 18 credit hours must come from at least 3 different departments or programs (e.g. NSC, PSY, and BSCI).
+Research courses (NSC 3860, 3861, 3862, 3863, 3864, and 4999) do not count towards the minor.

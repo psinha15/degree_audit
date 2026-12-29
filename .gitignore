@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.log
+# Real transcripts must never be committed. Fake ones live in tests/fixtures.
+*[Tt]ranscript*.pdf
+!tests/fixtures/fake-*.pdf
