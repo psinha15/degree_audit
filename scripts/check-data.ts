@@ -1,18 +1,16 @@
 // Checks every rules file: format, quotes that really appear in the source,
 // ids that resolve, and course codes that exist in the course list.
-import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { readdirSync } from "node:fs";
 import { join } from "node:path";
 import { isChecked } from "../src/data/approval.ts";
-import { Approval, Program, walk, type Matcher } from "../src/data/rules-schema.ts";
+import { approvals, jsonIn, read, root, sourcesOf } from "../src/data/files.ts";
+import { Program, walk, type Matcher } from "../src/data/rules-schema.ts";
 
-const root = join(import.meta.dirname, "../data");
-const read = (p: string) => readFileSync(join(root, p), "utf8");
 const squash = (s: string) => s.replace(/\s+/g, " ");
-const jsonIn = (dir: string) => readdirSync(join(root, dir)).filter((f) => f.endsWith(".json")).map((f) => `${dir}/${f}`);
 
 const errors: string[] = [];
 const warnings: string[] = [];
-const approvals = existsSync(join(root, "approvals")) ? jsonIn("approvals").map((f) => Approval.parse(JSON.parse(read(f)))) : [];
+const approved = approvals();
 
 const codesIn = (m: Matcher): string[] =>
   [...(m.codes ?? []), ...(m.anyOf ?? []).flatMap(codesIn), ...(m.except ? codesIn(m.except) : [])];
@@ -24,7 +22,7 @@ for (const year of readdirSync(join(root, "rules"))) {
     const parsed = Program.safeParse(JSON.parse(read(file)));
     if (!parsed.success) { errors.push(`${file}: ${parsed.error.message}`); continue; }
     const p = parsed.data;
-    const texts = Object.fromEntries(p.sourceDocs.map((d) => [d, read(d)]));
+    const texts = sourcesOf(p);
     const all = walk(p.requirements);
     const ids = new Set(all.map((r) => r.id));
     if (ids.size !== all.length) errors.push(`${file}: a requirement id is used twice`);
@@ -41,7 +39,7 @@ for (const year of readdirSync(join(root, "rules"))) {
       const m = r.type === "courses" ? r.from : r.type === "condition" ? r.matching : undefined;
       for (const c of m ? codesIn(m) : []) if (!known.has(c)) warnings.push(`${file} ${r.id}: ${c} is not in the course list`);
     }
-    console.log(`${p.name} (${p.catalogYear}): ${isChecked(p, texts, approvals) ? "checked" : "not checked yet"}, ${all.length} requirements`);
+    console.log(`${p.name} (${p.catalogYear}): ${isChecked(p, texts, approved) ? "checked" : "not checked yet"}, ${all.length} requirements`);
   }
 }
 for (const w of warnings) console.log(`warning: ${w}`);
